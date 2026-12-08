@@ -1,5 +1,6 @@
 "use client";
 
+import AdBanner from "@/components/AdBanner";
 import Hls from "hls.js";
 import {
   ArrowLeft,
@@ -538,6 +539,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
           <div className="drawer-note"><span>STREAMING IN</span><b>{show.language}</b></div>
         </aside>
       </div>
+      <AdBanner />
       <footer className="watch-footer"><span>© 2026 THE ANIME PULSE</span><span>Enjoy the story.</span></footer>
     </main>
   );

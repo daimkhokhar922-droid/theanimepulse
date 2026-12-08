@@ -2,6 +2,7 @@
 
 import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";
+import AdBanner from "@/components/AdBanner";
 import ContentRow from "@/components/ContentRow";
 import HeroBanner from "@/components/HeroBanner";
 import Navbar from "@/components/Navbar";
@@ -77,6 +78,7 @@ export default function HomePage({ catalog }: HomePageProps) {
         )}
         <a className="collection-link" href="#trending"><span>THE ANIME PULSE</span><b>Find your next favorite.</b><ArrowUpRight size={21} /></a>
       </div>
+      <AdBanner />
       <footer className="site-footer">
         <div className="footer-brand"><span className="brand-name"><b>THE</b> ANIME <strong>PULSE</strong></span><p>Your next favorite anime, K-drama and movie starts here.</p></div>
         <div className="footer-links"><b>BROWSE</b><a href="#anime">Anime</a><a href="#kdramas">K-Dramas</a><a href="#cartoons">Cartoons</a><a href="#movies">Movies</a></div>
