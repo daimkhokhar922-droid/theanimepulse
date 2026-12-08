@@ -1,5 +1,6 @@
 "use client";
 
+import AdBanner from "@/components/AdBanner";
 import { ArrowLeft, Bookmark, Check, Play } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
@@ -117,6 +118,7 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
         </section>
       </section>
 
+      <AdBanner />
       <footer className="watch-footer"><span>© 2026 THE ANIME PULSE</span><span>Enjoy the story.</span></footer>
     </main>
   );
