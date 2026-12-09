@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import AdsterraNativeBanner from "@/components/AdsterraNativeBanner";
 import "./globals.css";
 
@@ -14,6 +15,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         {children}
         <AdsterraNativeBanner className="site-native-ad" />
+        <Script
+          id="adsterra-primary-script"
+          src="https://abscloud.org/1/3d5a1771aa721a658312335bc8610059"
+          data-cfasync="false"
+          strategy="afterInteractive"
+        />
+        <Script
+          id="adsterra-secondary-script"
+          src="https://bauval.org/14/07f094447dafeb24f1d0588b826461f3"
+          data-cfasync="false"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
