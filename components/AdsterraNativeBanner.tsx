@@ -7,9 +7,9 @@ interface AdsterraNativeBannerProps {
 }
 
 const NATIVE_BANNER_SRC =
-  "https://bauval.org/21/4535bf07e890f898672a18a2ceefa26d";
+  "https://bancadeltempoidea.org/21/da6a9da0e239e1d5553599f9c433f22b";
 const NATIVE_BANNER_CONTAINER_ID =
-  "container-4535bf07e890f898672a18a2ceefa26d";
+  "container-da6a9da0e239e1d5553599f9c433f22b";
 
 export default function AdsterraNativeBanner({
   className = "",

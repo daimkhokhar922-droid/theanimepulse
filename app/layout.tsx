@@ -24,14 +24,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <AdsterraNativeBanner className="site-native-ad" />
         <Script
-          id="adsterra-primary-script"
-          src="https://abscloud.org/1/3d5a1771aa721a658312335bc8610059"
+          id="adsterra-popunder-script"
+          src="https://aarems.org/1/d03d521e1ac522488007815c857b73a7"
           data-cfasync="false"
           strategy="afterInteractive"
         />
         <Script
-          id="adsterra-secondary-script"
-          src="https://bauval.org/14/07f094447dafeb24f1d0588b826461f3"
+          id="adsterra-socialbar-script"
+          src="https://bancadeltempoidea.org/14/bd0c55fc2b8a283379a5728ed5dca168"
           data-cfasync="false"
           strategy="afterInteractive"
         />

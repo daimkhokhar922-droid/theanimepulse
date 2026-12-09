@@ -2,6 +2,7 @@
 
 import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";
+import AdsterraBanner from "@/components/AdsterraBanner";
 import ContentRow from "@/components/ContentRow";
 import HeroBanner from "@/components/HeroBanner";
 import Navbar from "@/components/Navbar";
@@ -61,6 +62,10 @@ export default function HomePage({ catalog }: HomePageProps) {
         search={search}
       />
       <HeroBanner onMoreInfo={setActiveShow} shows={featuredShows} />
+      <div aria-label="Advertisement" className="display-ad" role="complementary">
+        <span className="display-ad-label">ADVERTISEMENT</span>
+        <AdsterraBanner />
+      </div>
       <div className="browse-content">
         {search.trim() ? (
           <ContentRow eyebrow="SEARCH RESULTS" onMoreInfo={setActiveShow} onToggleSaved={toggleSaved} savedIds={savedIds} shows={filteredShows} title={`Matches for “${search.trim()}”`} />
@@ -81,7 +86,7 @@ export default function HomePage({ catalog }: HomePageProps) {
         <div className="footer-brand"><span className="brand-name"><b>THE</b> ANIME <strong>PULSE</strong></span><p>Your next favorite anime, K-drama and movie starts here.</p></div>
         <div className="footer-links"><b>BROWSE</b><a href="#anime">Anime</a><a href="#kdramas">K-Dramas</a><a href="#cartoons">Cartoons</a><a href="#movies">Movies</a></div>
         <div className="footer-links"><b>YOUR ACCOUNT</b><a href="#my-list">My List</a><a href="#trending">Search</a></div>
-        <div className="footer-meta"><span>© 2026 THE ANIME PULSE</span><a href="mailto:hello@theanimepulse.org">CONTACT</a><span>This product uses the TMDB API but is not endorsed or certified by TMDB.</span></div>
+        <div className="footer-meta"><span>© 2026 THE ANIME PULSE</span><a href="mailto:hello@theanimepulse.org">CONTACT</a><a href="https://directyp.org/4/168ede45bc9d9158f123df1ef4430225" rel="sponsored noopener noreferrer" target="_blank">SPONSORED LINK</a><span>This product uses the TMDB API but is not endorsed or certified by TMDB.</span></div>
       </footer>
       <ShowModal key={activeShow?.id ?? "closed"} onClose={() => setActiveShow(null)} onToggleSaved={toggleSaved} saved={activeShow ? savedIds.includes(activeShow.id) : false} show={activeShow} />
     </main>
