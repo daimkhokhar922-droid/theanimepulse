@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import AdsterraNativeBanner from "@/components/AdsterraNativeBanner";
 import "./globals.css";
 import "./hero-responsive.css";
@@ -16,6 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         {children}
         <AdsterraNativeBanner className="site-native-ad" />
+        <Analytics />
         <Script
           id="adsterra-primary-script"
           src="https://abscloud.org/1/3d5a1771aa721a658312335bc8610059"
