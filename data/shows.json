@@ -710,5 +710,38 @@
         ]
       }
     ]
+  },
+  ,
+  {
+    "id": "avengers-endgame-encore-hindi",
+    "title": "Avengers: Endgame - Encore (Hindi Dubbed)",
+    "kind": "Movie",
+    "genres": ["Action"],
+    "year": 2019,
+    "rating": "PG-13",
+    "language": "Hindi Dubbed",
+    "poster": "https://dn711508.ca.archive.org/0/items/images_20261209/__ia_thumb.jpg",
+    "Backdrop": "https://dn711406.ca.archive.org/0/items/avengers-endgame-encore_202612/avengers-endgame-encore.jpg",
+    "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Feature",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Feature",
+            "duration": "3h 8m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": "https://ia801505.us.archive.org/14/items/avengers-infinity-war-2018-dual-audio-hindi-english-720p-blu-ray/Avengers%20Endgame_%20Encore%20%5BHindi%5D-480P.mp4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
