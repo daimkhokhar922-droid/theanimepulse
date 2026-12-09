@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AdsterraNativeBanner from "@/components/AdsterraNativeBanner";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -10,7 +11,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        <AdsterraNativeBanner className="site-native-ad" />
+      </body>
     </html>
   );
 }
