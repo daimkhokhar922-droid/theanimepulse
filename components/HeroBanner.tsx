@@ -26,11 +26,12 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
   if (!show) return null;
 
   const playable = show.seasons.some((season) => season.episodes.some((episode) => episode.streams.length > 0));
+  const isLongTitle = show.title.length >= 28;
 
   return (
     <section
       aria-label={`Featured title: ${show.title}`}
-      className="hero-banner"
+      className={`hero-banner ${isLongTitle ? "is-long-title" : ""}`}
       id="home"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}

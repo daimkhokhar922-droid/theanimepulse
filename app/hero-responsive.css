@@ -1,0 +1,37 @@
+@media (max-width: 560px) {
+  .hero-backdrop {
+    background-position: center 32%;
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .hero-content h1 {
+    max-width: 340px;
+    margin: 0 0 10px;
+    font-size: clamp(32px, 8.5vw, 38px);
+    line-height: 1.02;
+    text-wrap: balance;
+  }
+
+  .hero-banner.is-long-title .hero-content {
+    max-width: 300px;
+  }
+
+  .hero-banner.is-long-title .hero-content h1 {
+    max-width: 300px;
+    margin-bottom: 8px;
+    font-size: clamp(25px, 7vw, 29px);
+    line-height: 1.06;
+  }
+
+  .hero-banner.is-long-title .hero-content > p:not(.hero-genres) {
+    margin: 8px 0 12px;
+    font-size: 10px;
+    line-height: 1.45;
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+}
