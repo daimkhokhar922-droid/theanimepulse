@@ -2,6 +2,7 @@
 
 import { AudioLines, Bookmark, Search } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import InstallAppButton from "@/components/InstallAppButton";
 
 const links = [
   ["Home", "#home"],
@@ -63,6 +64,7 @@ export default function Navbar({ search, onSearchChange }: NavbarProps) {
           <Bookmark size={18} />
           My List
         </a>
+        <InstallAppButton />
         <div aria-label="Profile" className="profile-avatar" title="Your profile">D</div>
       </div>
     </header>

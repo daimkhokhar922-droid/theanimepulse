@@ -90,6 +90,21 @@ a { color: inherit; text-decoration: none; }
 }
 .my-list-link:hover { color: white; }
 .my-list-link svg { color: #d5d5da; }
+.install-app-button { display: inline-flex; min-height: 34px; align-items: center; justify-content: center; gap: 7px; padding: 0 10px; border: 1px solid rgba(255,255,255,.2); border-radius: 3px; background: rgba(255,255,255,.06); color: #f2f2f3; font-size: 10px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.install-app-button svg { color: var(--red-bright); }
+.install-app-button:hover { border-color: var(--red); background: rgba(241,46,91,.12); }
+.install-help-backdrop { position: fixed; z-index: 100; inset: 0; display: grid; place-items: center; padding: 20px; background: rgba(3,3,5,.78); backdrop-filter: blur(7px); }
+.install-help-dialog { position: relative; width: min(390px, 100%); padding: 27px; border: 1px solid rgba(255,255,255,.16); border-radius: 4px; background: #151519; box-shadow: 0 24px 80px rgba(0,0,0,.62); }
+.install-help-close { position: absolute; top: 12px; right: 12px; display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid rgba(255,255,255,.15); border-radius: 50%; background: transparent; color: #ddd; cursor: pointer; }
+.install-help-close:hover { background: rgba(255,255,255,.1); }
+.install-help-kicker { color: var(--red-bright); font-size: 9px; font-weight: 750; letter-spacing: 1px; }
+.install-help-dialog h2 { margin: 8px 40px 8px 0; font-size: 22px; }
+.install-help-dialog > p { margin: 0; color: #b7b7be; font-size: 11px; line-height: 1.6; }
+.install-help-dialog ol { display: grid; gap: 11px; margin: 20px 0 0; padding: 0; list-style: none; counter-reset: install-step; }
+.install-help-dialog li { display: flex; align-items: center; gap: 11px; color: #ececef; font-size: 11px; line-height: 1.5; counter-increment: install-step; }
+.install-help-dialog li::before { display: grid; width: 24px; height: 24px; flex: 0 0 24px; place-items: center; border: 1px solid rgba(241,46,91,.45); border-radius: 50%; color: #ff8299; content: counter(install-step); font-size: 10px; font-weight: 700; }
+.install-help-dialog li svg { flex: 0 0 auto; color: #ff8299; }
+.install-help-note { padding-top: 13px; border-top: 1px solid rgba(255,255,255,.08); margin-top: 19px !important; color: #88888f !important; font-size: 9px !important; }
 
 /* Featured billboard */
 .hero-banner {
@@ -450,6 +465,32 @@ body.modal-open { overflow: hidden; }
   cursor: pointer;
 }
 .round-action:hover, .round-action.is-saved { border-color: var(--red); background: var(--red); }
+.review-section { padding: 19px 0 22px; border-top: 1px solid rgba(255,255,255,.09); border-bottom: 1px solid rgba(255,255,255,.09); margin: 0 0 24px; }
+.review-section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.review-section-heading h3 { margin: 5px 0 0; font-size: 17px; font-weight: 680; }
+.review-average { display: flex; align-items: center; gap: 6px; color: #ffcf69; }
+.review-average strong { color: #fff; font-size: 19px; font-variant-numeric: tabular-nums; }
+.review-average span { color: #a7a7ae; font-size: 9px; }
+.review-form { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: 12px; margin-top: 17px; }
+.review-rating-picker { display: grid; gap: 7px; color: #c8c8cd; font-size: 10px; }
+.review-rating-picker > div { display: flex; gap: 3px; }
+.review-rating-picker button { display: grid; width: 32px; height: 32px; place-items: center; padding: 0; border: 1px solid rgba(255,255,255,.15); border-radius: 2px; background: rgba(255,255,255,.04); color: #77777e; cursor: pointer; }
+.review-rating-picker button:hover, .review-rating-picker button.is-selected { border-color: rgba(255,207,105,.65); color: #ffcf69; }
+.review-field { display: grid; grid-column: 1 / -1; gap: 7px; color: #c8c8cd; font-size: 10px; }
+.review-field textarea { width: 100%; min-height: 76px; resize: vertical; padding: 10px 11px; border: 1px solid rgba(255,255,255,.14); border-radius: 3px; outline: 0; background: #101014; color: #f2f2f3; font-size: 11px; line-height: 1.5; }
+.review-field textarea::placeholder { color: #77777e; }
+.review-field textarea:focus-visible { border-color: rgba(255,207,105,.7); }
+.review-submit { display: inline-flex; min-height: 36px; align-items: center; justify-content: center; gap: 7px; padding: 0 12px; border: 0; border-radius: 3px; background: var(--red); color: #fff; font-size: 10px; font-weight: 700; cursor: pointer; }
+.review-submit:hover { background: var(--red-bright); }
+.review-submit:disabled { cursor: not-allowed; opacity: .5; }
+.review-notice, .review-message { margin: 14px 0 0; color: #a4a4ab; font-size: 10px; line-height: 1.5; }
+.review-message { color: #ffcf69; }
+.review-list { margin-top: 15px; }
+.review-item { padding: 13px 0 0; border-top: 1px solid rgba(255,255,255,.07); margin-top: 13px; }
+.review-item-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.review-stars { display: inline-flex; align-items: center; gap: 2px; color: #ffcf69; }
+.review-item time { color: #8c8c93; font-size: 9px; }
+.review-item p { margin: 8px 0 0; color: #d3d3d7; font-size: 11px; line-height: 1.6; overflow-wrap: anywhere; }
 .episode-heading {
   display: flex;
   align-items: flex-end;
@@ -561,6 +602,8 @@ body.modal-open { overflow: hidden; }
   .brand-name { font-size: 12px; }
   .brand-mark { width: 23px; }
   .nav-actions { gap: 5px; }
+  .install-app-button { width: 30px; min-height: 30px; padding: 0; }
+  .install-app-button span { display: none; }
   .language-switch { max-width: 95px; gap: 5px; overflow: hidden; font-size: 9px; }
   .language-switch span:last-child { overflow: hidden; text-overflow: ellipsis; }
   .profile-avatar { width: 27px; height: 27px; }
@@ -568,6 +611,7 @@ body.modal-open { overflow: hidden; }
   .nav-search input { width: 0; padding: 0; opacity: 0; }
   .nav-search:focus-within { position: absolute; top: 11px; right: 118px; z-index: 3; width: 162px; border-color: rgba(255,255,255,.2); background: #101014; }
   .nav-search:focus-within input { width: 116px; padding-right: 10px; opacity: 1; }
+  .install-help-dialog { padding: 23px 20px; }
   .main-nav { gap: 20px; padding-bottom: 9px; }
   .nav-link { font-size: 10px; }
   .hero-banner { min-height: 690px; min-height: 79svh; align-items: flex-end; padding: 162px 6% 66px; background-position: 55% center; }

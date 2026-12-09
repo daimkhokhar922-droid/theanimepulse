@@ -26,6 +26,12 @@ To enable persistent stats, create a Supabase project and run [`supabase/schema.
 
 Stats remain unavailable until Supabase is configured. The app does not show a fabricated percentage when there is no rating data.
 
+## Ratings & Reviews
+
+Title details include anonymous 1-5 star ratings and reviews. Each browser ID can publish or update one review per title; the ten most recently updated reviews and the title-wide average are shown. Browser IDs are not verified accounts, so reviews should not be treated as verified-person feedback.
+
+The reviews table and RPC functions are included in [`supabase/schema.sql`](supabase/schema.sql). Apply the updated schema to the Supabase project and configure `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` before reviews can be loaded or submitted. Review text is limited to 500 characters.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
