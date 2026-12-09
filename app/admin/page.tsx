@@ -18,24 +18,8 @@ export default function AdminPage() {
     try {
       const response = await fetch("/api/catalog", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          ...(data.get("adminToken") ? { "x-admin-token": String(data.get("adminToken")) } : {}),
-        },
-        body: JSON.stringify({
-          title: data.get("title"),
-          kind: data.get("kind"),
-          year: Number(data.get("year")),
-          rating: data.get("rating"),
-          language: data.get("language"),
-          genre: data.get("genre"),
-          description: data.get("description"),
-          poster: data.get("poster"),
-          backdrop: data.get("backdrop") || data.get("poster"),
-          streamUrl: data.get("streamUrl"),
-          streamType: data.get("streamType"),
-          duration: data.get("duration"),
-        }),
+        headers: data.get("adminToken") ? { "x-admin-token": String(data.get("adminToken")) } : undefined,
+        body: data,
       });
 
       const result = await response.json();
@@ -82,6 +66,11 @@ export default function AdminPage() {
           <div className="admin-grid">
             <label><span>Stream type</span><select name="streamType" defaultValue="mp4"><option value="mp4">MP4</option><option value="hls">HLS</option></select></label>
             <label><span>Stream URL</span><input name="streamUrl" placeholder="https://.../video.mp4" type="url" required /></label>
+          </div>
+          <label><span>Subtitle file</span><input accept=".vtt,text/vtt" name="subtitleFile" type="file" /><small className="admin-help-text">Optional WebVTT (.vtt), maximum 1 MB.</small></label>
+          <div className="admin-grid">
+            <label><span>Subtitle language code</span><input name="subtitleLanguage" defaultValue="en" placeholder="en or hi" /></label>
+            <label><span>Subtitle label</span><input name="subtitleLabel" defaultValue="English" placeholder="English" /></label>
           </div>
           <label><span>Admin token</span><input name="adminToken" placeholder="Upload token (if configured)" type="password" /></label>
 
