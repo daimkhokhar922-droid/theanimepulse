@@ -2,6 +2,7 @@
 
 import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";
+import AdsterraNativeBanner from "@/components/AdsterraNativeBanner";
 import ContentRow from "@/components/ContentRow";
 import HeroBanner from "@/components/HeroBanner";
 import Navbar from "@/components/Navbar";
@@ -61,6 +62,7 @@ export default function HomePage({ catalog }: HomePageProps) {
         search={search}
       />
       <HeroBanner onMoreInfo={setActiveShow} shows={featuredShows} />
+      <AdsterraNativeBanner />
       <div className="browse-content">
         {search.trim() ? (
           <ContentRow eyebrow="SEARCH RESULTS" onMoreInfo={setActiveShow} onToggleSaved={toggleSaved} savedIds={savedIds} shows={filteredShows} title={`Matches for “${search.trim()}”`} />
