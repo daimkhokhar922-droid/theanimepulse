@@ -76,7 +76,9 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
   const progressKey = `streamo:progress:${show.slug}:${seasonNumber}:${episode?.episodeNumber ?? episodeNumber}`;
   const watchedSecondsKey = `${progressKey}:played`;
   const episodeKey = `s${seasonNumber}e${episode?.episodeNumber ?? episodeNumber}`;
-  const subtitles = episode?.subtitles ?? [];
+  const subtitles = episode?.subtitles?.flatMap((track, sourceIndex) =>
+    track.url.trim() ? [{ ...track, sourceIndex }] : [],
+  ) ?? [];
 
   useEffect(() => {
     const video = videoRef.current;
@@ -465,7 +467,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
               onTimeUpdate={handleTimeUpdate}
             >
               {stream?.type === "mp4" && <source src={stream.url} type="video/mp4" />}
-              {subtitles.map((track, index) => <track key={`${track.language}-${index}`} kind="subtitles" label={track.label} src={track.url} srcLang={track.language} />)}
+              {subtitles.map((track) => <track key={`${track.language}-${track.sourceIndex}`} kind="subtitles" label={track.label} src={`/api/subtitles?slug=${encodeURIComponent(show.slug)}&season=${seasonNumber}&episode=${episode?.episodeNumber ?? episodeNumber}&track=${track.sourceIndex}`} srcLang={track.language} />)}
             </video>
             {streamError && <div className="video-error" role="alert">{streamError}</div>}
             {!isPlaying && !streamError && <button aria-label="Play" className="center-play" onClick={togglePlayback} type="button"><Play fill="currentColor" size={28} /></button>}

@@ -85,5 +85,8 @@ export default function HomePage({ catalog }: HomePageProps) {
       </footer>
       <ShowModal key={activeShow?.id ?? "closed"} onClose={() => setActiveShow(null)} onToggleSaved={toggleSaved} saved={activeShow ? savedIds.includes(activeShow.id) : false} show={activeShow} />
     </main>
-  );
+   );
 }
+
+
+
