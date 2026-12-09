@@ -747,13 +747,13 @@
   {
     "id": "death-note-hindi-dubbed-season-01",
     "title": "Death Note (Hindi Dubbed)-Season 01",
-    "kind": "Series",
+    "kind": "ANIME",
     "genres": ["Supernatural"],
     "year": 2006,
     "rating": "TV-14",
     "language": "Hindi Dubbed",
-    "poster": "https://archive.org/download/death_note_poster/poster.jpg",
-    "banner": "https://archive.org/download/death-note-backdrop/backdrop.jpg",
+    "poster": "https://archive.org/download/wp5000425-death-note-4k-android-wallpapers-Picsart-AiImageEnhancer/wp5000425-death-note-4k-android-wallpapers-Picsart-AiImageEnhancer.jpg",
+    "Backdrop": "https://archive.org/download/death-note-4k-8kf9voz9qu5vsqlz/death-note-4k-8kf9voz9qu5vsqlz.jpg",
     "description": "An intelligent high school student goes on a secret crusade to eliminate criminals from the world after discovering a notebook that kills anyone whose name is written in it.",
     "seasons": [
       {
@@ -768,7 +768,7 @@
               {
                 "serverName": "Fast",
                 "type": "mp4",
-                "url": ""
+                "url": "https://ia600606.us.archive.org/10/items/death-note-s-01-e-02-confrontation-1080p-x-265-multi-audio/Death%20Note%20S01E01%20-%20Rebirth%20%5B1080p%5D%20x265%20Multi%20Audio.mp4"
               }
             ],
             "subtitles": [
