@@ -2247,7 +2247,343 @@
         ]
       }
     ]
+  },
+  [
+  {
+    "id": "classroom-of-the-elite-season-04",
+    "title": "Classroom of the Elite (Hindi Dubbed)-Season 04",
+    "kind": "ANIME",
+    "genres": ["Thriller"],
+    "year": 2026,
+    "rating": "PG-13",
+    "language": "Hindi Dubbed",
+    "poster": "https://ia600803.us.archive.org/3/items/thumb-1920-1412149/classroom-of-the-elite-season-4-key-visual-april-2026-v0-i11i8nvlgj1g1.webp",
+    "Backdrop": "https://archive.org/download/thumb-1920-1412149/thumb-1920-1412149.jpg",
+    "description": "Entering their second year at Tokyo Metropolitan Advanced Nurturing High School, Kiyotaka Ayanokoji and Class 2-D face new first-year rivals, high-stakes special exams, and hidden conspiracies.",
+    "seasons": [
+      {
+        "number": 4,
+        "title": "Season 4",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "The Second Year Begins",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "Partner Exam",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "Hidden Bounty",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "White Room Enforcer",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Calculating Odds",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "Uninhabited Island Survival",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "Designated Areas",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "Alliances and Betrayals",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Clash of the First-Years",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "The Acting Director's Move",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Showdown in the Rain",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "The Final Day",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "title": "True Strength",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
+]
+
+
 
 
