@@ -3195,8 +3195,2161 @@
         ]
       }
     ]
+  },
+  {
+    "id": "fullmetal-alchemist-brotherhood-season-01",
+    "title": "Fullmetal Alchemist: Brotherhood (Hindi Dubbed)-Season 01",
+    "kind": "ANIME",
+    "genres": ["Action"],
+    "year": 2009,
+    "rating": "TV-14",
+    "language": "Hindi Dubbed",
+    "poster": "https://dn711603.ca.archive.org/0/items/1641028-1920x-1080-desktop-1080p-fullmetal-alchemist-anime-background/160464.webp",
+    "Backdrop": "https://ia803201.us.archive.org/1/items/1641028-1920x-1080-desktop-1080p-fullmetal-alchemist-anime-background/1641028-1920x1080-desktop-1080p-fullmetal-alchemist-anime-background.jpg",
+    "description": "Two brothers search for a Philosopher's Stone after an attempt to revive their deceased mother goes awry and leaves them in damaged physical forms.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Fullmetal Alchemist",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "The First Day",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "City of Heresy",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "An Alchemist's Anguish",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Rain of Sorrows",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "Road of Hope",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "Hidden Truths",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "The Fifth Laboratory",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Created Feelings",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "Separate Destinations",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Miracle at Rush Valley",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "One is All, All is One",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "title": "Beasts of Dublith",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "title": "Those Who Lurk Underground",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "title": "Envoy from the East",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "title": "Footsteps of a Comrade-in-Arms",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "title": "Cold Flame",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "title": "The Arrogant Palm of a Small Human",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 19,
+            "title": "Death of the Undying",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "title": "Father Before the Grave",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "title": "Advance of the Fool",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "title": "Backs in the Distance",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "title": "Girl on the Battlefield",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "title": "Inside the Belly",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 25,
+            "title": "Doorway of Darkness",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "title": "Reunion",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "title": "Interlude Party",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 28,
+            "title": "Father",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "title": "Struggle of the Fool",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "title": "The Ishvalan War of Extermination",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "title": "The 520 Cenz Promise",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 32,
+            "title": "The Führer's Son",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 33,
+            "title": "The Northern Wall of Briggs",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 34,
+            "title": "Ice Queen",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 35,
+            "title": "The Shape of This Country",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 36,
+            "title": "Family Portrait",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 37,
+            "title": "The First Homunculus",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 38,
+            "title": "Conflict at Baschool",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 39,
+            "title": "Daydream",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 40,
+            "title": "Homunculus (The Dwarf in the Flask)",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 41,
+            "title": "The Abyss",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 42,
+            "title": "Signs of a Counteroffensive",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 43,
+            "title": "Bite of the Ant",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 44,
+            "title": "Revving at Full Throttle",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 45,
+            "title": "The Promised Day",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 46,
+            "title": "Looming Shadows",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 47,
+            "title": "Emissary of Darkness",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 48,
+            "title": "The Oath in the Tunnel",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 49,
+            "title": "Filial Affection",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 50,
+            "title": "Upheaval in Central",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 51,
+            "title": "The Immortal Legion",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 52,
+            "title": "Combined Strength",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 53,
+            "title": "Flame of Vengeance",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 54,
+            "title": "Beyond the Inferno",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 55,
+            "title": "The Adults' Way of Life",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 56,
+            "title": "The Return of the Führer",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 57,
+            "title": "Eternal Leave",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 58,
+            "title": "Sacrifices",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 59,
+            "title": "Lost Light",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 60,
+            "title": "Eye of Heaven, Gateway of Earth",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 61,
+            "title": "He Who Would Swallow God",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 62,
+            "title": "A Fierce Counterattack",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 63,
+            "title": "The Other Side of the Gateway",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 64,
+            "title": "Journey's End",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "steins-gate-season-01",
+    "title": "Steins;Gate (Hindi Dubbed)-Season 01",
+    "kind": "ANIME",
+    "genres": ["Sci-Fi"],
+    "year": 2011,
+    "rating": "TV-14",
+    "language": "Hindi Dubbed",
+    "poster": "https://dn710303.ca.archive.org/0/items/7pxx-mq-3x-k-9bi-fra-yi-7-thx-s-6-zbpi/7pxxMq3xK9biFRaYi7ThxS6ZBpi.webp",
+    "Backdrop": "https://dn710303.ca.archive.org/0/items/7pxx-mq-3x-k-9bi-fra-yi-7-thx-s-6-zbpi/thumb-1920-808923.jpg",
+    "description": "After discovering time travel through a modified microwave, a self-proclaimed mad scientist and his friends find themselves pursued by a shadowy organization, forcing him to repeatedly alter the past to save those he loves.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Turning Point",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "Time Travel Paranoia",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "Parallel World Paranoia",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "Interpreter Rendezvous",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Starmine Rendezvous",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "Butterfly Effect's Divergence",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "Divergence Singularity",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "Chaos Theory Homeostasis I",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Chaos Theory Homeostasis II",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "Chaos Theory Homeostasis III",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Dogma in Event Horizon",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "Dogma in Ergosphere",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "title": "Metaphysics Necrosis",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "title": "Physically Necrosis",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "title": "Missing Link Necrosis",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "title": "Sacrificial Necrosis",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "title": "Made in Complex",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "title": "Fractal Androgyny",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 19,
+            "title": "Endless Apoptosis",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "title": "Finalize Apoptosis",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "title": "Paradox Meltdown",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "title": "Being Meltdown",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "title": "Open the Steins Gate",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "title": "Achievement Point",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
+
 
 
 
