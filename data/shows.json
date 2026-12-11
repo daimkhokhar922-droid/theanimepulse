@@ -2579,6 +2579,622 @@
         ]
       }
     ]
+  },
+  {
+    "id": "firefly-wedding-season-01",
+    "title": "Firefly Wedding (Hindi Dubbed)-Season 01",
+    "kind": "ANIME",
+    "genres": ["Romance"],
+    "year": 2026,
+    "rating": "PG-13",
+    "language": "Hindi Dubbed",
+    "poster": "https://dn710502.ca.archive.org/0/items/whRrGYThCiGOvSu2AkaI5HBad2C/whRrGYThCiGOvSu2AkaI5HBad2C.webp",
+    "Backdrop": "https://ia801906.us.archive.org/19/items/whRrGYThCiGOvSu2AkaI5HBad2C/FireflyWedding_S1_BaseAsset_TeaserVisual2_16x9_3840x2160_LogoRight_Copyright_en-US.webp",
+    "description": "In the Meiji era, Satoko Kirigaya, a noblewoman with a short life expectancy, is kidnapped by a ruthless assassin. To survive and escape her captors, she strikes a desperate bargain by proposing marriage to her deadly abducter.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "The Proposal of a Dying Bride",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "A Contract Written in Blood",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "The Assassin's Devotion",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "Shadows of the Yoshiwara",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Fleeting Like a Firefly",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "A Fake Couple's Vow",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "The Price of Loyalty",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "Whispers in the Dark",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Beyond the Island",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "The Kirigaya Heirloom",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Obsession and Grace",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "Until the Last Spark Fades",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-apothecary-diaries-season-03",
+    "title": "The Apothecary Diaries (Hindi Dubbed)-Season 03",
+    "kind": "ANIME",
+    "genres": ["Mystery"],
+    "year": 2026,
+    "rating": "PG-13",
+    "language": "Hindi Dubbed",
+    "poster": "https://ia600103.us.archive.org/28/items/the-apothecary-diaries-season-3-key-visual-v0-2xskjxlcxijh1/the-apothecary-diaries-season-3-key-visual-v0-2xskjxlcxijh1.webp",
+    "banner": "https://ia600103.us.archive.org/28/items/the-apothecary-diaries-season-3-key-visual-v0-2xskjxlcxijh1/fa7dbe23cf9d444d8dbbc8362cff4367c3a0ff41fe93c48fa9feb3b42dfd4fa4._SX1080_FMjpg_.jpg",
+    "description": "Maomao continues her work as a sharp-witted apothecary and poison taster, unraveling deeper political conspiracies, royal intrigues, and medical mysteries within and beyond the imperial court.",
+    "seasons": [
+      {
+        "number": 3,
+        "title": "Season 3",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Whispers in the Inner Court",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "The Fragrant Herb",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "A Trace of Venom",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "The Western Capital",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Shadow of the La Clan",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "The Banquet's Secret",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "Silver Needle",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "A Moonlit Deduction",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "The Apothecary's Prescription",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "Crimson Silk",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "The Unspoken Vow",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "Beyond the Palace Walls",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
 
