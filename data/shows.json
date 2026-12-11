@@ -2248,7 +2248,6 @@
       }
     ]
   },
-  [
   {
     "id": "classroom-of-the-elite-season-04",
     "title": "Classroom of the Elite (Hindi Dubbed)-Season 04",
@@ -2259,7 +2258,7 @@
     "language": "Hindi Dubbed",
     "poster": "https://ia600803.us.archive.org/3/items/thumb-1920-1412149/classroom-of-the-elite-season-4-key-visual-april-2026-v0-i11i8nvlgj1g1.webp",
     "Backdrop": "https://archive.org/download/thumb-1920-1412149/thumb-1920-1412149.jpg",
-    "description": "Entering their second year at Tokyo Metropolitan Advanced Nurturing High School, Kiyotaka Ayanokoji and Class 2-D face new first-year rivals, high-stakes special exams, and hidden conspiracies.",
+    "description": "Advancing to his second year at Tokyo Metropolitan Advanced Nurturing High School, Kiyotaka Ayanokoji faces fierce new first-year opponents, a ruthless student council president, and a hidden White Room enforcer.",
     "seasons": [
       {
         "number": 4,
@@ -2267,7 +2266,7 @@
         "episodes": [
           {
             "number": 1,
-            "title": "The Second Year Begins",
+            "title": "Episode 1",
             "duration": "24m",
             "streams": [
               {
@@ -2291,7 +2290,7 @@
           },
           {
             "number": 2,
-            "title": "Partner Exam",
+            "title": "Episode 2",
             "duration": "24m",
             "streams": [
               {
@@ -2315,7 +2314,7 @@
           },
           {
             "number": 3,
-            "title": "Hidden Bounty",
+            "title": "Episode 3",
             "duration": "24m",
             "streams": [
               {
@@ -2339,7 +2338,7 @@
           },
           {
             "number": 4,
-            "title": "White Room Enforcer",
+            "title": "Episode 4",
             "duration": "24m",
             "streams": [
               {
@@ -2363,7 +2362,7 @@
           },
           {
             "number": 5,
-            "title": "Calculating Odds",
+            "title": "Episode 5",
             "duration": "24m",
             "streams": [
               {
@@ -2387,7 +2386,7 @@
           },
           {
             "number": 6,
-            "title": "Uninhabited Island Survival",
+            "title": "Episode 6",
             "duration": "24m",
             "streams": [
               {
@@ -2411,7 +2410,7 @@
           },
           {
             "number": 7,
-            "title": "Designated Areas",
+            "title": "Episode 7",
             "duration": "24m",
             "streams": [
               {
@@ -2435,7 +2434,7 @@
           },
           {
             "number": 8,
-            "title": "Alliances and Betrayals",
+            "title": "Episode 8",
             "duration": "24m",
             "streams": [
               {
@@ -2459,7 +2458,7 @@
           },
           {
             "number": 9,
-            "title": "Clash of the First-Years",
+            "title": "Episode 9",
             "duration": "24m",
             "streams": [
               {
@@ -2483,7 +2482,7 @@
           },
           {
             "number": 10,
-            "title": "The Acting Director's Move",
+            "title": "Episode 10",
             "duration": "24m",
             "streams": [
               {
@@ -2507,7 +2506,7 @@
           },
           {
             "number": 11,
-            "title": "Showdown in the Rain",
+            "title": "Episode 11",
             "duration": "24m",
             "streams": [
               {
@@ -2531,7 +2530,7 @@
           },
           {
             "number": 12,
-            "title": "The Final Day",
+            "title": "Episode 12",
             "duration": "24m",
             "streams": [
               {
@@ -2555,7 +2554,7 @@
           },
           {
             "number": 13,
-            "title": "True Strength",
+            "title": "Episode 13",
             "duration": "24m",
             "streams": [
               {
@@ -2581,7 +2580,6 @@
       }
     ]
   }
-]
 ]
 
 

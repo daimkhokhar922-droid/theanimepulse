@@ -56,9 +56,10 @@ function getShowType(kind = ""): Show["type"] {
 }
 
 function toShow(upload: UploadedShow): Show {
-  const year = typeof upload.year === "number"
+const year =
+  typeof upload.year === "number"
     ? upload.year
-    : Number(upload.year.match(/\d{4}/)?.[0]) || 0;
+    : Number(String(upload.year ?? "").match(/\d{4}/)?.[0]) || 0;
   const posterImage = upload.posterImage ?? upload.poster ?? upload.Poster ?? "";
 
   return {
@@ -73,10 +74,11 @@ function toShow(upload: UploadedShow): Show {
     bannerImage: upload.bannerImage ?? upload.backdrop ?? upload.Backdrop ?? posterImage,
     posterImage,
     description: upload.description,
-    seasons: upload.seasons.map((season) => ({
-      seasonNumber: season.number,
-      title: season.title ?? `Season ${season.number}`,
-      episodes: (season.episodes ?? []).map((episode): Episode => ({
+    seasons: (Array.isArray(upload.seasons) ? upload.seasons : []).map((season) => ({
+  seasonNumber: season.number,
+  title: season.title ?? `Season ${season.number}`,
+  episodes: (Array.isArray(season.episodes) ? season.episodes : []).map((episode): Episode => ({
+    ...episode,
         episodeNumber: episode.number,
         title: episode.description ?? episode.title ?? `Episode ${episode.number}`,
         duration: episode.duration ?? "",
