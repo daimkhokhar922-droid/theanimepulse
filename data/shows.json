@@ -8540,101 +8540,94 @@
   ]
 },
   {
-    "id": "avengers-grimm-time-wars-2018-hindi-dubbed",
-    "title": "Avengers Grimm: Time Wars (Hindi Dubbed)",
-    "kind": "Movie",
-    "genres": ["Action"],
-    "year": 2018,
-    "rating": "PG-13",
-    "language": "Hindi Dubbed",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTolSa9m3ITLGGJSPs8gZPqCt26_Ul84nz5rgivX26abQ&s=10",
-    "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKCIF8QEEhiUFp6f8iFAqljJf6eboYORRab0dLjcdvfA&s=10",
-    "description": "When Rumpelstiltskin tries to take over Earth once and for all, The Avengers Grimm must track him down through time in order to defeat him.",
-    "duration": "1h 28m",
-    "streams": [
-      {
-        "serverName": "Fast",
-        "type": "iframe",
-        "url": "https://player.abyssplayer.com/iuUZxUGBJ"
-      }
-    ],
-    "subtitles": [
-      {
-        "label": "English",
-        "language": "en",
-        "url": ""
-      },
-      {
-        "label": "Hindi",
-        "language": "hi",
-        "url": ""
-      }
-    ]
-  },
-  {
-    "id": "captain-america-the-winter-soldier-2014-hindi-dubbed",
-    "title": "Captain America: The Winter Soldier (Hindi Dubbed)",
-    "kind": "Movie",
-    "genres": ["Action"],
-    "year": 2014,
-    "rating": "PG-13",
-    "language": "Hindi Dubbed",
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWY1NjFmNDItZDhmOC00NjI1LWE0ZDItMTM0MjBjZThiOTQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQShrdIaXJbCMpzOMKuBxDQvVVYChzzfBtmUFnt7WTZO-WxmLlqbVGQghM&s=10",
-    "description": "While adjusting to modern life in Washington, D.C., Steve Rogers uncovers a hidden conspiracy inside S.H.I.E.L.D. and teams up with Natasha Romanoff and Sam Wilson to stop a dangerous assassin known as the Winter Soldier.",
-    "duration": "2h 16m",
-    "streams": [
-      {
-        "serverName": "Fast",
-        "type": "iframe",
-        "url": "https://player.abyssplayer.com/-bl4Z2L_G"
-      }
-    ],
-    "subtitles": [
-      {
-        "label": "English",
-        "language": "en",
-        "url": ""
-      },
-      {
-        "label": "Hindi",
-        "language": "hi",
-        "url": ""
-      }
-    ]
-  },
-  {
-    "id": "avengers-infinity-war-2018-hindi-dubbed",
-    "title": "Avengers: Infinity War (Hindi Dubbed)",
-    "kind": "Movie",
-    "genres": ["Action"],
-    "year": 2018,
-    "rating": "PG-13",
-    "language": "Hindi Dubbed",
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_FMjpg_UX1000_.jpg",
-    "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyyIJDkwDkY3GMTGltTzS_HSBU-tmPZ4n7GF9KfEoykbqNbs1TeVUjyqx8&s=10",
-    "description": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
-    "duration": "2h 29m",
-    "streams": [
-      {
-        "serverName": "Fast",
-        "type": "iframe",
-        "url": "https://player.abyssplayer.com/rJyQ1Hqn5"
-      }
-    ],
-    "subtitles": [
-      {
-        "label": "English",
-        "language": "en",
-        "url": ""
-      },
-      {
-        "label": "Hindi",
-        "language": "hi",
-        "url": ""
-      }
-    ]
-  },
+  "id": "avengers-grimm-time-wars-2018-hindi-dubbed",
+  "title": "Avengers Grimm: Time Wars (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2018,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHfzhSvcqTYumjVFn1a11_khGZFg9lf8uvNtyd5kc01oeZcKlzSRKkRL0&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/94803e1e3a151375a7eafc8221696170cb3fad16b6f87d63a521d5c760ec48d8.jpg",
+  "description": "When Rumpelstiltskin tries to take over Earth once and for all, The Avengers Grimm must track him down through time in order to defeat him.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Avengers Grimm: Time Wars (Hindi Dubbed)",
+          "duration": "1h 28m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/94803e1e3a151375a7eafc8221696170cb3fad16b6f87d63a521d5c760ec48d8.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/iuUZxUGBJ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},{
+  "id": "avengers-infinity-war-2018-hindi-dubbed",
+  "title": "Avengers: Infinity War (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2018,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM9TbxAf-nQ_7WcBLbZSXfAIYi9fwMZ9WJ9-vpFqcXAlEiVrbhlv9gRchN&s=10",
+  "Backdrop": "https://cdn.marvel.com/content/2x/avengersinfinitywar_lob_mas_hlf_01_3.webp",
+  "description": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Avengers: Infinity War (Hindi Dubbed)",
+          "duration": "2h 29m",
+          "thumbnail": "https://cdn.marvel.com/content/2x/avengersinfinitywar_lob_mas_hlf_01_3.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/rJyQ1Hqn5"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
   {
   "id": "avengers-age-of-ultron-2015-hindi-dubbed",
   "title": "Avengers: Age of Ultron (Hindi Dubbed)",
