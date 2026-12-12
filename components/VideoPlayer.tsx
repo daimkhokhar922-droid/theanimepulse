@@ -466,8 +466,11 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
               ref={videoRef}
               onTimeUpdate={handleTimeUpdate}
             >
-              {stream?.type === "mp4" && <source src={stream.url} type="video/mp4" />}
-              {subtitles.map((track) => <track key={`${track.language}-${track.sourceIndex}`} kind="subtitles" label={track.label} src={`/api/subtitles?slug=${encodeURIComponent(show.slug)}&season=${seasonNumber}&episode=${episode?.episodeNumber ?? episodeNumber}&track=${track.sourceIndex}`} srcLang={track.language} />)}
+              {stream?.type === "mp4" && Boolean(stream?.url?.trim()) && (
+              <source src={stream.url.trim()} type="video/mp4" />
+                                                                  
+                                                                )}             
+             {subtitles.map((track) => <track key={`${track.language}-${track.sourceIndex}`} kind="subtitles" label={track.label} src={`/api/subtitles?slug=${encodeURIComponent(show.slug)}&season=${seasonNumber}&episode=${episode?.episodeNumber ?? episodeNumber}&track=${track.sourceIndex}`} srcLang={track.language} />)}
             </video>
             {streamError && <div className="video-error" role="alert">{streamError}</div>}
             {!isPlaying && !streamError && <button aria-label="Play" className="center-play" onClick={togglePlayback} type="button"><Play fill="currentColor" size={28} /></button>}
