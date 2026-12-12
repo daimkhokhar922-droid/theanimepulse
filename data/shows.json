@@ -8292,7 +8292,7 @@
       {
         "serverName": "Fast",
         "type": "iframe",
-        "url": ""
+        "url": "https://player.abyssplayer.com/LcwcCxARx"
       }
     ],
     "subtitles": [
@@ -8373,5 +8373,39 @@
       ]
     }
   ]
+},
+{
+  "id": "street-fighter-2026",
+  "slug": "street-fighter-2026",
+  "title": "Street Fighter",
+  "kind": "movie",
+  "genres": ["Action", "Martial Arts", "Adventure"],
+  "language": "English",
+  "year": 2026,
+  "rating": "PG-13",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWUxOWI3YTgtNjVhNy00OTcyLThiYzgtYTA2YzYxMDdiMTc0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSFFuAD1GlRH8zGndfeflcHKKW4uWMgQ70HLkEfB5yQ1ndtzUqBMom9bd9&s=10",
+  "description": "Martial artists from around the world compete in a high-stakes tournament where fighters clash for honor, survival, and global supremacy.",
+  "seasons": [
+    {
+      "number": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Street Fighter (2026)",
+          "duration": "2h 00m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "YOUR_ABYSS_EMBED_URL_HERE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
+
