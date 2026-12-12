@@ -8340,5 +8340,38 @@
       ]
     }
   ]
+},
+{
+  "id": "pyaade-2026",
+  "slug": "pyaade-2026",
+  "title": "Pyaade",
+  "kind": "movie",
+  "genres": ["Crime", "Suspense", "Thriller"],
+  "language": "Hindi",
+  "year": 2026,
+  "rating": "UA16+",
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/PYYADDEE-df93abf0-e328-11f1-8c46-d33eb84fe5ca.jpg?im=Resize,width=400",
+  "Backdrop": "https://cdn.district.in/movies-assets/images/cinema/PYADEE-HORI-9b371480-ec90-11f1-bdcd-0debb5a30910.jpg",
+  "description": "A suspense thriller following an investigation where hidden forces manipulate events from behind the scenes.",
+  "seasons": [
+    {
+      "number": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Pyaade (2026)",
+          "duration": "2h 5m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/2moMHVMDoZ"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
