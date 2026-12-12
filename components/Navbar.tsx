@@ -10,7 +10,6 @@ const links = [
   ["K-Dramas", "#kdramas"],
   ["Cartoons", "#cartoons"],
   ["Movies", "#movies"],
-  ["Series", "#series"],
 ];
 
 interface NavbarProps {
