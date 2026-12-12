@@ -8636,37 +8636,50 @@
     ]
   },
   {
-    "id": "avengers-age-of-ultron-2015-hindi-dubbed",
-    "title": "Avengers: Age of Ultron (Hindi Dubbed)",
-    "kind": "Movie",
-    "genres": ["Action"],
-    "year": 2015,
-    "rating": "PG-13",
-    "language": "Hindi Dubbed",
-    "poster": "https://m.media-amazon.com/images/M/MV5BODBhYTg1NGQtNGVmNS00ZTdiLThjYTYtZDFkNzRiNTZmNDZjXkEyXkFqcGc@._V1_.jpg",
-    "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkApyqvk58b9VXhC_knQZhXxqq7P75WhM3TBljmBC7EbdK_lwgTV-tbzX7&s=10",
-    "description": "When Tony Stark and Bruce Banner try to jump-start a dormant peacekeeping program called Ultron, things go horribly wrong and it's up to Earth's mightiest heroes to stop the villainous Ultron from enacting his terrible plan.",
-    "duration": "2h 21m",
-    "streams": [
-      {
-        "serverName": "Fast",
-        "type": "iframe",
-        "url": "https://player.abyssplayer.com/AX-HgNQhd"
-      }
-    ],
-    "subtitles": [
-      {
-        "label": "English",
-        "language": "en",
-        "url": ""
-      },
-      {
-        "label": "Hindi",
-        "language": "hi",
-        "url": ""
-      }
-    ]
-  }
+  "id": "avengers-age-of-ultron-2015-hindi-dubbed",
+  "title": "Avengers: Age of Ultron (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2015,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODBhYTg1NGQtNGVmNS00ZTdiLThjYTYtZDFkNzRiNTZmNDZjXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkApyqvk58b9VXhC_knQZhXxqq7P75WhM3TBljmBC7EbdK_lwgTV-tbzX7&s=10",
+  "description": "When Tony Stark and Bruce Banner try to jump-start a dormant peacekeeping program called Ultron, things go horribly wrong and it's up to Earth's mightiest heroes to stop the villainous Ultron from enacting his terrible plan.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Avengers: Age of Ultron (Hindi Dubbed)",
+          "duration": "2h 21m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkApyqvk58b9VXhC_knQZhXxqq7P75WhM3TBljmBC7EbdK_lwgTV-tbzX7&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/AX-HgNQhd"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
 ]
 
 
