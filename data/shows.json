@@ -8291,7 +8291,7 @@
     "streams": [
       {
         "serverName": "Fast",
-        "type": "mp4",
+        "type": "iframe",
         "url": "https://player.abyssplayer.com/LcwcCxARx"
       }
     ],
