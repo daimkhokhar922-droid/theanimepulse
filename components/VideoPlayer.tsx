@@ -18,7 +18,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type SyntheticEvent } from "react";
 import type { Episode, Show } from "@/types/show";
 
-const PLAY_DIRECT_LINK = "https://asiafilm.org/4/d007a926df11f561b8c0191e626f9290";
+const PLAY_DIRECT_LINK = "https://directyp.org/4/168ede45bc9d9158f123df1ef4430225";
 
 function formatTime(seconds: number) {
   if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
