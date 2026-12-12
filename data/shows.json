@@ -8275,6 +8275,39 @@
         ]
       }
     ]
+  },
+  {
+    "id": "om-operation-mole-hindi-dubbed",
+    "title": "O.M: Operation Mole (Hindi Dubbed)",
+    "kind": "Movie",
+    "genres": ["Action"],
+    "year": 2026,
+    "rating": "UA 16+",
+    "language": "Hindi Dubbed",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzhmNTM4MzEtODBmZi00YmQ1LThiMzEtMWQ2YWM0YTAxOGIzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "Backdrop": "https://cdn.district.in/movies-assets/images/cinema/OM-cover%20(1)-e32b4020-e03f-11f1-b2d9-cbe6fb95f8c5-ec89d600-e40d-11f1-aa38-896ebc50bd4c.webp",
+    "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate as a covert task force launches Operation Mole to dismantle the cartel from within.",
+    "duration": "2h 58m",
+    "streams": [
+      {
+        "serverName": "Fast",
+        "type": "mp4",
+        "url": "https://player.abyssplayer.com/LcwcCxARx"
+      }
+    ],
+    "subtitles": [
+      {
+        "label": "English",
+        "language": "en",
+        "url": ""
+      },
+      {
+        "label": "Hindi",
+        "language": "hi",
+        "url": ""
+      }
+    ]
   }
 ]
+
 
