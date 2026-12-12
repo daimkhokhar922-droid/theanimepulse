@@ -5347,8 +5347,1609 @@
         ]
       }
     ]
+  },
+  {
+    "id": "hunter-x-hunter-2011-season-01",
+    "title": "Hunter x Hunter (Hindi Dubbed)-Season 01",
+    "kind": "ANIME",
+    "genres": ["Action"],
+    "year": 2011,
+    "rating": "TV-14",
+    "language": "Hindi Dubbed",
+    "poster": "https://dn711508.ca.archive.org/0/items/6cd-9669a-3141140a-665672bddc-115fec-5b-89ea-89fabe-5652f-4eafca-1a-9129ab-4/MV5BNzc4MTA1NTEzNV5BMl5BanBnXkFtZTgwMDE1OTE4MzE%40._V1_.jpg",
+    "Backdrop": "https://ia601005.us.archive.org/33/items/6cd-9669a-3141140a-665672bddc-115fec-5b-89ea-89fabe-5652f-4eafca-1a-9129ab-4/6cd9669a3141140a665672bddc115fec5b89ea89fabe5652f4eafca1a9129ab4.jpg",
+    "description": "Gon Freecss aspires to become a Hunter, an exceptional being capable of greatness. With his friends and his potential, he triggers a chain of mysterious events, even though the path before him is uncharted and full of risks.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Departure × And × Friends",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "A Test × Of × A Test",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "Rivals × For × Survival",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "Hope × And × Ambition",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Hisoka × Is × Sneaky",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "A × Surprising × Challenge",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "Showdown × On × The Blimp",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "Decision × By × Majority?",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Beware × Of × Prisoners",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "Trick × To × The Trick",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Trouble × With × The Gamble",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "One Last × Test × Of Resolve",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "title": "Letter × From × Gon",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "title": "Hit × The × Target",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "title": "Exploding × Deception",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "title": "Defeat × And × Disgrace",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "title": "Trap × In × The Hole",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "title": "Big × Time × Interview",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 19,
+            "title": "Can't × Win × But Can't Lose",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "title": "Baffling × Twist × Of Events",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "title": "Some × Brother × Trouble",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "title": "A × Dangerous × Watchdog",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "title": "The Guard's × Duty",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "title": "The × Zoldyck × Family",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 25,
+            "title": "Can't See × If × You're Blind",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "title": "Then × And × After",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "title": "Arrival × At × The Arena",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 28,
+            "title": "Nen × And × Nen",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "title": "Awakening × And × Potential",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "title": "Fierce × And × Ferocious",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "title": "Destiny × And × Tenacity",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 32,
+            "title": "A × Surprising × Win",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 33,
+            "title": "An × Empty × Threat",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 34,
+            "title": "Power × To × Avenge",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 35,
+            "title": "The × True × Pass",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 36,
+            "title": "A × Big × Debt × A Small Payment",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 37,
+            "title": "Ging × And × Gon",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 38,
+            "title": "Reply × From × Father",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 39,
+            "title": "Wish × And × Promise",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "demon-slayer-kimetsu-no-yaiba-season-01",
+    "title": "Demon Slayer: Kimetsu no Yaiba (Hindi Dubbed)-Season 01",
+    "kind": "ANIME",
+    "genres": ["Action"],
+    "year": 2019,
+    "rating": "TV-14",
+    "language": "Hindi Dubbed",
+    "poster": "https://ia601806.us.archive.org/2/items/is-demon-slayer-the-movie-infinity-castle-coming-to-netflix/kimetsu_no_yaiba_anime2.webp",
+    "Backdrop": "https://archive.org/download/is-demon-slayer-the-movie-infinity-castle-coming-to-netflix/is-demon-slayer-the-movie-infinity-castle-coming-to-netflix.jpg",
+    "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is slowly turning into a demon. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Cruelty",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "Trainer Sakonji Urokodaki",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "Sabito and Makomo",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "Final Selection",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "My Own Steel",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "Demons Ferrying the Corps",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "Muzan Kibutsuji",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "The Smell of Enchanting Blood",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Temari Demon and Arrow Demon",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "Together Forever",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Tsuzumi Mansion",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "The Boar Bares Its Fangs, Zenitsu Sleeps",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "title": "Something More Important Than Life",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "title": "The House with the Wisteria Family Crest",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "title": "Mount Natagumo",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "title": "Letting Someone Else Go First",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "title": "You Must Master a Single Thing",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "title": "A Forged Bond",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 19,
+            "title": "Hinokami",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "title": "Pretend Family",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "title": "Against Corps Rules",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "title": "Master of Mansion",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "title": "Hashira Meeting",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "title": "Rehabilitation Training",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 25,
+            "title": "Tsuguko, Shinobu Kocho",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "title": "New Mission",
+            "duration": "24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
+
 
 
 
