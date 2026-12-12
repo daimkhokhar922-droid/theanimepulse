@@ -8672,6 +8672,51 @@
       ]
     }
   ]
+},
+{
+  "id": "the-raid-2026-hindi-dubbed",
+  "title": "The Raid (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "R",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDgwNTMwMWItZjI4Ny00NTEyLWJmYzctZTA5YmRhZWQ5Y2Y1XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://cms-cdn-bucket-prod.lionmultiverse.com/Media/THERAIDY_2026_MEN_Landscape_hero_main_eaa700c294.png",
+  "description": "An elite tactical squad infiltrates a heavily fortified high-rise stronghold controlled by a ruthless crime syndicate, fighting floor by floor in a relentless battle for survival.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Raid (Hindi Dubbed)",
+          "duration": "1h 58m",
+          "thumbnail": "https://cms-cdn-bucket-prod.lionmultiverse.com/Media/THERAIDY_2026_MEN_Landscape_hero_main_eaa700c294.png",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/VHWWc_UGV"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
 
