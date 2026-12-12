@@ -8307,7 +8307,38 @@
         "url": ""
       }
     ]
-  }
+  },
+  {
+  "id": "mr-and-mrs-grey-2026",
+  "slug": "mr-and-mrs-grey-2026",
+  "title": "Mr. And Mrs. Grey",
+  "kind": "movie",
+  "genres": ["Action", "Thriller"],
+  "language": "Original audio",
+  "year": 2026,
+  "rating": "PG-13",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTRiMjU0NTktMmI0NS00ZDgwLWI5MjYtMzdhNWE0ZmEwMjRhXkEyXkFqcGc@._V1_QL75_UY281_CR18,0,190,281_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKPU7Ad4FsT6Sf3ITs8waqiDnWrEpaqEy_Wlh5R8R0XJKioFnS74XTWHyd&s=10",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "number": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Mr. And Mrs. Grey (2026)",
+          "duration": "2h 00m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/xtb7CLkZR"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
 ]
-
-
