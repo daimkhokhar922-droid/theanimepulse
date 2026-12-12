@@ -18,8 +18,6 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type SyntheticEvent } from "react";
 import type { Episode, Show } from "@/types/show";
 
-const PLAY_DIRECT_LINK = "https://directyp.org/4/168ede45bc9d9158f123df1ef4430225";
-
 type EpisodeWithNumber = Episode & { number?: number };
 
 function getEpisodeNum(ep: EpisodeWithNumber | undefined, fallback = 1): number {
@@ -354,24 +352,11 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     saveProgress(video);
   };
 
-  const triggerDirectPlayLink = () => {
-    if (!PLAY_DIRECT_LINK || typeof window === "undefined") return;
-    window.open(PLAY_DIRECT_LINK, "_blank", "noopener,noreferrer");
-  };
-
   const togglePlayback = () => {
     const video = videoRef.current;
     if (!video) return;
     if (video.paused) void video.play();
     else video.pause();
-  };
-
-  const handlePlayButtonClick = () => {
-    const willPlay = Boolean(videoRef.current?.paused);
-    if (willPlay) {
-      triggerDirectPlayLink();
-    }
-    togglePlayback();
   };
 
   const seekBy = (seconds: number) => {
@@ -596,7 +581,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
                   </div>
                 )}
                 {!isPlaying && !streamError && (
-                  <button aria-label="Play" className="center-play" onClick={handlePlayButtonClick} type="button">
+                  <button aria-label="Play" className="center-play" onClick={togglePlayback} type="button">
                     <Play fill="currentColor" size={28} />
                   </button>
                 )}
@@ -680,7 +665,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
                       <button
                         aria-label={isPlaying ? "Pause" : "Play"}
                         className="player-icon-button"
-                        onClick={handlePlayButtonClick}
+                        onClick={togglePlayback}
                         title={isPlaying ? "Pause" : "Play"}
                         type="button"
                       >
