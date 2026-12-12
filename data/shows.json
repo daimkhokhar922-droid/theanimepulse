@@ -8376,16 +8376,15 @@
   ]
 },
 {
-  "id": "classroom-of-the-elite-season-1",
-  "slug": "classroom-of-the-elite-season-1",
-  "title": "Classroom of the Elite",
+  "id": "classroom-of-the-elite-season-01",
+  "title": "Classroom of the Elite (Hindi Dubbed)-Season 01",
   "kind": "anime",
-  "genres": ["Psychological", "Drama", "Thriller", "School"],
-  "language": "Original audio",
+  "genres": ["Thriller"],
+  "language": "Hindi Dubbed",
   "year": 2017,
   "rating": "TV-14",
-  "posterImage": "POSTER_IMAGE_URL_HERE",
-  "bannerImage": "BANNER_IMAGE_URL_HERE",
+  "poster": "https://ia600803.us.archive.org/3/items/thumb-1920-1412149/classroom-of-the-elite-season-4-key-visual-april-2026-v0-i11i8nvlgj1g1.webp",
+  "Backdrop": "https://archive.org/download/thumb-1920-1412149/thumb-1920-1412149.jpg",
   "description": "Students at the prestigious Tokyo Metropolitan Advanced Nurturing High School are ranked by merit and class performance in a cutthroat system.",
   "seasons": [
     {
