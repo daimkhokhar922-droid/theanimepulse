@@ -8374,6 +8374,172 @@
       ]
     }
   ]
+},
+{
+  "id": "classroom-of-the-elite-season-1",
+  "slug": "classroom-of-the-elite-season-1",
+  "title": "Classroom of the Elite",
+  "kind": "anime",
+  "genres": ["Psychological", "Drama", "Thriller", "School"],
+  "language": "Original audio",
+  "year": 2017,
+  "rating": "TV-14",
+  "posterImage": "POSTER_IMAGE_URL_HERE",
+  "bannerImage": "BANNER_IMAGE_URL_HERE",
+  "description": "Students at the prestigious Tokyo Metropolitan Advanced Nurturing High School are ranked by merit and class performance in a cutthroat system.",
+  "seasons": [
+    {
+      "number": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "What Is Evil? Whatever Is Born from Weakness.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_1_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "It Takes a Good Deal of Character to Conceal One's Character.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_2_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Mainstream Gals Are Worthy of Respect.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_3_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "We Should Not Be Indifferent to the Stolen Goods.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_4_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Crime and Punishment Are Not Always Equal.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_5_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "There Are Two Kinds of Lies: Lies to Conceal and Lies Not to Conceal.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_6_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Nothing Is as Dangerous as Ignorance.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_7_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Abandon All Hope, Ye Who Enter Here.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_8_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Humanity Has Strayed Even to the Edge of Sorrow.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_9_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "The More Devious and Untrustworthy Person Is More Worthy of Respect.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_10_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "However, What a Man Can Do Is Not Necessarily What He Should Do.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_11_EMBED_URL_HERE"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Genius Lives Next Door to Madness.",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "EPISODE_12_EMBED_URL_HERE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
+
 
