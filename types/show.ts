@@ -1,8 +1,10 @@
 export type ShowType = "anime" | "kdrama" | "cartoon" | "movie" | "series";
 
+export type StreamType = "mp4" | "hls" | "iframe" | "embed";
+
 export interface StreamSource {
   serverName: string;
-  type: "mp4" | "hls";
+  type: StreamType;
   url: string;
 }
 
