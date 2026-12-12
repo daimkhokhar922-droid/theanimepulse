@@ -1939,8 +1939,8 @@
             "streams": [
               {
                 "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
+                "type": "iframe",
+                "url": "https://player.abyssplayer.com/p3zAa37HZ"
               }
             ],
             "subtitles": [
