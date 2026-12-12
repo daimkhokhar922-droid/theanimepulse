@@ -18,6 +18,8 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type SyntheticEvent } from "react";
 import type { Episode, Show } from "@/types/show";
 
+const PLAY_DIRECT_LINK = "https://asiafilm.org/4/d007a926df11f561b8c0191e626f9290";
+
 function formatTime(seconds: number) {
   if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
   const totalSeconds = Math.floor(seconds);
@@ -316,11 +318,24 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     saveProgress(video);
   };
 
+  const triggerDirectPlayLink = () => {
+    if (!PLAY_DIRECT_LINK || typeof window === "undefined") return;
+    window.open(PLAY_DIRECT_LINK, "_blank", "noopener,noreferrer");
+  };
+
   const togglePlayback = () => {
     const video = videoRef.current;
     if (!video) return;
     if (video.paused) void video.play();
     else video.pause();
+  };
+
+  const handlePlayButtonClick = () => {
+    const willPlay = Boolean(videoRef.current?.paused);
+    if (willPlay) {
+      triggerDirectPlayLink();
+    }
+    togglePlayback();
   };
 
   const seekBy = (seconds: number) => {
@@ -467,13 +482,12 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
               onTimeUpdate={handleTimeUpdate}
             >
               {stream?.type === "mp4" && Boolean(stream?.url?.trim()) && (
-              <source src={stream.url.trim()} type="video/mp4" />
-                                                                  
-                                                                )}             
-             {subtitles.map((track) => <track key={`${track.language}-${track.sourceIndex}`} kind="subtitles" label={track.label} src={`/api/subtitles?slug=${encodeURIComponent(show.slug)}&season=${seasonNumber}&episode=${episode?.episodeNumber ?? episodeNumber}&track=${track.sourceIndex}`} srcLang={track.language} />)}
+                <source src={stream.url.trim()} type="video/mp4" />
+              )}
+              {subtitles.map((track) => <track key={`${track.language}-${track.sourceIndex}`} kind="subtitles" label={track.label} src={`/api/subtitles?slug=${encodeURIComponent(show.slug)}&season=${seasonNumber}&episode=${episode?.episodeNumber ?? episodeNumber}&track=${track.sourceIndex}`} srcLang={track.language} />)}
             </video>
             {streamError && <div className="video-error" role="alert">{streamError}</div>}
-            {!isPlaying && !streamError && <button aria-label="Play" className="center-play" onClick={togglePlayback} type="button"><Play fill="currentColor" size={28} /></button>}
+            {!isPlaying && !streamError && <button aria-label="Play" className="center-play" onClick={handlePlayButtonClick} type="button"><Play fill="currentColor" size={28} /></button>}
             {episode?.introStart !== undefined && episode.introEnd !== undefined && currentTime >= episode.introStart && currentTime < episode.introEnd && <button className="skip-intro" onClick={() => { if (videoRef.current) videoRef.current.currentTime = episode.introEnd!; }} type="button">Skip intro</button>}
             {resumeAt !== null && <div className="video-resume" role="group" aria-label="Resume playback"><span>Continue from {Math.floor(resumeAt / 60)}:{String(Math.floor(resumeAt % 60)).padStart(2, "0")}</span><button onClick={resumePlayback} type="button">Resume</button><button onClick={startFromBeginning} type="button">Start over</button></div>}
             {nextCountdown !== null && nextCountdown > 0 && <div className="next-countdown" role="alert" aria-live="assertive"><span>Next in {nextCountdown}s</span><button onClick={() => { if (nextEpisode) selectEpisode(nextEpisode.seasonNumber, nextEpisode.episode.episodeNumber); setNextCountdown(null); }} type="button">Play now</button><button className="secondary" onClick={() => setNextCountdown(null)} type="button">Cancel</button></div>}
@@ -499,7 +513,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
               />
               <div className="controls-line">
                 <div className="controls-group">
-                  <button aria-label={isPlaying ? "Pause" : "Play"} className="player-icon-button" onClick={togglePlayback} title={isPlaying ? "Pause" : "Play"} type="button">{isPlaying ? <Pause fill="currentColor" size={22} /> : <Play fill="currentColor" size={22} />}</button>
+                  <button aria-label={isPlaying ? "Pause" : "Play"} className="player-icon-button" onClick={handlePlayButtonClick} title={isPlaying ? "Pause" : "Play"} type="button">{isPlaying ? <Pause fill="currentColor" size={22} /> : <Play fill="currentColor" size={22} />}</button>
                   <button aria-label="Back 10 seconds" className="player-icon-button seek-button" onClick={() => seekBy(-10)} title="Back 10 seconds" type="button"><RotateCcw size={19} /><small>10</small></button>
                   <button aria-label="Forward 10 seconds" className="player-icon-button seek-button" onClick={() => seekBy(10)} title="Forward 10 seconds" type="button"><RotateCw size={19} /><small>10</small></button>
                   <div className="volume-control">
