@@ -8063,8 +8063,557 @@
         ]
       }
     ]
+  },
+  {
+    "id": "tantara-hindi-dubbed-season-01",
+    "title": "Tantara (Hindi Dubbed)-Season 01",
+    "kind": "K-Drama",
+    "genres": ["Drama"],
+    "year": 2026,
+    "rating": "TV-MA",
+    "language": "Hindi Dubbed",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjNmYWEzYmYtNTMxYi00OGExLTliOWQtZmVkNzVhMjliMGJkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "Backdrop": "https://i.redd.it/8teo8rn6524i1.jpeg",
+    "description": "Set in the turbulent South Korean entertainment industry from the 1960s to the 1980s, ambitious dreamers strive to make their mark on the music scene despite harsh realities and fierce competition.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Episode 1",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "Episode 2",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "Episode 3",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "Episode 4",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Episode 5",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "Episode 6",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "Episode 7",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "Episode 8",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Episode 9",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "Episode 10",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Episode 11",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "Episode 12",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "title": "Episode 13",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "title": "Episode 14",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "title": "Episode 15",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "title": "Episode 16",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "title": "Episode 17",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "title": "Episode 18",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 19,
+            "title": "Episode 19",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "title": "Episode 20",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "title": "Episode 21",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "title": "Episode 22",
+            "duration": "1h 10m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "iframe",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
+
 
 
 
