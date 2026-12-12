@@ -20,6 +20,12 @@ import type { Episode, Show } from "@/types/show";
 
 const PLAY_DIRECT_LINK = "https://directyp.org/4/168ede45bc9d9158f123df1ef4430225";
 
+type EpisodeWithNumber = Episode & { number?: number };
+
+function getEpisodeNum(ep: EpisodeWithNumber | undefined, fallback = 1): number {
+  return ep?.episodeNumber ?? ep?.number ?? fallback;
+}
+
 function formatTime(seconds: number) {
   if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
   const totalSeconds = Math.floor(seconds);
@@ -68,21 +74,34 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
   const autoAdvanceTriggered = useRef(false);
 
   const season = show.seasons.find((item) => item.seasonNumber === seasonNumber) ?? show.seasons[0];
-  const episode = season?.episodes.find((item) => item.episodeNumber === episodeNumber) ?? season?.episodes[0];
+  const episode = (
+    season?.episodes.find((item) => getEpisodeNum(item as EpisodeWithNumber) === episodeNumber) ??
+    season?.episodes[0]
+  ) as EpisodeWithNumber | undefined;
+  const currentEpNum = getEpisodeNum(episode, episodeNumber);
   const stream = episode?.streams[serverIndex] ?? episode?.streams[0];
   const streamType = stream?.type as string | undefined;
   const isIframe = streamType === "iframe" || streamType === "embed";
-  const episodes: Array<{ seasonNumber: number; episode: Episode }> = show.seasons.flatMap((item) =>
-    item.episodes.map((itemEpisode) => ({ seasonNumber: item.seasonNumber, episode: itemEpisode })),
+
+  const episodes: Array<{ seasonNumber: number; episode: EpisodeWithNumber }> = show.seasons.flatMap((item) =>
+    item.episodes.map((itemEpisode) => ({
+      seasonNumber: item.seasonNumber,
+      episode: itemEpisode as EpisodeWithNumber,
+    })),
   );
-  const currentIndex = episodes.findIndex((item) => item.seasonNumber === seasonNumber && item.episode.episodeNumber === episode?.episodeNumber);
+  const currentIndex = episodes.findIndex(
+    (item) => item.seasonNumber === seasonNumber && getEpisodeNum(item.episode) === currentEpNum,
+  );
   const nextEpisode = episodes[currentIndex + 1];
-  const progressKey = `streamo:progress:${show.slug}:${seasonNumber}:${episode?.episodeNumber ?? episodeNumber}`;
+  const progressKey = `streamo:progress:${show.slug}:${seasonNumber}:${currentEpNum}`;
   const watchedSecondsKey = `${progressKey}:played`;
-  const episodeKey = `s${seasonNumber}e${episode?.episodeNumber ?? episodeNumber}`;
-  const subtitles = episode?.subtitles?.flatMap((track, sourceIndex) =>
-    track.url.trim() ? [{ ...track, sourceIndex }] : [],
-  ) ?? [];
+  const episodeKey = `s${seasonNumber}e${currentEpNum}`;
+  const subtitles =
+    episode?.subtitles?.flatMap((track, sourceIndex) =>
+      typeof track.url === "string" && track.url.trim().length > 0
+        ? [{ ...track, sourceIndex }]
+        : [],
+    ) ?? [];
 
   useEffect(() => {
     const video = videoRef.current;
@@ -142,7 +161,10 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
         else video.pause();
       } else if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
         event.preventDefault();
-        video.currentTime = Math.max(0, Math.min(video.duration || Infinity, video.currentTime + (event.key === "ArrowRight" ? 10 : -10)));
+        video.currentTime = Math.max(
+          0,
+          Math.min(video.duration || Infinity, video.currentTime + (event.key === "ArrowRight" ? 10 : -10)),
+        );
       } else if (event.key.toLowerCase() === "m") {
         video.muted = !video.muted;
         setIsMuted(video.muted);
@@ -158,8 +180,6 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
   }, []);
 
   useEffect(() => {
-    const video = videoRef.current;
-    if (!video) return;
     if (!stream) {
       queueMicrotask(() => setStreamError("No stream is configured for this episode."));
       return;
@@ -169,6 +189,9 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
       return;
     }
 
+    const video = videoRef.current;
+    if (!video) return;
+
     let hls: Hls | undefined;
     if (stream.type === "hls") {
       if (video.canPlayType("application/vnd.apple.mpegurl")) {
@@ -177,7 +200,9 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
       } else if (Hls.isSupported()) {
         hls = new Hls({ enableWorker: true, lowLatencyMode: false });
         hls.on(Hls.Events.ERROR, (_event, data) => {
-          if (data.fatal) queueMicrotask(() => setStreamError("The HLS stream could not be loaded. Check the URL and try another server."));
+          if (data.fatal) {
+            queueMicrotask(() => setStreamError("The HLS stream could not be loaded. Check the URL and try another server."));
+          }
         });
         hls.loadSource(stream.url);
         hls.attachMedia(video);
@@ -203,15 +228,15 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
       if (nextCountdown <= 1) {
         if (nextEpisode) {
           const nextSeason = nextEpisode.seasonNumber;
-          const nextEpisodeNumber = nextEpisode.episode.episodeNumber;
+          const nextEpNum = getEpisodeNum(nextEpisode.episode);
           setSeasonNumber(nextSeason);
-          setEpisodeNumber(nextEpisodeNumber);
+          setEpisodeNumber(nextEpNum);
           setServerIndex(0);
           setStreamError(null);
           setSubtitleIndex(-1);
           setCurrentTime(0);
           setResumeAt(null);
-          router.replace(`/watch/${show.slug}?season=${nextSeason}&episode=${nextEpisodeNumber}`, { scroll: false });
+          router.replace(`/watch/${show.slug}?season=${nextSeason}&episode=${nextEpNum}`, { scroll: false });
         }
         setNextCountdown(null);
       } else {
@@ -221,17 +246,17 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     return () => window.clearTimeout(countdownTimer);
   }, [nextCountdown, nextEpisode, router, show.slug]);
 
-  const selectEpisode = (nextSeason: number, nextEpisodeNumber: number) => {
+  const selectEpisode = (nextSeason: number, nextEpNum: number) => {
     autoAdvanceTriggered.current = false;
     setNextCountdown(null);
     setSeasonNumber(nextSeason);
-    setEpisodeNumber(nextEpisodeNumber);
+    setEpisodeNumber(nextEpNum);
     setServerIndex(0);
     setStreamError(null);
     setSubtitleIndex(-1);
     setCurrentTime(0);
     setResumeAt(null);
-    router.replace(`/watch/${show.slug}?season=${nextSeason}&episode=${nextEpisodeNumber}`, { scroll: false });
+    router.replace(`/watch/${show.slug}?season=${nextSeason}&episode=${nextEpNum}`, { scroll: false });
   };
 
   const handleMediaError = (event: SyntheticEvent<HTMLVideoElement>) => {
@@ -279,9 +304,8 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     setControlsVisible(true);
     if (controlsHideTimer.current !== null) window.clearTimeout(controlsHideTimer.current);
     const video = videoRef.current;
-    controlsHideTimer.current = video && !video.paused
-      ? window.setTimeout(() => setControlsVisible(false), 2400)
-      : null;
+    controlsHideTimer.current =
+      video && !video.paused ? window.setTimeout(() => setControlsVisible(false), 2400) : null;
   };
 
   const handlePlaybackStart = () => {
@@ -317,7 +341,13 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
       previousPlaybackTime.current = video.currentTime;
     }
     if (video.duration > 0 && watchedSeconds.current >= video.duration * 0.9) markEpisodeLiked();
-    if (nextEpisode && autoPlayNext && video.duration > 0 && video.duration - video.currentTime <= 1 && !autoAdvanceTriggered.current) {
+    if (
+      nextEpisode &&
+      autoPlayNext &&
+      video.duration > 0 &&
+      video.duration - video.currentTime <= 1 &&
+      !autoAdvanceTriggered.current
+    ) {
       autoAdvanceTriggered.current = true;
       setNextCountdown(5);
     }
@@ -388,7 +418,8 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
 
   useEffect(() => {
     const fullscreenDocument = document as Document & { webkitFullscreenElement?: Element | null };
-    const updateFullscreen = () => setIsFullscreen(Boolean(document.fullscreenElement || fullscreenDocument.webkitFullscreenElement));
+    const updateFullscreen = () =>
+      setIsFullscreen(Boolean(document.fullscreenElement || fullscreenDocument.webkitFullscreenElement));
     document.addEventListener("fullscreenchange", updateFullscreen);
     document.addEventListener("webkitfullscreenchange", updateFullscreen);
     return () => {
@@ -427,7 +458,10 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
       event.preventDefault();
       event.stopPropagation();
 
-      const fullscreenDocument = document as Document & { webkitFullscreenElement?: Element | null; webkitExitFullscreen?: () => void };
+      const fullscreenDocument = document as Document & {
+        webkitFullscreenElement?: Element | null;
+        webkitExitFullscreen?: () => void;
+      };
       const theater = theaterRef.current as (HTMLDivElement & { webkitRequestFullscreen?: () => void }) | null;
       const targetToFullscreen = theater ?? videoRef.current;
 
@@ -438,7 +472,9 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
       }
 
       if (targetToFullscreen?.requestFullscreen) {
-        void targetToFullscreen.requestFullscreen({ navigationUI: "hide" }).catch((error) => console.error("[VideoPlayer] Fullscreen failed:", error));
+        void targetToFullscreen
+          .requestFullscreen({ navigationUI: "hide" })
+          .catch((error) => console.error("[VideoPlayer] Fullscreen failed:", error));
       } else if (targetToFullscreen && "webkitRequestFullscreen" in targetToFullscreen) {
         (targetToFullscreen as HTMLDivElement & { webkitRequestFullscreen: () => void }).webkitRequestFullscreen();
       }
@@ -451,9 +487,17 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
   return (
     <main className="watch-page">
       <header className="watch-header">
-        <Link className="watch-back" href="/"><ArrowLeft size={18} /><span>Back to browse</span></Link>
-        <div className="watch-brand"><span>THE ANIME</span><b>PULSE</b></div>
-        <div className="watch-now"><span className="pulse-dot" /> NOW PLAYING</div>
+        <Link className="watch-back" href="/">
+          <ArrowLeft size={18} />
+          <span>Back to browse</span>
+        </Link>
+        <div className="watch-brand">
+          <span>THE ANIME</span>
+          <b>PULSE</b>
+        </div>
+        <div className="watch-now">
+          <span className="pulse-dot" /> NOW PLAYING
+        </div>
       </header>
       <div className="watch-layout">
         <section className="watch-main">
@@ -472,12 +516,225 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
                   referrerPolicy="origin"
                   src={stream.url.trim()}
                   style={{ width: "100%", height: "100%", border: 0, display: "block" }}
-                  title={`${show.title}, episode ${episode?.episodeNumber ?? 1}`}
+                  title={`${show.title}, episode ${currentEpNum}`}
                 />
                 {episode?.streams && episode.streams.length > 1 && (
-                  <div className="player-controls" style={{ opacity: 1, pointerEvents: "auto" }}>
-                    <div className="controls-line">
-                      <div className="controls-group controls-right">
+                  <div
+                    style={{
+                      position: "absolute",
+                      top: 12,
+                      right: 12,
+                      zIndex: 20,
+                    }}
+                  >
+                    <label className="player-setting">
+                      <span className="visually-hidden">Stream source</span>
+                      <select
+                        aria-label="Stream source"
+                        onChange={(event) => {
+                          setStreamError(null);
+                          setResumeAt(null);
+                          setCurrentTime(0);
+                          setServerIndex(Number(event.target.value));
+                        }}
+                        title="Stream source"
+                        value={serverIndex}
+                      >
+                        {episode.streams.map((item, index) => (
+                          <option key={`${item.serverName}-${index}`} value={index}>
+                            {item.serverName}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  </div>
+                )}
+              </>
+            ) : (
+              <>
+                <video
+                  aria-label={`${show.title}, episode ${currentEpNum}`}
+                  playsInline
+                  preload="metadata"
+                  onClick={togglePlayback}
+                  onCanPlay={() => setStreamError(null)}
+                  onEnded={handleEpisodeEnded}
+                  onError={handleMediaError}
+                  onLoadedMetadata={(event) => setDuration(event.currentTarget.duration)}
+                  onDurationChange={(event) => setDuration(event.currentTarget.duration)}
+                  onPlay={handlePlaybackStart}
+                  onPause={() => {
+                    setIsPlaying(false);
+                    setControlsVisible(true);
+                    if (controlsHideTimer.current !== null) window.clearTimeout(controlsHideTimer.current);
+                    controlsHideTimer.current = null;
+                    previousPlaybackTime.current = null;
+                  }}
+                  onSeeking={() => {
+                    previousPlaybackTime.current = null;
+                  }}
+                  poster={show.bannerImage}
+                  ref={videoRef}
+                  onTimeUpdate={handleTimeUpdate}
+                >
+                  {stream?.type === "mp4" && Boolean(stream?.url?.trim()) && (
+                    <source src={stream.url.trim()} type="video/mp4" />
+                  )}
+                  {subtitles.map((track) => (
+                    <track
+                      key={`${track.language}-${track.sourceIndex}`}
+                      kind="subtitles"
+                      label={track.label}
+                      src={`/api/subtitles?slug=${encodeURIComponent(show.slug)}&season=${seasonNumber}&episode=${currentEpNum}&track=${track.sourceIndex}`}
+                      srcLang={track.language}
+                    />
+                  ))}
+                </video>
+                {streamError && (
+                  <div className="video-error" role="alert">
+                    {streamError}
+                  </div>
+                )}
+                {!isPlaying && !streamError && (
+                  <button aria-label="Play" className="center-play" onClick={handlePlayButtonClick} type="button">
+                    <Play fill="currentColor" size={28} />
+                  </button>
+                )}
+                {episode?.introStart !== undefined &&
+                  episode.introEnd !== undefined &&
+                  currentTime >= episode.introStart &&
+                  currentTime < episode.introEnd && (
+                    <button
+                      className="skip-intro"
+                      onClick={() => {
+                        if (videoRef.current) videoRef.current.currentTime = episode.introEnd!;
+                      }}
+                      type="button"
+                    >
+                      Skip intro
+                    </button>
+                  )}
+                {resumeAt !== null && (
+                  <div className="video-resume" role="group" aria-label="Resume playback">
+                    <span>
+                      Continue from {Math.floor(resumeAt / 60)}:{String(Math.floor(resumeAt % 60)).padStart(2, "0")}
+                    </span>
+                    <button onClick={resumePlayback} type="button">
+                      Resume
+                    </button>
+                    <button onClick={startFromBeginning} type="button">
+                      Start over
+                    </button>
+                  </div>
+                )}
+                {nextCountdown !== null && nextCountdown > 0 && (
+                  <div className="next-countdown" role="alert" aria-live="assertive">
+                    <span>Next in {nextCountdown}s</span>
+                    <button
+                      onClick={() => {
+                        if (nextEpisode) {
+                          selectEpisode(nextEpisode.seasonNumber, getEpisodeNum(nextEpisode.episode));
+                        }
+                        setNextCountdown(null);
+                      }}
+                      type="button"
+                    >
+                      Play now
+                    </button>
+                    <button className="secondary" onClick={() => setNextCountdown(null)} type="button">
+                      Cancel
+                    </button>
+                  </div>
+                )}
+                <div className="theater-topline">
+                  <Link aria-label="Back to browse" className="player-back" href="/">
+                    <ArrowLeft size={22} />
+                  </Link>
+                  <div className="player-context">
+                    <strong>{show.title}</strong>
+                    <span>
+                      {season?.title} <i /> Episode {String(currentEpNum).padStart(2, "0")}: {episode?.title}
+                    </span>
+                  </div>
+                </div>
+                <div className="player-controls">
+                  <input
+                    aria-label="Seek"
+                    className="seek-range"
+                    disabled={!duration}
+                    max={duration || 0}
+                    min={0}
+                    onChange={(event) => {
+                      const nextTime = Number(event.target.value);
+                      if (videoRef.current) videoRef.current.currentTime = nextTime;
+                      setCurrentTime(nextTime);
+                    }}
+                    style={{
+                      background: `linear-gradient(to right, var(--red) ${duration ? (currentTime / duration) * 100 : 0}%, rgba(255,255,255,.35) ${duration ? (currentTime / duration) * 100 : 0}%)`,
+                    }}
+                    type="range"
+                    value={Math.min(currentTime, duration || 0)}
+                  />
+                  <div className="controls-line">
+                    <div className="controls-group">
+                      <button
+                        aria-label={isPlaying ? "Pause" : "Play"}
+                        className="player-icon-button"
+                        onClick={handlePlayButtonClick}
+                        title={isPlaying ? "Pause" : "Play"}
+                        type="button"
+                      >
+                        {isPlaying ? <Pause fill="currentColor" size={22} /> : <Play fill="currentColor" size={22} />}
+                      </button>
+                      <button
+                        aria-label="Back 10 seconds"
+                        className="player-icon-button seek-button"
+                        onClick={() => seekBy(-10)}
+                        title="Back 10 seconds"
+                        type="button"
+                      >
+                        <RotateCcw size={19} />
+                        <small>10</small>
+                      </button>
+                      <button
+                        aria-label="Forward 10 seconds"
+                        className="player-icon-button seek-button"
+                        onClick={() => seekBy(10)}
+                        title="Forward 10 seconds"
+                        type="button"
+                      >
+                        <RotateCw size={19} />
+                        <small>10</small>
+                      </button>
+                      <div className="volume-control">
+                        <button
+                          aria-label={isMuted ? "Unmute" : "Mute"}
+                          className="player-icon-button"
+                          onClick={toggleMute}
+                          title={isMuted ? "Unmute" : "Mute"}
+                          type="button"
+                        >
+                          {isMuted || volume === 0 ? <VolumeX size={19} /> : <Volume2 size={19} />}
+                        </button>
+                        <input
+                          aria-label="Volume"
+                          max={1}
+                          min={0}
+                          onChange={(event) => {
+                            setVolume(Number(event.target.value));
+                            if (Number(event.target.value) > 0) setIsMuted(false);
+                          }}
+                          step={0.05}
+                          type="range"
+                          value={isMuted ? 0 : volume}
+                        />
+                      </div>
+                      <span className="time-readout">
+                        {formatTime(currentTime)} / {formatTime(duration)}
+                      </span>
+                    </div>
+                    <div className="controls-group controls-right">
+                      {episode?.streams && episode.streams.length > 1 && (
                         <label className="player-setting">
                           <span className="visually-hidden">Stream source</span>
                           <select
@@ -498,83 +755,65 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
                             ))}
                           </select>
                         </label>
-                      </div>
-                    </div>
-                  </div>
-                )}
-              </>
-            ) : (
-              <>
-                <video
-                  aria-label={`${show.title}, episode ${episode?.episodeNumber ?? 1}`}
-                  playsInline
-                  preload="metadata"
-                  onClick={togglePlayback}
-                  onCanPlay={() => setStreamError(null)}
-                  onEnded={handleEpisodeEnded}
-                  onError={handleMediaError}
-                  onLoadedMetadata={(event) => setDuration(event.currentTarget.duration)}
-                  onDurationChange={(event) => setDuration(event.currentTarget.duration)}
-                  onPlay={handlePlaybackStart}
-                  onPause={() => {
-                    setIsPlaying(false);
-                    setControlsVisible(true);
-                    if (controlsHideTimer.current !== null) window.clearTimeout(controlsHideTimer.current);
-                    controlsHideTimer.current = null;
-                    previousPlaybackTime.current = null;
-                  }}
-                  onSeeking={() => { previousPlaybackTime.current = null; }}
-                  poster={show.bannerImage}
-                  ref={videoRef}
-                  onTimeUpdate={handleTimeUpdate}
-                >
-                  {stream?.type === "mp4" && Boolean(stream?.url?.trim()) && (
-                    <source src={stream.url.trim()} type="video/mp4" />
-                  )}
-                  {subtitles.map((track) => <track key={`${track.language}-${track.sourceIndex}`} kind="subtitles" label={track.label} src={`/api/subtitles?slug=${encodeURIComponent(show.slug)}&season=${seasonNumber}&episode=${episode?.episodeNumber ?? episodeNumber}&track=${track.sourceIndex}`} srcLang={track.language} />)}
-                </video>
-                {streamError && <div className="video-error" role="alert">{streamError}</div>}
-                {!isPlaying && !streamError && <button aria-label="Play" className="center-play" onClick={handlePlayButtonClick} type="button"><Play fill="currentColor" size={28} /></button>}
-                {episode?.introStart !== undefined && episode.introEnd !== undefined && currentTime >= episode.introStart && currentTime < episode.introEnd && <button className="skip-intro" onClick={() => { if (videoRef.current) videoRef.current.currentTime = episode.introEnd!; }} type="button">Skip intro</button>}
-                {resumeAt !== null && <div className="video-resume" role="group" aria-label="Resume playback"><span>Continue from {Math.floor(resumeAt / 60)}:{String(Math.floor(resumeAt % 60)).padStart(2, "0")}</span><button onClick={resumePlayback} type="button">Resume</button><button onClick={startFromBeginning} type="button">Start over</button></div>}
-                {nextCountdown !== null && nextCountdown > 0 && <div className="next-countdown" role="alert" aria-live="assertive"><span>Next in {nextCountdown}s</span><button onClick={() => { if (nextEpisode) selectEpisode(nextEpisode.seasonNumber, nextEpisode.episode.episodeNumber); setNextCountdown(null); }} type="button">Play now</button><button className="secondary" onClick={() => setNextCountdown(null)} type="button">Cancel</button></div>}
-                <div className="theater-topline">
-                  <Link aria-label="Back to browse" className="player-back" href="/"><ArrowLeft size={22} /></Link>
-                  <div className="player-context"><strong>{show.title}</strong><span>{season?.title} <i /> Episode {String(episode?.episodeNumber ?? 1).padStart(2, "0")}: {episode?.title}</span></div>
-                </div>
-                <div className="player-controls">
-                  <input
-                    aria-label="Seek"
-                    className="seek-range"
-                    disabled={!duration}
-                    max={duration || 0}
-                    min={0}
-                    onChange={(event) => {
-                      const nextTime = Number(event.target.value);
-                      if (videoRef.current) videoRef.current.currentTime = nextTime;
-                      setCurrentTime(nextTime);
-                    }}
-                    style={{ background: `linear-gradient(to right, var(--red) ${duration ? (currentTime / duration) * 100 : 0}%, rgba(255,255,255,.35) ${duration ? (currentTime / duration) * 100 : 0}%)` }}
-                    type="range"
-                    value={Math.min(currentTime, duration || 0)}
-                  />
-                  <div className="controls-line">
-                    <div className="controls-group">
-                      <button aria-label={isPlaying ? "Pause" : "Play"} className="player-icon-button" onClick={handlePlayButtonClick} title={isPlaying ? "Pause" : "Play"} type="button">{isPlaying ? <Pause fill="currentColor" size={22} /> : <Play fill="currentColor" size={22} />}</button>
-                      <button aria-label="Back 10 seconds" className="player-icon-button seek-button" onClick={() => seekBy(-10)} title="Back 10 seconds" type="button"><RotateCcw size={19} /><small>10</small></button>
-                      <button aria-label="Forward 10 seconds" className="player-icon-button seek-button" onClick={() => seekBy(10)} title="Forward 10 seconds" type="button"><RotateCw size={19} /><small>10</small></button>
-                      <div className="volume-control">
-                        <button aria-label={isMuted ? "Unmute" : "Mute"} className="player-icon-button" onClick={toggleMute} title={isMuted ? "Unmute" : "Mute"} type="button">{isMuted || volume === 0 ? <VolumeX size={19} /> : <Volume2 size={19} />}</button>
-                        <input aria-label="Volume" max={1} min={0} onChange={(event) => { setVolume(Number(event.target.value)); if (Number(event.target.value) > 0) setIsMuted(false); }} step={0.05} type="range" value={isMuted ? 0 : volume} />
-                      </div>
-                      <span className="time-readout">{formatTime(currentTime)} / {formatTime(duration)}</span>
-                    </div>
-                    <div className="controls-group controls-right">
-                      {episode?.streams && episode.streams.length > 1 && <label className="player-setting"><span className="visually-hidden">Stream source</span><select aria-label="Stream source" onChange={(event) => { setStreamError(null); setResumeAt(null); setCurrentTime(0); setServerIndex(Number(event.target.value)); }} title="Stream source" value={serverIndex}>{episode.streams.map((item, index) => <option key={`${item.serverName}-${index}`} value={index}>{item.serverName}</option>)}</select></label>}
-                      <label className="player-setting speed-setting"><span>Speed</span><select aria-label="Playback speed" onChange={(event) => setPlaybackRate(Number(event.target.value))} title="Playback speed" value={playbackRate}>{[0.5, 0.75, 1, 1.25, 1.5, 1.75, 2].map((rate) => <option key={rate} value={rate}>{rate}x</option>)}</select></label>
-                      {subtitles.length > 0 && <label className="player-setting caption-setting"><Captions size={18} /><select aria-label="Subtitles" onChange={(event) => setSubtitleIndex(Number(event.target.value))} title="Subtitles" value={subtitleIndex}><option value={-1}>Off</option>{subtitles.map((track, index) => <option key={`${track.language}-${index}`} value={index}>{track.label}</option>)}</select></label>}
-                      <button aria-label={autoPlayNext ? "Disable autoplay" : "Enable autoplay"} className={`player-icon-button autoplay-button ${autoPlayNext ? "is-active" : ""}`} onClick={() => setAutoPlayNext((value) => { const next = !value; localStorage.setItem("streamo:auto-next", next ? "on" : "off"); setNextCountdown(null); return next; })} title={autoPlayNext ? "Autoplay on" : "Autoplay off"} type="button"><span>AUTO</span></button>
-                      <button aria-label={isFullscreen ? "Exit fullscreen" : "Fullscreen"} className="player-icon-button fullscreen-button" onClick={toggleFullscreen} title={isFullscreen ? "Exit fullscreen" : "Fullscreen"} type="button"><Maximize size={20} /></button>
+                      )}
+                      <label className="player-setting speed-setting">
+                        <span>Speed</span>
+                        <select
+                          aria-label="Playback speed"
+                          onChange={(event) => setPlaybackRate(Number(event.target.value))}
+                          title="Playback speed"
+                          value={playbackRate}
+                        >
+                          {[0.5, 0.75, 1, 1.25, 1.5, 1.75, 2].map((rate) => (
+                            <option key={rate} value={rate}>
+                              {rate}x
+                            </option>
+                          ))}
+                        </select>
+                      </label>
+                      {subtitles.length > 0 && (
+                        <label className="player-setting caption-setting">
+                          <Captions size={18} />
+                          <select
+                            aria-label="Subtitles"
+                            onChange={(event) => setSubtitleIndex(Number(event.target.value))}
+                            title="Subtitles"
+                            value={subtitleIndex}
+                          >
+                            <option value={-1}>Off</option>
+                            {subtitles.map((track, index) => (
+                              <option key={`${track.language}-${index}`} value={index}>
+                                {track.label}
+                              </option>
+                            ))}
+                          </select>
+                        </label>
+                      )}
+                      <button
+                        aria-label={autoPlayNext ? "Disable autoplay" : "Enable autoplay"}
+                        className={`player-icon-button autoplay-button ${autoPlayNext ? "is-active" : ""}`}
+                        onClick={() =>
+                          setAutoPlayNext((value) => {
+                            const next = !value;
+                            localStorage.setItem("streamo:auto-next", next ? "on" : "off");
+                            setNextCountdown(null);
+                            return next;
+                          })
+                        }
+                        title={autoPlayNext ? "Autoplay on" : "Autoplay off"}
+                        type="button"
+                      >
+                        <span>AUTO</span>
+                      </button>
+                      <button
+                        aria-label={isFullscreen ? "Exit fullscreen" : "Fullscreen"}
+                        className="player-icon-button fullscreen-button"
+                        onClick={toggleFullscreen}
+                        title={isFullscreen ? "Exit fullscreen" : "Fullscreen"}
+                        type="button"
+                      >
+                        <Maximize size={20} />
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -582,31 +821,90 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
             )}
           </div>
           <div className="watch-title-block">
-            <div><span className="row-eyebrow">{show.language} <i /> {show.rating} <i /> HD</span><h1>{show.title}</h1><p>{season?.title} <i /> Episode {episode?.episodeNumber}: {episode?.title}</p></div>
+            <div>
+              <span className="row-eyebrow">
+                {show.language} <i /> {show.rating} <i /> HD
+              </span>
+              <h1>{show.title}</h1>
+              <p>
+                {season?.title} <i /> Episode {currentEpNum}: {episode?.title}
+              </p>
+            </div>
             <span className="watch-duration">{episode?.duration}</span>
           </div>
           <p className="watch-description">{show.description}</p>
         </section>
         <aside className="episode-drawer">
-          <div className="drawer-heading"><div><span className="row-eyebrow">UP NEXT</span><h2>Episodes</h2></div>
-            <label className="season-select-label"><span className="visually-hidden">Choose season</span><select onChange={(event) => { const next = Number(event.target.value); setSeasonNumber(next); const first = show.seasons.find((item) => item.seasonNumber === next)?.episodes[0]; if (first) selectEpisode(next, first.episodeNumber); }} value={seasonNumber}>{show.seasons.map((item) => <option key={item.seasonNumber} value={item.seasonNumber}>{item.title}</option>)}</select></label>
+          <div className="drawer-heading">
+            <div>
+              <span className="row-eyebrow">UP NEXT</span>
+              <h2>Episodes</h2>
+            </div>
+            <label className="season-select-label">
+              <span className="visually-hidden">Choose season</span>
+              <select
+                onChange={(event) => {
+                  const next = Number(event.target.value);
+                  setSeasonNumber(next);
+                  const first = show.seasons.find((item) => item.seasonNumber === next)?.episodes[0] as
+                    | EpisodeWithNumber
+                    | undefined;
+                  if (first) selectEpisode(next, getEpisodeNum(first));
+                }}
+                value={seasonNumber}
+              >
+                {show.seasons.map((item) => (
+                  <option key={item.seasonNumber} value={item.seasonNumber}>
+                    {item.title}
+                  </option>
+                ))}
+              </select>
+            </label>
           </div>
           <div className="drawer-list">
-            {season?.episodes.map((item) => {
-              const isCurrent = item.episodeNumber === episode?.episodeNumber;
+            {season?.episodes.map((rawItem) => {
+              const item = rawItem as EpisodeWithNumber;
+              const itemEpNum = getEpisodeNum(item);
+              const isCurrent = itemEpNum === currentEpNum;
               return (
-                <button className={`drawer-episode ${isCurrent ? "is-current" : ""}`} key={item.episodeNumber} onClick={() => selectEpisode(season.seasonNumber, item.episodeNumber)} type="button">
-                  <span className="drawer-thumb" style={{ backgroundImage: `url("${show.bannerImage}")` }}>{isCurrent ? <span className="playing-bars"><i /><i /><i /></span> : <span>{String(item.episodeNumber).padStart(2, "0")}</span>}</span>
-                  <span className="drawer-episode-copy"><b>{item.title}</b><small>Episode {item.episodeNumber} <i /> {item.duration}</small></span>
+                <button
+                  className={`drawer-episode ${isCurrent ? "is-current" : ""}`}
+                  key={itemEpNum}
+                  onClick={() => selectEpisode(season.seasonNumber, itemEpNum)}
+                  type="button"
+                >
+                  <span className="drawer-thumb" style={{ backgroundImage: `url("${show.bannerImage}")` }}>
+                    {isCurrent ? (
+                      <span className="playing-bars">
+                        <i />
+                        <i />
+                        <i />
+                      </span>
+                    ) : (
+                      <span>{String(itemEpNum).padStart(2, "0")}</span>
+                    )}
+                  </span>
+                  <span className="drawer-episode-copy">
+                    <b>{item.title}</b>
+                    <small>
+                      Episode {itemEpNum} <i /> {item.duration}
+                    </small>
+                  </span>
                   {isCurrent && <Check className="current-check" size={15} />}
                 </button>
               );
             })}
           </div>
-          <div className="drawer-note"><span>STREAMING IN</span><b>{show.language}</b></div>
+          <div className="drawer-note">
+            <span>STREAMING IN</span>
+            <b>{show.language}</b>
+          </div>
         </aside>
       </div>
-      <footer className="watch-footer"><span>© 2026 THE ANIME PULSE</span><span>Enjoy the story.</span></footer>
+      <footer className="watch-footer">
+        <span>© 2026 THE ANIME PULSE</span>
+        <span>Enjoy the story.</span>
+      </footer>
     </main>
   );
 }
