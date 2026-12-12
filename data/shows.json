@@ -6947,8 +6947,1125 @@
         ]
       }
     ]
+  },
+  {
+    "id": "vincenzo-hindi-dubbed-season-01",
+    "title": "Vincenzo (Hindi Dubbed)-Season 01",
+    "kind": "K-Drama",
+    "genres": ["Crime"],
+    "year": 2021,
+    "rating": "TV-MA",
+    "language": "Hindi Dubbed",
+    "poster": "https://dn720005.ca.archive.org/0/items/wp11124066-a-business-proposal-wallpapers/308dd0b1153d01cd2cd5d2a5909918f1.jpg",
+    "Backdrop": "https://dn710304.ca.archive.org/0/items/xhcrtmnmvs-ku-2m-7x-34-xyqb-1024-80.jpg/Vincenzo.jpg",
+    "description": "During a visit to his motherland, a Korean-Italian mafia lawyer gives an unrivaled conglomerate a taste of its own medicine with a side of justice.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Return to Korea",
+            "duration": "1h 24m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "Demolition Party",
+            "duration": "1h 19m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "Babel Pharmaceuticals",
+            "duration": "1h 23m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "Fire with Fire",
+            "duration": "1h 27m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "The Real Boss",
+            "duration": "1h 19m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "Courtroom Chaos",
+            "duration": "1h 22m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "Surprise Witness",
+            "duration": "1h 21m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "Shinsegae Bank",
+            "duration": "1h 23m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Forced Loyalty",
+            "duration": "1h 23m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "Luring the Chairman",
+            "duration": "1h 23m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "The Hunt Begins",
+            "duration": "1h 20m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "The Gold Vault",
+            "duration": "1h 21m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "title": "Mafia Surprise",
+            "duration": "1h 16m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "title": "Undercover Couple",
+            "duration": "1h 22m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "title": "Channeling Spirits",
+            "duration": "1h 22m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "title": "Point of No Return",
+            "duration": "1h 13m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "title": "Bleeding Babel Dry",
+            "duration": "1h 21m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "title": "Call from Italy",
+            "duration": "1h 16m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 19,
+            "title": "Babel Tower Exposed",
+            "duration": "1h 20m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "title": "A Taste of Justice",
+            "duration": "1h 31m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "all-of-us-are-dead-hindi-dubbed-season-01",
+    "title": "All of Us Are Dead (Hindi Dubbed)-Season 01",
+    "kind": "K-Drama",
+    "genres": ["Horror"],
+    "year": 2022,
+    "rating": "TV-MA",
+    "language": "Hindi Dubbed",
+    "poster": "https://archive.org/download/wp11124066-a-business-proposal-wallpapers/all-of-us-are-dead-poster.jpeg",
+    "Backdrop": "https://archive.org/download/thumb-1920-1208938/thumb-1920-1208938.jpg",
+    "description": "A high school becomes ground zero for a zombie virus outbreak. Trapped students must fight their way out — or turn into one of the rabid infected.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Outbreak at Hyosan High",
+            "duration": "1h 6m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "The Cafeteria Chaos",
+            "duration": "1h 12m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "Broadcast Room Refuge",
+            "duration": "1h 2m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "Science Lab",
+            "duration": "1h 1m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Martial Law",
+            "duration": "54m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "Music Room Escape",
+            "duration": "1h 3m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "The Rooftop",
+            "duration": "1h 5m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "Bonfire Confessions",
+            "duration": "1h 1m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "The Halfbies",
+            "duration": "57m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "The Auditorium",
+            "duration": "57m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Bombardment",
+            "duration": "53m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "Quarantine Camp",
+            "duration": "1h 1m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "business-proposal-hindi-dubbed-season-01",
+    "title": "Business Proposal (Hindi Dubbed)-Season 01",
+    "kind": "K-Drama",
+    "genres": ["Romance"],
+    "year": 2022,
+    "rating": "TV-14",
+    "language": "Hindi Dubbed",
+    "poster": "https://archive.org/download/wp11124066-a-business-proposal-wallpapers/02d92ce03eb5b3d000abd13327780b09.jpg",
+    "Backdrop": "https://archive.org/download/wp11124066-a-business-proposal-wallpapers/wp11124066-a-business-proposal-wallpapers.jpg",
+    "description": "In disguise as her friend, Ha-ri shows up to a blind date to scare him away. But plans go awry when he turns out to be her CEO — and makes a proposal.",
+    "seasons": [
+      {
+        "number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "number": 1,
+            "title": "The Blind Date",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "title": "The Fake Relationship",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "title": "The Contract",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "title": "First Anniversary",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "title": "Double Identity",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "title": "Revenge on Geum-hui",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "title": "The Confession",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "title": "A Kiss to Remember",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Secret Office Romance",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "title": "Rainy Night",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "title": "Grandfather's Opposition",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "title": "A New Beginning",
+            "duration": "1h 0m",
+            "streams": [
+              {
+                "serverName": "Fast",
+                "type": "mp4",
+                "url": ""
+              }
+            ],
+            "subtitles": [
+              {
+                "label": "English",
+                "language": "en",
+                "url": ""
+              },
+              {
+                "label": "Hindi",
+                "language": "hi",
+                "url": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
+
 
 
 
