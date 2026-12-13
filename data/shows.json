@@ -8717,11 +8717,185 @@
       ]
     }
   ]
+},
+{
+  "id": "how-to-rob-a-bank-2026-hindi-dubbed",
+  "title": "How to Rob a Bank (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "R",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzMzZGQ1MDQtOWI1Ny00YTE3LTg0ZmQtZTM0MTcxOTZlZjY2XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTywmma0lf-Hy0VOecYDa6Z54VZ30KpDqULaL_7nEk3bGzqM8IdS69VZNV7&s=10",
+  "description": "A crew of clever bank thieves uses social media to outwit the police during a string of daring heists, turning their high-stakes robberies into a viral cat-and-mouse game.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "How to Rob a Bank (Hindi Dubbed)",
+          "duration": "1h 55m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTywmma0lf-Hy0VOecYDa6Z54VZ30KpDqULaL_7nEk3bGzqM8IdS69VZNV7&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Ot7Xas7pT"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "operation-kabul-2025-hindi-dubbed",
+  "title": "Operation Kabul (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2025,
+  "rating": "UA 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzA3NjQ4YmMtMmNlOS00NzJjLTk1YzgtMjYzMDRkMzRhYjNlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIgR0yNpsVYn9iZm6gjJ9s2w87GaNBrAPTybGjOPqllavaGN3GuIo0III&s=10",
+  "description": "Amid the chaos of a collapsing regime in Kabul, an elite covert squad launches a high-risk extraction mission behind enemy lines to rescue stranded diplomats and civilians before the city falls.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Operation Kabul (Hindi Dubbed)",
+          "duration": "2h 12m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIgR0yNpsVYn9iZm6gjJ9s2w87GaNBrAPTybGjOPqllavaGN3GuIo0III&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Yc_5KdS6u"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "manipulation-2026-hindi-dubbed",
+  "title": "Manipulation (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Thriller"],
+  "year": 2026,
+  "rating": "R",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmQ5Nzg2ODAtNmU4My00NzYyLWJmZDYtNmYwMWU2OWQzMDQzXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvYvBY9BuYIbNxWJlcfgHs1OaED3JVSe4OnFdI41lhXlf7yrwi2cN6_54&s=10",
+  "description": "Drawn into a high-stakes web of psychological deception and calculated betrayal, a sharp strategist realizes every move around them has been orchestrated by an unseen mastermind.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Manipulation (Hindi Dubbed)",
+          "duration": "1h 54m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvYvBY9BuYIbNxWJlcfgHs1OaED3JVSe4OnFdI41lhXlf7yrwi2cN6_54&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/2QtMqmndn"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "om-operation-mole-2026-hindi-dubbed",
+  "title": "O.M: Operation Mole (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "UA 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4NtsQk4GYQ78Gh29zD_XJrbE6fTkFQt2vT1nVGhCqvg&s=10",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnmhb-Nh8J5bjAHNIYCg63WAtvVX_pyHPHjCaO81IpKF5LGuhXfcdCpi2c&s=10",
+  "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate as a covert task force launches Operation Mole to dismantle the cartel from within.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "O.M: Operation Mole (Hindi Dubbed)",
+          "duration": "2h 58m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnmhb-Nh8J5bjAHNIYCg63WAtvVX_pyHPHjCaO81IpKF5LGuhXfcdCpi2c&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/i88mwuAOKN"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
-
-
-
-
-
-
