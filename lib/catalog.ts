@@ -48,7 +48,28 @@ interface UploadedShow {
   seasons?: UploadedSeason[];
 }
 
+export interface WatchRouteEntry {
+  slug: string;
+  path: string;
+  title: string;
+  showTitle: string;
+  type: Show["type"];
+  language: string;
+  year: number;
+  seasonNumber: number;
+  episodeNumber: number;
+  hasStreams: boolean;
+}
+
 const ALLOWED_STREAM_TYPES = new Set(["mp4", "hls", "iframe", "embed"]);
+
+function toSlugPart(value: string): string {
+  return value
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
 
 function getShowType(kind = ""): Show["type"] {
   const normalized = kind.toLowerCase();
@@ -84,11 +105,12 @@ function toShow(upload: UploadedShow): Show {
       ? upload.year
       : Number(String(upload.year ?? "").match(/\d{4}/)?.[0]) || 0;
   const posterImage = upload.posterImage ?? upload.poster ?? upload.Poster ?? "";
+  const resolvedSlug = toSlugPart(upload.slug || upload.id || upload.title);
 
   return {
     id: upload.id,
-    slug: upload.slug ?? upload.id,
-    title: upload.title,
+    slug: resolvedSlug || upload.id,
+    title: upload.title.trim(),
     type: getShowType(upload.kind),
     language: upload.language ?? (/hindi dubbed/i.test(upload.title) ? "Hindi Dubbed" : "Original audio"),
     year,
@@ -107,7 +129,7 @@ function toShow(upload: UploadedShow): Show {
           return {
             ...episode,
             episodeNumber: epNum,
-            title: episode.description ?? episode.title ?? `Episode ${epNum}`,
+            title: episode.title ?? episode.description ?? `Episode ${epNum}`,
             duration: episode.duration ?? "",
             thumbnail: episode.thumbnail ?? posterImage,
             introStart: episode.introStart,
@@ -126,7 +148,8 @@ const uploadedShows = (Array.isArray(showsData) ? showsData : [showsData]) as Up
 export const shows: Show[] = uploadedShows.map(toShow);
 
 export function getShowBySlug(slug: string): Show | undefined {
-  return shows.find((show) => show.slug === slug);
+  const normalizedTarget = toSlugPart(slug);
+  return shows.find((show) => show.slug === slug || show.slug === normalizedTarget);
 }
 
 export function getEpisode(
@@ -137,4 +160,53 @@ export function getEpisode(
   return show.seasons
     .find((season) => season.seasonNumber === seasonNumber)
     ?.episodes.find((episode) => episode.episodeNumber === episodeNumber);
+}
+
+export function hasAnyStream(show: Show): boolean {
+  return show.seasons.some((season) =>
+    season.episodes.some((episode) => episode.streams.length > 0),
+  );
+}
+
+export function getPlayableShows(): Show[] {
+  return shows.filter(hasAnyStream);
+}
+
+export function getWatchUrl(
+  show: Show,
+  seasonNumber = 1,
+  episodeNumber = 1,
+): string {
+  if (show.type === "movie" && seasonNumber === 1 && episodeNumber === 1) {
+    return `/watch/${show.slug}`;
+  }
+  return `/watch/${show.slug}?season=${seasonNumber}&episode=${episodeNumber}`;
+}
+
+export function getAllWatchRoutes(onlyPlayable = true): WatchRouteEntry[] {
+  const routes: WatchRouteEntry[] = [];
+
+  for (const show of shows) {
+    for (const season of show.seasons) {
+      for (const episode of season.episodes) {
+        const hasStreams = episode.streams.length > 0;
+        if (onlyPlayable && !hasStreams) continue;
+
+        routes.push({
+          slug: show.slug,
+          path: getWatchUrl(show, season.seasonNumber, episode.episodeNumber),
+          title: show.type === "movie" ? show.title : `${show.title} - ${episode.title}`,
+          showTitle: show.title,
+          type: show.type,
+          language: show.language,
+          year: show.year,
+          seasonNumber: season.seasonNumber,
+          episodeNumber: episode.episodeNumber,
+          hasStreams,
+        });
+      }
+    }
+  }
+
+  return routes;
 }
