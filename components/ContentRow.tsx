@@ -1,7 +1,7 @@
 "use client";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Show } from "@/types/show";
 import ShowCard from "@/components/ShowCard";
 
@@ -13,19 +13,100 @@ interface ContentRowProps {
   savedIds: string[];
   onToggleSaved: (show: Show) => void;
   onMoreInfo: (show: Show) => void;
+  autoSlide?: boolean;
+  slideIntervalMs?: number;
 }
 
-export default function ContentRow({ id, title, eyebrow, shows, savedIds, onToggleSaved, onMoreInfo }: ContentRowProps) {
+export default function ContentRow({
+  id,
+  title,
+  eyebrow,
+  shows,
+  savedIds,
+  onToggleSaved,
+  onMoreInfo,
+  autoSlide,
+  slideIntervalMs = 3200,
+}: ContentRowProps) {
   const trackRef = useRef<HTMLDivElement>(null);
+  const [paused, setPaused] = useState(false);
+  const shouldAutoSlide = autoSlide ?? id === "trending";
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!shouldAutoSlide || !track || shows.length < 2 || paused) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const intervalId = window.setInterval(() => {
+      const el = trackRef.current;
+      if (!el) return;
+
+      const maxScrollLeft = el.scrollWidth - el.clientWidth;
+      if (maxScrollLeft <= 4) return;
+
+      const step = Math.max(el.clientWidth * 0.78, 220);
+      if (el.scrollLeft + step >= maxScrollLeft - 4) {
+        el.scrollTo({ left: 0, behavior: "smooth" });
+      } else {
+        el.scrollBy({ left: step, behavior: "smooth" });
+      }
+    }, slideIntervalMs);
+
+    return () => window.clearInterval(intervalId);
+  }, [shouldAutoSlide, shows.length, paused, slideIntervalMs]);
 
   if (shows.length === 0) return null;
 
   const scroll = (direction: -1 | 1) => {
-    trackRef.current?.scrollBy({ left: direction * trackRef.current.clientWidth * 0.78, behavior: "smooth" });
+    const track = trackRef.current;
+    if (!track) return;
+
+    const maxScrollLeft = track.scrollWidth - track.clientWidth;
+    const step = track.clientWidth * 0.78;
+
+    if (direction === 1 && track.scrollLeft >= maxScrollLeft - 4) {
+      track.scrollTo({ left: 0, behavior: "smooth" });
+      return;
+    }
+
+    if (direction === -1 && track.scrollLeft <= 4 && maxScrollLeft > 0) {
+      track.scrollTo({ left: maxScrollLeft, behavior: "smooth" });
+      return;
+    }
+
+    track.scrollBy({ left: direction * step, behavior: "smooth" });
   };
 
   return (
-    <section className="content-row" id={id}>
+    <section
+      className="content-row"
+      id={id}
+      onMouseEnter={() => {
+        if (shouldAutoSlide) setPaused(true);
+      }}
+      onMouseLeave={() => {
+        if (shouldAutoSlide) setPaused(false);
+      }}
+      onFocusCapture={() => {
+        if (shouldAutoSlide) setPaused(true);
+      }}
+      onBlurCapture={(event) => {
+        if (!shouldAutoSlide) return;
+        const nextTarget = event.relatedTarget;
+        if (!(nextTarget instanceof Node) || !event.currentTarget.contains(nextTarget)) {
+          setPaused(false);
+        }
+      }}
+      onPointerDown={() => {
+        if (shouldAutoSlide) setPaused(true);
+      }}
+      onPointerUp={() => {
+        if (shouldAutoSlide) setPaused(false);
+      }}
+      onPointerCancel={() => {
+        if (shouldAutoSlide) setPaused(false);
+      }}
+    >
       <div className="row-heading">
         <div>
           <h2>{title}</h2>
@@ -33,13 +114,23 @@ export default function ContentRow({ id, title, eyebrow, shows, savedIds, onTogg
         </div>
         <div className="row-controls">
           <span className="row-count">{String(shows.length).padStart(2, "0")} TITLES</span>
-          <button aria-label={`Scroll ${title} left`} onClick={() => scroll(-1)} type="button"><ChevronLeft size={17} /></button>
-          <button aria-label={`Scroll ${title} right`} onClick={() => scroll(1)} type="button"><ChevronRight size={17} /></button>
+          <button aria-label={`Scroll ${title} left`} onClick={() => scroll(-1)} type="button">
+            <ChevronLeft size={17} />
+          </button>
+          <button aria-label={`Scroll ${title} right`} onClick={() => scroll(1)} type="button">
+            <ChevronRight size={17} />
+          </button>
         </div>
       </div>
       <div className="row-track" ref={trackRef}>
         {shows.map((show) => (
-          <ShowCard key={show.id} onMoreInfo={onMoreInfo} onToggleSaved={onToggleSaved} saved={savedIds.includes(show.id)} show={show} />
+          <ShowCard
+            key={show.id}
+            onMoreInfo={onMoreInfo}
+            onToggleSaved={onToggleSaved}
+            saved={savedIds.includes(show.id)}
+            show={show}
+          />
         ))}
       </div>
     </section>

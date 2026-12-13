@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import HomePage from "@/components/HomePage";
-import { getWatchUrl, shows } from "@/lib/catalog";
+import { getHeroBackdrops, getWatchUrl, shows } from "@/lib/catalog";
 import type { HomeCatalog } from "@/types/show";
 
 const siteUrl = "https://theanimepulse.vercel.app";
@@ -40,6 +40,8 @@ function getLocalCatalog(): HomeCatalog {
 
 export default async function Home() {
   const catalog = getLocalCatalog();
+  const heroBackdrops = getHeroBackdrops(10);
+
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -72,7 +74,7 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <HomePage catalog={catalog} />
+      <HomePage catalog={catalog} backdrops={heroBackdrops} />
     </>
   );
 }

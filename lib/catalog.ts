@@ -62,6 +62,7 @@ export interface WatchRouteEntry {
 }
 
 const ALLOWED_STREAM_TYPES = new Set(["mp4", "hls", "iframe", "embed"]);
+const MAX_HERO_BACKDROPS = 10;
 
 function toSlugPart(value: string): string {
   return value
@@ -170,6 +171,25 @@ export function hasAnyStream(show: Show): boolean {
 
 export function getPlayableShows(): Show[] {
   return shows.filter(hasAnyStream);
+}
+
+export function getHeroBackdrops(limit = MAX_HERO_BACKDROPS): string[] {
+  const seen = new Set<string>();
+  const backdrops: string[] = [];
+
+  // Agar aap shows.json mein naya content end mein add karte hain toh reverse() naye item ko pehle layega.
+  // Agar naya content top par add karte hain toh [...shows] use karein.
+  for (const show of [...shows].reverse()) {
+    const backdrop = (show.bannerImage || show.posterImage || "").trim();
+    if (!backdrop || seen.has(backdrop)) continue;
+
+    seen.add(backdrop);
+    backdrops.push(backdrop);
+
+    if (backdrops.length >= limit) break;
+  }
+
+  return backdrops;
 }
 
 export function getWatchUrl(
