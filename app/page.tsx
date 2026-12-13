@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import HomePage from "@/components/HomePage";
-import { shows } from "@/lib/catalog";
+import { getWatchUrl, shows } from "@/lib/catalog";
 import type { HomeCatalog } from "@/types/show";
 
-const siteUrl = "https://theanimepulse.org";
-const pageTitle = "Watch Anime, K-Dramas, Cartoons & Movies Online";
+const siteUrl = "https://theanimepulse.vercel.app";
+const pageTitle = "Watch Anime, K-Dramas, Cartoons & Movies Online For Free";
 const pageDescription =
   "Stream anime, K-dramas, cartoons, and movies on The Anime Pulse. Browse trending titles, Hindi Dubbed releases, and series episodes in one place.";
 
@@ -60,7 +60,7 @@ export default async function Home() {
           "@type": "ListItem",
           position: index + 1,
           name: show.title,
-          url: `${siteUrl}/watch/${show.slug}`,
+          url: `${siteUrl}${getWatchUrl(show)}`,
         })),
       },
     ],

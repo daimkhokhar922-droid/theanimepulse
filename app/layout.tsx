@@ -3,7 +3,7 @@ import PwaServiceWorker from "@/components/PwaServiceWorker";
 import "./globals.css";
 import "./hero-responsive.css";
 
-const siteUrl = "https://theanimepulse.org";
+const siteUrl = "https://theanimepulse.vercel.app";
 const siteName = "The Anime Pulse";
 const defaultTitle = "The Anime Pulse | Anime, K-Dramas, Cartoons & Movies";
 const defaultDescription =

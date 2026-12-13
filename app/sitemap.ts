@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllWatchRoutes } from "@/lib/catalog";
 
-const siteUrl = "https://theanimepulse.org";
+const siteUrl = "https://theanimepulse.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
