@@ -1,6 +1,8 @@
+"use client";
+
 import { Info, Play } from "lucide-react";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Show } from "@/types/show";
 
 interface HeroBannerProps {
@@ -10,17 +12,45 @@ interface HeroBannerProps {
 
 const MAX_HERO_BACKDROPS = 10;
 
+function formatShowType(rawType?: string): string {
+  const normalized = (rawType || "").trim().toLowerCase();
+  if (!normalized) return "Show";
+  if (normalized === "kdrama" || normalized === "k-drama") return "K-Drama";
+  if (normalized === "cartoon" || normalized === "cartoons") return "Cartoons";
+  return normalized[0].toUpperCase() + normalized.slice(1);
+}
+
+function hasAnyStreamUrl(show: Show): boolean {
+  const seasons = Array.isArray(show.seasons) ? show.seasons : [];
+  return seasons.some((season) =>
+    (Array.isArray(season?.episodes) ? season.episodes : []).some((episode) =>
+      (Array.isArray(episode?.streams) ? episode.streams : []).some(
+        (stream) => typeof stream?.url === "string" && stream.url.trim().length > 0,
+      ),
+    ),
+  );
+}
+
 function prepareHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
-  const seenBackdrops = new Set<string>();
+  const safeItems = Array.isArray(items) ? items : [];
+  const seenKeys = new Set<string>();
   const result: Show[] = [];
 
-  for (const item of items) {
+  for (const item of safeItems) {
+    if (!item) continue;
     const backdropUrl = (item.bannerImage || item.posterImage || "").trim();
-    if (!backdropUrl || seenBackdrops.has(backdropUrl)) continue;
+    const dedupeKey = backdropUrl || String(item.id || item.slug || item.title || result.length);
+    if (seenKeys.has(dedupeKey)) continue;
 
-    seenBackdrops.add(backdropUrl);
+    seenKeys.add(dedupeKey);
     result.push({
       ...item,
+      title: item.title?.trim() || "Untitled Show",
+      description: item.description?.trim() || "Watch now on The Anime Pulse.",
+      rating: item.rating?.trim() || "NR",
+      year: typeof item.year === "number" ? item.year : Number(item.year) || new Date().getFullYear(),
+      language: item.language?.trim() || "Multi",
+      genres: Array.isArray(item.genres) ? item.genres : [],
       bannerImage: backdropUrl,
     });
 
@@ -31,20 +61,18 @@ function prepareHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
 }
 
 export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
-  const heroShows = prepareHeroShows(shows, MAX_HERO_BACKDROPS);
+  const heroShows = useMemo(() => prepareHeroShows(shows, MAX_HERO_BACKDROPS), [shows]);
   const [activeIndex, setActiveIndex] = useState(0);
   const [paused, setPaused] = useState(false);
 
-  useEffect(() => {
-    setActiveIndex((current) => (heroShows.length === 0 ? 0 : current % heroShows.length));
-  }, [heroShows.length]);
-
-  const show = heroShows[activeIndex] ?? heroShows[0];
+  const safeActiveIndex = heroShows.length === 0 ? 0 : activeIndex % heroShows.length;
+  const show = heroShows[safeActiveIndex] ?? heroShows[0];
 
   useEffect(() => {
     if (
       heroShows.length < 2 ||
       paused ||
+      typeof window === "undefined" ||
       window.matchMedia("(prefers-reduced-motion: reduce)").matches
     ) {
       return;
@@ -59,11 +87,10 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
 
   if (!show) return null;
 
-  const playable = show.seasons.some((season) =>
-    season.episodes.some((episode) => episode.streams.length > 0),
-  );
+  const playable = hasAnyStreamUrl(show);
   const isLongTitle = show.title.length >= 28;
-  const backdropImage = show.bannerImage || show.posterImage;
+  const backdropImage = (show.bannerImage || show.posterImage || "").trim();
+  const genresText = show.genres.length > 0 ? show.genres.join(" · ") : "Featured";
 
   return (
     <section
@@ -83,7 +110,7 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
       <div
         aria-hidden="true"
         className="hero-backdrop"
-        style={{ backgroundImage: `url("${backdropImage}")` }}
+        style={backdropImage ? { backgroundImage: `url("${backdropImage}")` } : undefined}
       />
       <div className="hero-vignette" />
       <div className="hero-content">
@@ -93,27 +120,20 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
         <h1>{show.title}</h1>
         <div className="hero-meta">
           <span className="meta-rating">{show.rating}</span>
-          <span>{show.year}</span>
+          {show.year ? <span>{show.year}</span> : null}
           <span>{show.language}</span>
         </div>
         <p className="hero-genres">
-          {show.type === "kdrama"
-            ? "K-Drama"
-            : show.type === "cartoon"
-              ? "Cartoons"
-              : show.type[0].toUpperCase() + show.type.slice(1)}{" "}
-          <i /> {show.genres.join(" · ")}
+          {formatShowType(show.type)} <i /> {genresText}
         </p>
         <p>{show.description}</p>
         <div className="hero-actions">
-          {playable && (
-            <Link
-              className="button button-primary"
-              href={`/watch/${show.slug}?season=1&episode=1`}
-            >
-              <Play fill="currentColor" size={16} /> Play now
-            </Link>
-          )}
+          <Link
+            className="button button-primary"
+            href={`/watch/${show.slug || show.id}?season=1&episode=1`}
+          >
+            <Play fill="currentColor" size={16} /> {playable ? "Play now" : "Open watch"}
+          </Link>
           <button
             className="button button-glass"
             onClick={() => onMoreInfo(show)}
@@ -128,9 +148,9 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
           {heroShows.map((item, index) => (
             <button
               aria-label={`Show ${item.title}`}
-              aria-pressed={index === activeIndex}
-              className={index === activeIndex ? "is-active" : ""}
-              key={item.id}
+              aria-pressed={index === safeActiveIndex}
+              className={index === safeActiveIndex ? "is-active" : ""}
+              key={item.id || item.slug || index}
               onClick={() => setActiveIndex(index)}
               type="button"
             />

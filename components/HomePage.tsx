@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowUpRight } from "lucide-react";
-import { useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import ContentRow from "@/components/ContentRow";
 import HeroBanner from "@/components/HeroBanner";
 import Navbar from "@/components/Navbar";
@@ -10,22 +10,93 @@ import type { HomeCatalog, Show } from "@/types/show";
 
 interface HomePageProps {
   catalog: HomeCatalog;
+  backdrops?: string[];
 }
 
 const MAX_HERO_BACKDROPS = 10;
+const MY_LIST_STORAGE_KEY = "tap-my-list";
+const MY_LIST_EVENT = "tap-my-list-change";
+const EMPTY_SAVED_IDS: string[] = [];
+
+let cachedRawList: string | null = null;
+let cachedParsedList: string[] = EMPTY_SAVED_IDS;
+
+function readSavedIdsFromStorage(): string[] {
+  if (typeof window === "undefined") return EMPTY_SAVED_IDS;
+  try {
+    const raw = window.localStorage.getItem(MY_LIST_STORAGE_KEY);
+    if (raw === cachedRawList) return cachedParsedList;
+
+    cachedRawList = raw;
+    if (!raw) {
+      cachedParsedList = EMPTY_SAVED_IDS;
+      return cachedParsedList;
+    }
+
+    const parsed = JSON.parse(raw);
+    cachedParsedList = Array.isArray(parsed)
+      ? parsed.filter((item): item is string => typeof item === "string")
+      : EMPTY_SAVED_IDS;
+    return cachedParsedList;
+  } catch {
+    try {
+      window.localStorage.removeItem(MY_LIST_STORAGE_KEY);
+    } catch {
+      // Ignore storage errors
+    }
+    cachedRawList = null;
+    cachedParsedList = EMPTY_SAVED_IDS;
+    return cachedParsedList;
+  }
+}
+
+function subscribeSavedIds(onStoreChange: () => void): () => void {
+  if (typeof window === "undefined") return () => {};
+
+  const handleStorage = (event: StorageEvent) => {
+    if (event.key === null || event.key === MY_LIST_STORAGE_KEY) {
+      onStoreChange();
+    }
+  };
+
+  const handleCustomChange = () => {
+    onStoreChange();
+  };
+
+  window.addEventListener("storage", handleStorage);
+  window.addEventListener(MY_LIST_EVENT, handleCustomChange);
+
+  return () => {
+    window.removeEventListener("storage", handleStorage);
+    window.removeEventListener(MY_LIST_EVENT, handleCustomChange);
+  };
+}
+
+function writeSavedIdsToStorage(nextIds: string[]): void {
+  if (typeof window === "undefined") return;
+  try {
+    const serialized = JSON.stringify(nextIds);
+    window.localStorage.setItem(MY_LIST_STORAGE_KEY, serialized);
+    cachedRawList = serialized;
+    cachedParsedList = nextIds;
+    window.dispatchEvent(new Event(MY_LIST_EVENT));
+  } catch {
+    // Ignore storage quota or privacy mode errors
+  }
+}
 
 function getLatestHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
-  // Agar aap shows.json mein naya content end (bottom) mein add karte hain toh reverse() naye item ko pehle layega.
-  // Agar naya content top par add karte hain toh [...items] use karein.
   const orderedItems = [...items].reverse();
-  const seenBackdrops = new Set<string>();
+  const seenKeys = new Set<string>();
   const heroShows: Show[] = [];
 
   for (const show of orderedItems) {
+    if (!show) continue;
     const backdropKey = (show.bannerImage || show.posterImage || "").trim();
-    if (!backdropKey || seenBackdrops.has(backdropKey)) continue;
+    const dedupeKey = backdropKey || String(show.id || show.slug || show.title || heroShows.length);
+    if (seenKeys.has(dedupeKey)) continue;
 
-    seenBackdrops.add(backdropKey);
+    seenKeys.add(dedupeKey);
     heroShows.push(show);
 
     if (heroShows.length >= limit) break;
@@ -34,48 +105,93 @@ function getLatestHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
   return heroShows;
 }
 
-export default function HomePage({ catalog }: HomePageProps) {
-  const shows = Array.from(
-    new Map(
-      [
-        ...catalog.trending,
-        ...catalog.anime,
-        ...catalog.kdramas,
-        ...catalog.cartoons,
-        ...catalog.movies,
-      ].map((show) => [show.id, show]),
-    ).values(),
-  );
+export default function HomePage({ catalog, backdrops }: HomePageProps) {
+  const shows = useMemo(() => {
+    const allItems = [
+      ...(catalog?.trending ?? []),
+      ...(catalog?.anime ?? []),
+      ...(catalog?.kdramas ?? []),
+      ...(catalog?.cartoons ?? []),
+      ...(catalog?.movies ?? []),
+    ].filter((show): show is Show => Boolean(show));
+
+    const uniqueMap = new Map<string, Show>();
+    allItems.forEach((show, idx) => {
+      const key = String(show.id || show.slug || show.title || `item-${idx}`);
+      if (!uniqueMap.has(key)) {
+        uniqueMap.set(key, show);
+      }
+    });
+
+    return Array.from(uniqueMap.values());
+  }, [catalog]);
+
   const [search, setSearch] = useState("");
-  const [savedIds, setSavedIds] = useState<string[]>(() => {
-    if (typeof window === "undefined") return [];
-    try {
-      const saved = window.localStorage.getItem("tap-my-list");
-      return saved ? (JSON.parse(saved) as string[]) : [];
-    } catch {
-      window.localStorage.removeItem("tap-my-list");
-      return [];
-    }
-  });
+  const savedIds = useSyncExternalStore(
+    subscribeSavedIds,
+    readSavedIdsFromStorage,
+    () => EMPTY_SAVED_IDS,
+  );
   const [activeShow, setActiveShow] = useState<Show | null>(null);
 
   const toggleSaved = (show: Show) => {
-    setSavedIds((current) => {
-      const next = current.includes(show.id)
-        ? current.filter((id) => id !== show.id)
-        : [...current, show.id];
-      window.localStorage.setItem("tap-my-list", JSON.stringify(next));
-      return next;
-    });
+    const targetId = String(show.id || show.slug || "");
+    if (!targetId) return;
+    const current = readSavedIdsFromStorage();
+    const next = current.includes(targetId)
+      ? current.filter((id) => id !== targetId)
+      : [...current, targetId];
+    writeSavedIdsToStorage(next);
   };
 
-  const filteredShows = shows.filter((show) =>
-    `${show.title} ${show.genres.join(" ")} ${show.type}`
-      .toLowerCase()
-      .includes(search.trim().toLowerCase()),
+  const filteredShows = useMemo(
+    () =>
+      shows.filter((show) => {
+        const genres = Array.isArray(show.genres) ? show.genres.join(" ") : "";
+        return `${show.title || ""} ${genres} ${show.type || ""}`
+          .toLowerCase()
+          .includes(search.trim().toLowerCase());
+      }),
+    [shows, search],
   );
-  const featured = catalog.anime[0] ?? catalog.trending[0] ?? shows[0];
-  const heroShows = getLatestHeroShows(shows, MAX_HERO_BACKDROPS);
+
+  const trending = catalog?.trending ?? [];
+  const anime = catalog?.anime ?? [];
+  const kdramas = catalog?.kdramas ?? [];
+  const cartoons = catalog?.cartoons ?? [];
+  const movies = catalog?.movies ?? [];
+
+  const featured = anime[0] ?? trending[0] ?? movies[0] ?? kdramas[0] ?? cartoons[0] ?? shows[0];
+
+  const heroShows = useMemo(() => {
+    const latest = getLatestHeroShows(shows, MAX_HERO_BACKDROPS);
+    if (!backdrops || backdrops.length === 0) return latest;
+
+    const byBackdrop = new Map<string, Show>();
+    for (const show of latest) {
+      const key = (show.bannerImage || show.posterImage || "").trim();
+      if (key && !byBackdrop.has(key)) {
+        byBackdrop.set(key, show);
+      }
+    }
+
+    const ordered: Show[] = [];
+    for (const url of backdrops.slice(0, MAX_HERO_BACKDROPS)) {
+      const matched = byBackdrop.get(url.trim());
+      if (matched && !ordered.includes(matched)) {
+        ordered.push(matched);
+      }
+    }
+
+    for (const show of latest) {
+      if (ordered.length >= MAX_HERO_BACKDROPS) break;
+      if (!ordered.includes(show)) {
+        ordered.push(show);
+      }
+    }
+
+    return ordered.length > 0 ? ordered : latest;
+  }, [shows, backdrops]);
 
   if (!featured) {
     return (
@@ -111,7 +227,7 @@ export default function HomePage({ catalog }: HomePageProps) {
               onMoreInfo={setActiveShow}
               onToggleSaved={toggleSaved}
               savedIds={savedIds}
-              shows={catalog.trending}
+              shows={trending}
               title="Trending now"
             />
             <ContentRow
@@ -120,7 +236,7 @@ export default function HomePage({ catalog }: HomePageProps) {
               onMoreInfo={setActiveShow}
               onToggleSaved={toggleSaved}
               savedIds={savedIds}
-              shows={catalog.anime}
+              shows={anime}
               title="Anime spotlight"
             />
             <ContentRow
@@ -129,7 +245,7 @@ export default function HomePage({ catalog }: HomePageProps) {
               onMoreInfo={setActiveShow}
               onToggleSaved={toggleSaved}
               savedIds={savedIds}
-              shows={catalog.kdramas}
+              shows={kdramas}
               title="K-Dramas everyone’s talking about"
             />
             <ContentRow
@@ -138,7 +254,7 @@ export default function HomePage({ catalog }: HomePageProps) {
               onMoreInfo={setActiveShow}
               onToggleSaved={toggleSaved}
               savedIds={savedIds}
-              shows={catalog.movies}
+              shows={movies}
               title="Movie night"
             />
             <ContentRow
@@ -147,7 +263,7 @@ export default function HomePage({ catalog }: HomePageProps) {
               onMoreInfo={setActiveShow}
               onToggleSaved={toggleSaved}
               savedIds={savedIds}
-              shows={catalog.cartoons}
+              shows={cartoons}
               title="Cartoons"
             />
             <ContentRow
@@ -155,8 +271,10 @@ export default function HomePage({ catalog }: HomePageProps) {
               onMoreInfo={setActiveShow}
               onToggleSaved={toggleSaved}
               savedIds={savedIds}
-              shows={shows.filter(
-                (show) => show.genres.includes("Action") || show.genres.includes("Adventure"),
+              shows={shows.filter((show) =>
+                (Array.isArray(show.genres) ? show.genres : []).some((g) =>
+                  ["action", "adventure"].includes(String(g).trim().toLowerCase()),
+                ),
               )}
               title="Action & adventure"
             />
@@ -166,7 +284,9 @@ export default function HomePage({ catalog }: HomePageProps) {
               onMoreInfo={setActiveShow}
               onToggleSaved={toggleSaved}
               savedIds={savedIds}
-              shows={shows.filter((show) => savedIds.includes(show.id))}
+              shows={shows.filter((show) =>
+                savedIds.includes(String(show.id || show.slug || "")),
+              )}
               title="My List"
             />
           </>
@@ -206,7 +326,7 @@ export default function HomePage({ catalog }: HomePageProps) {
         key={activeShow?.id ?? "closed"}
         onClose={() => setActiveShow(null)}
         onToggleSaved={toggleSaved}
-        saved={activeShow ? savedIds.includes(activeShow.id) : false}
+        saved={activeShow ? savedIds.includes(String(activeShow.id || activeShow.slug || "")) : false}
         show={activeShow}
       />
     </main>

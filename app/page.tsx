@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 
 function getLocalCatalog(): HomeCatalog {
   return {
-    trending: [...shows].sort((a, b) => b.year - a.year),
+    trending: [...shows].sort((a, b) => b.year - a.year || a.id.localeCompare(b.id)),
     anime: shows.filter((show) => show.type === "anime"),
     kdramas: shows.filter((show) => show.type === "kdrama"),
     cartoons: shows.filter((show) => show.type === "cartoon"),

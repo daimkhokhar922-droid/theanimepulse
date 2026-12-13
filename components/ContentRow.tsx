@@ -26,7 +26,7 @@ export default function ContentRow({
   onToggleSaved,
   onMoreInfo,
   autoSlide,
-  slideIntervalMs = 3200,
+  slideIntervalMs = 5500,
 }: ContentRowProps) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [paused, setPaused] = useState(false);
@@ -44,7 +44,7 @@ export default function ContentRow({
       const maxScrollLeft = el.scrollWidth - el.clientWidth;
       if (maxScrollLeft <= 4) return;
 
-      const step = Math.max(el.clientWidth * 0.78, 220);
+      const step = Math.max(el.clientWidth * 0.55, 180);
       if (el.scrollLeft + step >= maxScrollLeft - 4) {
         el.scrollTo({ left: 0, behavior: "smooth" });
       } else {
