@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowUpRight } from "lucide-react";
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useMemo, useRef, useState, useSyncExternalStore } from "react";
 import ContentRow from "@/components/ContentRow";
 import HeroBanner from "@/components/HeroBanner";
 import Navbar from "@/components/Navbar";
@@ -12,6 +12,16 @@ interface HomePageProps {
   catalog: HomeCatalog;
   backdrops?: string[];
 }
+
+type CategoryFilter = "all" | "anime" | "kdrama" | "movies" | "cartoons";
+
+const CATEGORY_TABS: { key: CategoryFilter; label: string }[] = [
+  { key: "all", label: "All" },
+  { key: "anime", label: "Anime" },
+  { key: "kdrama", label: "K-Drama" },
+  { key: "movies", label: "Movies" },
+  { key: "cartoons", label: "Cartoons" },
+];
 
 const MAX_HERO_BACKDROPS = 10;
 const MAX_NEW_ROW_ITEMS = 12;
@@ -86,6 +96,31 @@ function writeSavedIdsToStorage(nextIds: string[]): void {
   }
 }
 
+function matchesCategory(show: Show, category: CategoryFilter): boolean {
+  if (category === "all") return true;
+  const rawType = String(show.type || "").trim().toLowerCase();
+  const genres = Array.isArray(show.genres)
+    ? show.genres.map((g) => String(g).trim().toLowerCase())
+    : [];
+
+  if (category === "anime") {
+    return rawType === "anime" || genres.includes("anime");
+  }
+  if (category === "kdrama") {
+    return (
+      ["kdrama", "k-drama", "k-dramas", "kdramas"].includes(rawType) ||
+      genres.includes("k-drama")
+    );
+  }
+  if (category === "movies") {
+    return ["movie", "movies", "film"].includes(rawType) || genres.includes("movie");
+  }
+  if (category === "cartoons") {
+    return ["cartoon", "cartoons", "animation", "kids"].includes(rawType);
+  }
+  return true;
+}
+
 export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const shows = useMemo(() => {
     const allItems = [
@@ -108,6 +143,9 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
   }, [catalog]);
 
   const [search, setSearch] = useState("");
+  const [selectedCategory, setSelectedCategory] = useState<CategoryFilter>("all");
+  const searchResultsRef = useRef<HTMLDivElement | null>(null);
+
   const savedIds = useSyncExternalStore(
     subscribeSavedIds,
     readSavedIdsFromStorage,
@@ -125,16 +163,17 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
     writeSavedIdsToStorage(next);
   };
 
-  const filteredShows = useMemo(
-    () =>
-      shows.filter((show) => {
-        const genres = Array.isArray(show.genres) ? show.genres.join(" ") : "";
-        return `${show.title || ""} ${genres} ${show.type || ""}`
-          .toLowerCase()
-          .includes(search.trim().toLowerCase());
-      }),
-    [shows, search],
-  );
+  const trimmedQuery = search.trim().toLowerCase();
+
+  const filteredShows = useMemo(() => {
+    if (!trimmedQuery) return shows;
+    return shows.filter((show) => {
+      const genres = Array.isArray(show.genres) ? show.genres.join(" ") : "";
+      return `${show.title || ""} ${genres} ${show.type || ""} ${show.language || ""}`
+        .toLowerCase()
+        .includes(trimmedQuery);
+    });
+  }, [shows, trimmedQuery]);
 
   const trending = catalog?.trending ?? [];
   const anime = catalog?.anime ?? [];
@@ -152,6 +191,15 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
     );
     return [...flagged, ...rest].slice(0, MAX_NEW_ROW_ITEMS);
   }, [shows]);
+
+  const categoryFilteredShows = useMemo(() => {
+    if (selectedCategory === "all") return shows;
+    if (selectedCategory === "anime" && anime.length > 0) return anime;
+    if (selectedCategory === "kdrama" && kdramas.length > 0) return kdramas;
+    if (selectedCategory === "movies" && movies.length > 0) return movies;
+    if (selectedCategory === "cartoons" && cartoons.length > 0) return cartoons;
+    return shows.filter((show) => matchesCategory(show, selectedCategory));
+  }, [selectedCategory, shows, anime, kdramas, movies, cartoons]);
 
   const featured = anime[0] ?? trending[0] ?? movies[0] ?? kdramas[0] ?? cartoons[0] ?? shows[0];
 
@@ -204,19 +252,64 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
     );
   }
 
+  const activeCategoryLabel =
+    CATEGORY_TABS.find((tab) => tab.key === selectedCategory)?.label ?? "All";
+
+  const scrollToAllResults = () => {
+    searchResultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   return (
     <main className="site-shell">
-      <Navbar onSearchChange={setSearch} search={search} />
+      <Navbar
+        onSearchChange={setSearch}
+        onSelectShow={setActiveShow}
+        onViewAllResults={scrollToAllResults}
+        results={filteredShows}
+        search={search}
+        totalMatches={filteredShows.length}
+      />
       <HeroBanner onMoreInfo={setActiveShow} shows={heroShows} />
       <div className="browse-content">
-        {search.trim() ? (
+        {!trimmedQuery && (
+          <div aria-label="Filter by category" className="category-pills" role="tablist">
+            {CATEGORY_TABS.map((tab) => {
+              const isActive = selectedCategory === tab.key;
+              return (
+                <button
+                  aria-selected={isActive}
+                  className={`category-pill ${isActive ? "is-active" : ""}`}
+                  key={tab.key}
+                  onClick={() => setSelectedCategory(tab.key)}
+                  role="tab"
+                  type="button"
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {trimmedQuery ? (
+          <div ref={searchResultsRef}>
+            <ContentRow
+              eyebrow="SEARCH RESULTS"
+              onMoreInfo={setActiveShow}
+              onToggleSaved={toggleSaved}
+              savedIds={savedIds}
+              shows={filteredShows}
+              title={`Matches for “${search.trim()}”`}
+            />
+          </div>
+        ) : selectedCategory !== "all" ? (
           <ContentRow
-            eyebrow="SEARCH RESULTS"
+            eyebrow={`Filtered by ${activeCategoryLabel}`}
             onMoreInfo={setActiveShow}
             onToggleSaved={toggleSaved}
             savedIds={savedIds}
-            shows={filteredShows}
-            title={`Matches for “${search.trim()}”`}
+            shows={categoryFilteredShows}
+            title={activeCategoryLabel}
           />
         ) : (
           <>
