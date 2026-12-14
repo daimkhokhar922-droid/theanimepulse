@@ -10317,5 +10317,95 @@
       ]
     }
   ]
+},
+{
+  "id": "scene-2026-hindi-dubbed",
+  "title": "Scene (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGExMjg5N2ItYmQ2NC00YjhjLTk3MWQtYTI5MDE5NWNkZjE1XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://i.ytimg.com/vi/Be3e0-3-Stg/maxresdefault.jpg",
+  "description": "When an unsettling incident unravels behind closed doors, a tangled web of shifting perspectives, hidden motives, and escalating tension pushes everyone involved toward a chilling confrontation.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Scene (Hindi Dubbed)",
+          "duration": "2h 06m",
+          "thumbnail": "https://i.ytimg.com/vi/Be3e0-3-Stg/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/oLe5xurWL"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "black-panther-wakanda-forever-2022-hindi-dubbed",
+  "title": "Black Panther: Wakanda Forever (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2022,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRitm-Fpt2mehv-JkB9EW2aGWO_ej0PtNUXG8wh9gxyhLYsnr1EsTdgzLg&s=10",
+  "Backdrop": "https://www.framerated.co.uk/wp-content/uploads/2023/02/wakandaforever01.jpeg",
+  "description": "Following the loss of King T'Challa, the leaders of Wakanda fight to protect their nation from intervening world powers and a mysterious underwater threat while forging a new path forward.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Black Panther: Wakanda Forever (Hindi Dubbed)",
+          "duration": "2h 41m",
+          "thumbnail": "https://www.framerated.co.uk/wp-content/uploads/2023/02/wakandaforever01.jpeg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/bUiHMgOin"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
