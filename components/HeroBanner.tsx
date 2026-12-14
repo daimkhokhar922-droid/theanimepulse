@@ -65,10 +65,18 @@ function prepareHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
 export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
   const heroShows = useMemo(() => prepareHeroShows(shows, MAX_HERO_BACKDROPS), [shows]);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [slideDirection, setSlideDirection] = useState<"next" | "prev">("next");
   const [paused, setPaused] = useState(false);
 
   const safeActiveIndex = heroShows.length === 0 ? 0 : activeIndex % heroShows.length;
   const show = heroShows[safeActiveIndex] ?? heroShows[0];
+
+  const goToIndex = (nextIndex: number, direction: "next" | "prev" = "next") => {
+    if (heroShows.length === 0) return;
+    const normalized = ((nextIndex % heroShows.length) + heroShows.length) % heroShows.length;
+    setSlideDirection(direction);
+    setActiveIndex(normalized);
+  };
 
   useEffect(() => {
     if (
@@ -81,6 +89,7 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
     }
 
     const intervalId = window.setInterval(() => {
+      setSlideDirection("next");
       setActiveIndex((index) => (index + 1) % heroShows.length);
     }, 3000);
 
@@ -93,11 +102,12 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
   const isLongTitle = show.title.length >= 28;
   const backdropImage = (show.bannerImage || show.posterImage || "").trim();
   const genresText = show.genres.length > 0 ? show.genres.join(" · ") : "Featured";
+  const slideKey = `${show.id || show.slug || show.title}-${safeActiveIndex}`;
 
   return (
     <section
       aria-label={`Featured title: ${show.title}`}
-      className={`hero-banner ${isLongTitle ? "is-long-title" : ""}`}
+      className={`hero-banner ${isLongTitle ? "is-long-title" : ""} hero-slide-${slideDirection}`}
       id="home"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
@@ -110,12 +120,13 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
       }}
     >
       <div
+        key={`bg-${slideKey}`}
         aria-hidden="true"
-        className="hero-backdrop"
+        className="hero-backdrop hero-slide-enter"
         style={backdropImage ? { backgroundImage: `url("${backdropImage}")` } : undefined}
       />
       <div className="hero-vignette" />
-      <div className="hero-content">
+      <div key={`content-${slideKey}`} className="hero-content hero-slide-enter">
         <div className="hero-kicker">
           <span className="pulse-dot" /> FEATURED THIS WEEK
         </div>
@@ -153,7 +164,9 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
               aria-pressed={index === safeActiveIndex}
               className={index === safeActiveIndex ? "is-active" : ""}
               key={item.id || item.slug || index}
-              onClick={() => setActiveIndex(index)}
+              onClick={() =>
+                goToIndex(index, index >= safeActiveIndex ? "next" : "prev")
+              }
               type="button"
             />
           ))}
