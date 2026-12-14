@@ -10,8 +10,6 @@ function buildSafeUrl(rawPath: string): string | null {
   const normalizedPath = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
 
   try {
-    // Agar path pehle se encoded hai to decode karke dubara clean encode karein,
-    // warna direct encodeURI se '&' aur spaces safe ho jayenge.
     const parsed = new URL(normalizedPath, siteUrl);
     return parsed.toString();
   } catch {
