@@ -14,6 +14,7 @@ interface HomePageProps {
 }
 
 const MAX_HERO_BACKDROPS = 10;
+const MAX_NEW_ROW_ITEMS = 12;
 const MY_LIST_STORAGE_KEY = "tap-my-list";
 const MY_LIST_EVENT = "tap-my-list-change";
 const EMPTY_SAVED_IDS: string[] = [];
@@ -141,6 +142,17 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const cartoons = catalog?.cartoons ?? [];
   const movies = catalog?.movies ?? [];
 
+  const newlyAddedShows = useMemo(() => {
+    const reversed = [...shows].reverse();
+    const flagged = reversed.filter((show) =>
+      Boolean((show as Show & { isNew?: boolean }).isNew),
+    );
+    const rest = reversed.filter(
+      (show) => !Boolean((show as Show & { isNew?: boolean }).isNew),
+    );
+    return [...flagged, ...rest].slice(0, MAX_NEW_ROW_ITEMS);
+  }, [shows]);
+
   const featured = anime[0] ?? trending[0] ?? movies[0] ?? kdramas[0] ?? cartoons[0] ?? shows[0];
 
   const heroShows = useMemo(() => {
@@ -208,6 +220,15 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
           />
         ) : (
           <>
+            <ContentRow
+              id="new-on-the-pulse"
+              eyebrow="Freshly added shows, anime & movies"
+              onMoreInfo={setActiveShow}
+              onToggleSaved={toggleSaved}
+              savedIds={savedIds}
+              shows={newlyAddedShows}
+              title="New on The Pulse"
+            />
             <ContentRow
               id="trending"
               eyebrow="What everyone is watching on The Pulse"
@@ -278,7 +299,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
             />
           </>
         )}
-        <a className="collection-link" href="#trending">
+        <a className="collection-link" href="#new-on-the-pulse">
           <span>THE ANIME PULSE</span>
           <b>Find your next favorite.</b>
           <ArrowUpRight size={21} />
@@ -293,6 +314,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
         </div>
         <div className="footer-links">
           <b>BROWSE</b>
+          <a href="#new-on-the-pulse">New on The Pulse</a>
           <a href="#anime">Anime</a>
           <a href="#kdramas">K-Dramas</a>
           <a href="#cartoons">Cartoons</a>
