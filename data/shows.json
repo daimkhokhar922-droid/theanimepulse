@@ -8311,39 +8311,6 @@
   ]
 },
 {
-  "id": "street-fighter-2026",
-  "slug": "street-fighter-2026",
-  "title": "Street Fighter",
-  "kind": "movie",
-  "genres": ["Action", "Martial Arts", "Adventure"],
-  "language": "English",
-  "year": 2026,
-  "rating": "PG-13",
-  "poster": "https://m.media-amazon.com/images/M/MV5BNWUxOWI3YTgtNjVhNy00OTcyLThiYzgtYTA2YzYxMDdiMTc0XkEyXkFqcGc@._V1_.jpg",
-  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSFFuAD1GlRH8zGndfeflcHKKW4uWMgQ70HLkEfB5yQ1ndtzUqBMom9bd9&s=10",
-  "description": "Martial artists from around the world compete in a high-stakes tournament where fighters clash for honor, survival, and global supremacy.",
-  "seasons": [
-    {
-      "number": 1,
-      "title": "Full Movie",
-      "episodes": [
-        {
-          "number": 1,
-          "title": "Street Fighter (2026)",
-          "duration": "2h 00m",
-          "streams": [
-            {
-              "serverName": "Fast",
-              "type": "iframe",
-              "url": "https://player.abyssplayer.com/niGkQF4jo"
-            }
-          ]
-        }
-      ]
-    }
-  ]
-},
-{
   "id": "classroom-of-the-elite-season-01",
   "title": "Classroom of the Elite (Hindi Dubbed)-Season 01",
   "kind": "anime",
@@ -9452,141 +9419,6 @@
   ]
 },
 {
-  "id": "418-2026-hindi-dubbed",
-  "title": "418 (Hindi Dubbed)",
-  "kind": "Movie",
-  "genres": ["Thriller"],
-  "year": 2026,
-  "rating": "R",
-  "language": "Hindi Dubbed",
-  "poster": "https://m.media-amazon.com/images/M/MV5BYWI4MjA4N2UtYzcwMC00ZGJjLThkOTMtNDMyMjFmOWJmNzJhXkEyXkFqcGc@._V1_.jpg",
-  "Backdrop": "https://www.bollywoodshaadis.com/img/article-l-20261132314264452004000.webp",
-  "description": "Locked inside a high-stakes survival scenario tied to a mysterious room number, strangers must uncover the truth behind their captivity before time runs out.",
-  "seasons": [
-    {
-      "seasonNumber": 1,
-      "title": "Movie",
-      "episodes": [
-        {
-          "episodeNumber": 1,
-          "title": "418 (Hindi Dubbed)",
-          "duration": "1h 45m",
-          "thumbnail": "https://www.bollywoodshaadis.com/img/article-l-20261132314264452004000.webp",
-          "streams": [
-            {
-              "serverName": "Fast",
-              "type": "iframe",
-              "url": "https://player.abyssplayer.com/o5An3R4K3"
-            }
-          ],
-          "subtitles": [
-            {
-              "label": "English",
-              "language": "en",
-              "url": ""
-            },
-            {
-              "label": "Hindi",
-              "language": "hi",
-              "url": ""
-            }
-          ]
-        }
-      ]
-    }
-  ]
-},
-{
-  "id": "baththa-2026-hindi-dubbed",
-  "title": "Baththa (Hindi Dubbed)",
-  "kind": "Movie",
-  "genres": ["Drama"],
-  "year": 2026,
-  "rating": "U/A 13+",
-  "language": "Hindi Dubbed",
-  "poster": "https://m.media-amazon.com/images/M/MV5BN2U1OTkxMjEtZmNhYi00ZGExLWIyMjktODIxNmRjN2M3YjRlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-  "Backdrop": "https://media.themoviedb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
-  "description": "In 1986 Madras, a timid eight-year-old boy accidentally locks a feared local gangster inside a deserted school restroom, sparking an unlikely bond that transforms both of their lives.",
-  "seasons": [
-    {
-      "seasonNumber": 1,
-      "title": "Movie",
-      "episodes": [
-        {
-          "episodeNumber": 1,
-          "title": "Baththa (Hindi Dubbed)",
-          "duration": "2h 38m",
-          "thumbnail": "https://media.themoviedb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
-          "streams": [
-            {
-              "serverName": "Fast",
-              "type": "iframe",
-              "url": "https://player.abyssplayer.com/DfM6Up776"
-            }
-          ],
-          "subtitles": [
-            {
-              "label": "English",
-              "language": "en",
-              "url": ""
-            },
-            {
-              "label": "Hindi",
-              "language": "hi",
-              "url": ""
-            }
-          ]
-        }
-      ]
-    }
-  ]
-},
-{
-  "id": "immortal-2026-hindi-dubbed",
-  "title": "Immortal (Hindi Dubbed)",
-  "kind": "Movie",
-  "genres": ["Horror"],
-  "year": 2026,
-  "rating": "U/A 16+",
-  "language": "Hindi Dubbed",
-  "poster": "https://m.media-amazon.com/images/M/MV5BYjZhZjI4MGQtOWNlNC00MTFhLWFhNWQtYzY5ZTEyZGNiZWE3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-  "Backdrop": "https://m.media-amazon.com/images/M/MV5BNmMyZTZhNmQtMjczMC00ZDA5LThiMmMtMWU1MTFiYzBiODEwXkEyXkFqcGc@._V1_.jpg",
-  "description": "Struggling to find a place to live in Chennai, a carefree young man accepts an unexpectedly cheap rental in a luxurious apartment with a mysterious woman—only to discover she is an ancient supernatural creature feeding on unsuspecting victims.",
-  "seasons": [
-    {
-      "seasonNumber": 1,
-      "title": "Movie",
-      "episodes": [
-        {
-          "episodeNumber": 1,
-          "title": "Immortal (Hindi Dubbed)",
-          "duration": "2h 11m",
-          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNmMyZTZhNmQtMjczMC00ZDA5LThiMmMtMWU1MTFiYzBiODEwXkEyXkFqcGc@._V1_.jpg",
-          "streams": [
-            {
-              "serverName": "Fast",
-              "type": "iframe",
-              "url": "https://player.abyssplayer.com/LxHleh-bc"
-            }
-          ],
-          "subtitles": [
-            {
-              "label": "English",
-              "language": "en",
-              "url": ""
-            },
-            {
-              "label": "Hindi",
-              "language": "hi",
-              "url": ""
-            }
-          ]
-        }
-      ]
-    }
-  ]
-},
-{
   "id": "sigma-2026-hindi-dubbed",
   "title": "Sigma (Hindi Dubbed)",
   "kind": "Movie",
@@ -9657,51 +9489,6 @@
               "serverName": "Fast",
               "type": "iframe",
               "url": "https://player.abyssplayer.com/CwizMCtv0"
-            }
-          ],
-          "subtitles": [
-            {
-              "label": "English",
-              "language": "en",
-              "url": ""
-            },
-            {
-              "label": "Hindi",
-              "language": "hi",
-              "url": ""
-            }
-          ]
-        }
-      ]
-    }
-  ]
-},
-{
-  "id": "meesaya-murukku-2-2026-hindi-dubbed",
-  "title": "Meesaya Murukku 2 (Hindi Dubbed)",
-  "kind": "Movie",
-  "genres": ["Drama"],
-  "year": 2026,
-  "rating": "U/A 13+",
-  "language": "Hindi Dubbed",
-  "poster": "https://m.media-amazon.com/images/M/MV5BN2JkMmEwNWYtMmJkOC00Y2YxLWEzYTMtY2U3Yjg5NTYwMGYzXkEyXkFqcGc@._V1_.jpg",
-  "Backdrop": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/adeee4ab895d37b0a78a7d29be7ec966.jpg",
-  "description": "Returning to the world of independent music and youthful ambition, an aspiring artist faces fierce industry rivalries, personal sacrifices, and high-stakes challenges as he fights to keep his musical dream alive.",
-  "seasons": [
-    {
-      "seasonNumber": 1,
-      "title": "Movie",
-      "episodes": [
-        {
-          "episodeNumber": 1,
-          "title": "Meesaya Murukku 2 (Hindi Dubbed)",
-          "duration": "2h 22m",
-          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/adeee4ab895d37b0a78a7d29be7ec966.jpg",
-          "streams": [
-            {
-              "serverName": "Fast",
-              "type": "iframe",
-              "url": "https://player.abyssplayer.com/HaiG8G1vU"
             }
           ],
           "subtitles": [
@@ -9927,6 +9714,96 @@
               "serverName": "Fast",
               "type": "iframe",
               "url": "https://player.abyssplayer.com/Oi1BqjbZP"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "lenin-pandiyan-2026-hindi-dubbed",
+  "title": "Lenin Pandiyan (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDkwMGE4MDctZDUxNS00MTYwLWFjNTQtNDZhMmMzYTg2OTViXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://static.toiimg.com/thumb/imgsize-273760,msid-131507723,width-1000,resizemode-4/131507723.jpg",
+  "description": "Guided by unyielding principles and a fierce sense of justice, a fearless leader takes on corrupt power brokers and ruthless adversaries to protect his people and uphold their dignity.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Lenin Pandiyan (Hindi Dubbed)",
+          "duration": "2h 16m",
+          "thumbnail": "https://static.toiimg.com/thumb/imgsize-273760,msid-131507723,width-1000,resizemode-4/131507723.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/wLj9NF8w1"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "street-fighter-2026-hindi-dubbed",
+  "title": "Street Fighter (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/d/d4/Street_Fighter_2026_film_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/de4e3d5380a3b52ffc1c5a07247686c409b4b56467bec217146815ceb7f89a66._SX1080_FMjpg_.jpg",
+  "description": "Elite martial artists from across the globe are drawn into a brutal underground tournament, where rival fighters must master their deadliest techniques to stop a ruthless warlord from seizing global power.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Street Fighter (Hindi Dubbed)",
+          "duration": "2h 12m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/de4e3d5380a3b52ffc1c5a07247686c409b4b56467bec217146815ceb7f89a66._SX1080_FMjpg_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/niGkQF4jo"
             }
           ],
           "subtitles": [
