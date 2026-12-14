@@ -7,11 +7,21 @@ function buildSafeUrl(rawPath: string): string | null {
   const trimmed = String(rawPath || "").trim();
   if (!trimmed) return null;
 
+  // Agar path mein '&', query string ya space hai to XML break kar sakta hai
+  if (trimmed.includes("&") || trimmed.includes("?") || trimmed.includes("#")) {
+    return null;
+  }
+
   const normalizedPath = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
 
   try {
-    const parsed = new URL(normalizedPath, siteUrl);
-    return parsed.toString();
+    const encoded = encodeURI(normalizedPath);
+    const parsed = new URL(encoded, siteUrl);
+    const finalUrl = parsed.toString();
+
+    // Final safety check: '&' kisi bhi surat mein na ho
+    if (finalUrl.includes("&")) return null;
+    return finalUrl;
   } catch {
     return null;
   }
