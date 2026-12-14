@@ -3,25 +3,46 @@ import { getAllWatchRoutes } from "@/lib/catalog";
 
 const siteUrl = "https://theanimepulse.vercel.app";
 
+function buildSafeUrl(rawPath: string): string | null {
+  const trimmed = String(rawPath || "").trim();
+  if (!trimmed) return null;
+
+  const normalizedPath = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
+
+  try {
+    // Agar path pehle se encoded hai to decode karke dubara clean encode karein,
+    // warna direct encodeURI se '&' aur spaces safe ho jayenge.
+    const parsed = new URL(normalizedPath, siteUrl);
+    return parsed.toString();
+  } catch {
+    return null;
+  }
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const watchRoutes = getAllWatchRoutes(true);
 
-  const staticEntries: MetadataRoute.Sitemap = [
-    {
-      url: siteUrl,
-      lastModified: now,
-      changeFrequency: "daily",
-      priority: 1,
-    },
-  ];
+  const entriesByUrl = new Map<string, MetadataRoute.Sitemap[number]>();
 
-  const dynamicEntries: MetadataRoute.Sitemap = watchRoutes.map((route) => ({
-    url: `${siteUrl}${route.path}`,
+  entriesByUrl.set(siteUrl, {
+    url: siteUrl,
     lastModified: now,
-    changeFrequency: route.type === "movie" ? "monthly" : "weekly",
-    priority: route.type === "movie" ? 0.8 : 0.7,
-  }));
+    changeFrequency: "daily",
+    priority: 1,
+  });
 
-  return [...staticEntries, ...dynamicEntries];
+  for (const route of watchRoutes) {
+    const safeUrl = buildSafeUrl(route.path);
+    if (!safeUrl || entriesByUrl.has(safeUrl)) continue;
+
+    entriesByUrl.set(safeUrl, {
+      url: safeUrl,
+      lastModified: now,
+      changeFrequency: route.type === "movie" ? "monthly" : "weekly",
+      priority: route.type === "movie" ? 0.8 : 0.7,
+    });
+  }
+
+  return Array.from(entriesByUrl.values());
 }
