@@ -340,38 +340,6 @@
     ]
   },
   {
-    "id": "spirited-away",
-    "title": "Spirited Away",
-    "kind": "Movie",
-    "genres": ["Fantasy"],
-    "year": 2001,
-    "rating": "PG",
-    "language": "Japanese",
-    "poster": "https://archive.org/download/spirited_away/spirited_away.jpg",
-    "Backdrop": "https://dn711309.ca.archive.org/0/items/wp-11538898-1/wp11538898%20%281%29.jpg",
-    "description": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits, and where humans are changed into beasts.",
-    "seasons": [
-      {
-        "number": 1,
-        "title": "Feature",
-        "episodes": [
-          {
-            "number": 1,
-            "title": "Feature",
-            "duration": "2h 5m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": "https://ia600500.us.archive.org/27/items/spirited-away-english-720-p/Spirited%20Away%20%5BEnglish%5D-720P.mp4"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "id": "chhota-bheem-aur-krishna-pataliputra",
     "title": "Chhota Bheem aur Krishna: Pataliputra - City of the Dead",
     "kind": "Cartoon",
@@ -9329,6 +9297,141 @@
               "serverName": "Fast",
               "type": "iframe",
               "url": "https://player.abyssplayer.com/QlNmYxtxi"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "spider-man-no-way-home-2021-hindi-dubbed",
+  "title": "Spider-Man: No Way Home (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2021,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmFiZGZjMmEtMTA0Ni00MzA2LTljMTYtZGI2MGJmZWYzZTQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4SHTaIiPUpNMsVI1_tQHY4u4jKF-TYgTzSragC1tZgctLwLFwVgsvVk&s=10",
+  "description": "With Spider-Man's identity now revealed, Peter Parker turns to Doctor Strange for help, accidentally tearing open the multiverse and unleashing dangerous villains from alternate realities.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Spider-Man: No Way Home (Hindi Dubbed)",
+          "duration": "2h 28m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE4SHTaIiPUpNMsVI1_tQHY4u4jKF-TYgTzSragC1tZgctLwLFwVgsvVk&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/lbQPbBi27"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "spider-man-brand-new-day-2026-hindi-dubbed",
+  "title": "Spider-Man: Brand New Day (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BYzQyYWM3ZWEtNWUxNi00MWI2LWIwYzktYWRkNzQ3Y2M2MGUwXkEyXkFqcGc@._V1_.jpg",
+  "description": "Four years after the world forgot Peter Parker ever existed, a dedicated full-time Spider-Man undergoes a radical mutation in his powers while confronting a powerful young psychic foe, Jean Grey, alongside uneasy allies including the Punisher and Bruce Banner.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Spider-Man: Brand New Day (Hindi Dubbed)",
+          "duration": "2h 25m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BYzQyYWM3ZWEtNWUxNi00MWI2LWIwYzktYWRkNzQ3Y2M2MGUwXkEyXkFqcGc@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": ""
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "spider-man-homecoming-2017-hindi-dubbed",
+  "title": "Spider-Man: Homecoming (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2017,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODY2MTAzOTQ4M15BMl5BanBnXkFtZTgwNzg5MTE0MjI@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/7efb8f4d0b10048273afaf8fb5573b66f6251631a95b9be15e3e1ee5352f76c3.jpg",
+  "description": "Thrilled by his experience with the Avengers, young Peter Parker returns home to live with his Aunt May under the watchful eye of mentor Tony Stark, until the emergence of the Vulture threatens everything he holds dear.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Spider-Man: Homecoming (Hindi Dubbed)",
+          "duration": "2h 13m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/7efb8f4d0b10048273afaf8fb5573b66f6251631a95b9be15e3e1ee5352f76c3.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/H7Dza7qO2"
             }
           ],
           "subtitles": [

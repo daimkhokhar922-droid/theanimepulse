@@ -36,10 +36,12 @@ function prepareHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
   const seenKeys = new Set<string>();
   const result: Show[] = [];
 
-  for (const item of safeItems) {
+  for (let i = 0; i < safeItems.length; i++) {
+    const item = safeItems[i];
     if (!item) continue;
+
     const backdropUrl = (item.bannerImage || item.posterImage || "").trim();
-    const dedupeKey = backdropUrl || String(item.id || item.slug || item.title || result.length);
+    const dedupeKey = String(item.id || item.slug || item.title || backdropUrl || `hero-${i}`);
     if (seenKeys.has(dedupeKey)) continue;
 
     seenKeys.add(dedupeKey);
@@ -48,7 +50,7 @@ function prepareHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
       title: item.title?.trim() || "Untitled Show",
       description: item.description?.trim() || "Watch now on The Anime Pulse.",
       rating: item.rating?.trim() || "NR",
-      year: typeof item.year === "number" ? item.year : Number(item.year) || new Date().getFullYear(),
+      year: typeof item.year === "number" ? item.year : Number(item.year) || 0,
       language: item.language?.trim() || "Multi",
       genres: Array.isArray(item.genres) ? item.genres : [],
       bannerImage: backdropUrl,
@@ -120,7 +122,7 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
         <h1>{show.title}</h1>
         <div className="hero-meta">
           <span className="meta-rating">{show.rating}</span>
-          {show.year ? <span>{show.year}</span> : null}
+          {show.year > 0 ? <span>{show.year}</span> : null}
           <span>{show.language}</span>
         </div>
         <p className="hero-genres">

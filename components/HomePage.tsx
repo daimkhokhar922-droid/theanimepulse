@@ -85,26 +85,6 @@ function writeSavedIdsToStorage(nextIds: string[]): void {
   }
 }
 
-function getLatestHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
-  const orderedItems = [...items].reverse();
-  const seenKeys = new Set<string>();
-  const heroShows: Show[] = [];
-
-  for (const show of orderedItems) {
-    if (!show) continue;
-    const backdropKey = (show.bannerImage || show.posterImage || "").trim();
-    const dedupeKey = backdropKey || String(show.id || show.slug || show.title || heroShows.length);
-    if (seenKeys.has(dedupeKey)) continue;
-
-    seenKeys.add(dedupeKey);
-    heroShows.push(show);
-
-    if (heroShows.length >= limit) break;
-  }
-
-  return heroShows;
-}
-
 export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const shows = useMemo(() => {
     const allItems = [
@@ -164,33 +144,40 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const featured = anime[0] ?? trending[0] ?? movies[0] ?? kdramas[0] ?? cartoons[0] ?? shows[0];
 
   const heroShows = useMemo(() => {
-    const latest = getLatestHeroShows(shows, MAX_HERO_BACKDROPS);
-    if (!backdrops || backdrops.length === 0) return latest;
-
     const byBackdrop = new Map<string, Show>();
-    for (const show of latest) {
-      const key = (show.bannerImage || show.posterImage || "").trim();
-      if (key && !byBackdrop.has(key)) {
-        byBackdrop.set(key, show);
+    for (const show of shows) {
+      const url = (show.bannerImage || show.posterImage || "").trim();
+      if (url && !byBackdrop.has(url)) {
+        byBackdrop.set(url, show);
       }
     }
 
     const ordered: Show[] = [];
-    for (const url of backdrops.slice(0, MAX_HERO_BACKDROPS)) {
-      const matched = byBackdrop.get(url.trim());
-      if (matched && !ordered.includes(matched)) {
-        ordered.push(matched);
+    const usedKeys = new Set<string>();
+
+    if (Array.isArray(backdrops) && backdrops.length > 0) {
+      for (const rawUrl of backdrops.slice(0, MAX_HERO_BACKDROPS)) {
+        const matched = byBackdrop.get(String(rawUrl || "").trim());
+        if (matched) {
+          const key = String(matched.id || matched.slug || matched.title);
+          if (!usedKeys.has(key)) {
+            usedKeys.add(key);
+            ordered.push(matched);
+            if (ordered.length >= MAX_HERO_BACKDROPS) return ordered;
+          }
+        }
       }
     }
 
-    for (const show of latest) {
+    for (const show of shows) {
       if (ordered.length >= MAX_HERO_BACKDROPS) break;
-      if (!ordered.includes(show)) {
-        ordered.push(show);
-      }
+      const key = String(show.id || show.slug || show.title);
+      if (usedKeys.has(key)) continue;
+      usedKeys.add(key);
+      ordered.push(show);
     }
 
-    return ordered.length > 0 ? ordered : latest;
+    return ordered;
   }, [shows, backdrops]);
 
   if (!featured) {
