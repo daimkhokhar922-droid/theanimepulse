@@ -9450,5 +9450,500 @@
       ]
     }
   ]
+},
+{
+  "id": "418-2026-hindi-dubbed",
+  "title": "418 (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Thriller"],
+  "year": 2026,
+  "rating": "R",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWI4MjA4N2UtYzcwMC00ZGJjLThkOTMtNDMyMjFmOWJmNzJhXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://www.bollywoodshaadis.com/img/article-l-20261132314264452004000.webp",
+  "description": "Locked inside a high-stakes survival scenario tied to a mysterious room number, strangers must uncover the truth behind their captivity before time runs out.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "418 (Hindi Dubbed)",
+          "duration": "1h 45m",
+          "thumbnail": "https://www.bollywoodshaadis.com/img/article-l-20261132314264452004000.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/o5An3R4K3"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "baththa-2026-hindi-dubbed",
+  "title": "Baththa (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2U1OTkxMjEtZmNhYi00ZGExLWIyMjktODIxNmRjN2M3YjRlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://media.themoviedb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
+  "description": "In 1986 Madras, a timid eight-year-old boy accidentally locks a feared local gangster inside a deserted school restroom, sparking an unlikely bond that transforms both of their lives.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Baththa (Hindi Dubbed)",
+          "duration": "2h 38m",
+          "thumbnail": "https://media.themoviedb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/DfM6Up776"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "immortal-2026-hindi-dubbed",
+  "title": "Immortal (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Horror"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjZhZjI4MGQtOWNlNC00MTFhLWFhNWQtYzY5ZTEyZGNiZWE3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BNmMyZTZhNmQtMjczMC00ZDA5LThiMmMtMWU1MTFiYzBiODEwXkEyXkFqcGc@._V1_.jpg",
+  "description": "Struggling to find a place to live in Chennai, a carefree young man accepts an unexpectedly cheap rental in a luxurious apartment with a mysterious woman—only to discover she is an ancient supernatural creature feeding on unsuspecting victims.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Immortal (Hindi Dubbed)",
+          "duration": "2h 11m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNmMyZTZhNmQtMjczMC00ZDA5LThiMmMtMWU1MTFiYzBiODEwXkEyXkFqcGc@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/LxHleh-bc"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "sigma-2026-hindi-dubbed",
+  "title": "Sigma (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDVhYjUzZTAtN2UzNS00MTc0LWI4MDEtOTI1NTY3NGZkNWZjXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://assets-in.bmscdn.com/discovery-catalog/events/et00506232-lmtuaawbmf-landscape.jpg",
+  "description": "A fiercely independent lone wolf is thrust into a high-stakes criminal underworld, relying on sharp instincts and ruthless precision to dismantle a corrupt syndicate targeting everything he stands for.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Sigma (Hindi Dubbed)",
+          "duration": "2h 18m",
+          "thumbnail": "https://assets-in.bmscdn.com/discovery-catalog/events/et00506232-lmtuaawbmf-landscape.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/58B7KX2oU"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "kick-2023-hindi-dubbed",
+  "title": "Kick (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2023,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2U3ZmIzNjEtNWFjMC00YjBjLWFiYWQtZWJjNzJkOGRiNWZhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/5512/1707127765512-i",
+  "description": "Driven by an insatiable hunger for thrills and adrenaline, a fearless daredevil pulls off high-stakes heists and explosive stunts while outsmarting relentless adversaries at every turn.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Kick (Hindi Dubbed)",
+          "duration": "2h 15m",
+          "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/5512/1707127765512-i",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/CwizMCtv0"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "meesaya-murukku-2-2026-hindi-dubbed",
+  "title": "Meesaya Murukku 2 (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2JkMmEwNWYtMmJkOC00Y2YxLWEzYTMtY2U3Yjg5NTYwMGYzXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/adeee4ab895d37b0a78a7d29be7ec966.jpg",
+  "description": "Returning to the world of independent music and youthful ambition, an aspiring artist faces fierce industry rivalries, personal sacrifices, and high-stakes challenges as he fights to keep his musical dream alive.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Meesaya Murukku 2 (Hindi Dubbed)",
+          "duration": "2h 22m",
+          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/adeee4ab895d37b0a78a7d29be7ec966.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/HaiG8G1vU"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "nooru-kodi-vaanavil-2026-hindi-dubbed",
+  "title": "Nooru Kodi Vaanavil (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTAyNjg4MjAtNTY5MC00ZjNiLWI0NmEtYzdlYTA3MjlkNGE0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://i.ytimg.com/vi/QS16VwlYU5w/maxresdefault.jpg",
+  "description": "Set against vibrant emotional landscapes, an intertwined tale of dreams, relationships, and resilience unfolds as characters navigate unexpected twists that reshape their destinies.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Nooru Kodi Vaanavil (Hindi Dubbed)",
+          "duration": "2h 14m",
+          "thumbnail": "https://i.ytimg.com/vi/QS16VwlYU5w/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/2nfgoUpBN"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "madraskaaran-2025-hindi-dubbed",
+  "title": "Madraskaaran (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2025,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmIyOTg3NTQtOWM0ZS00YTRiLWI1ZTMtOWE0NGM4OWUyZGQ0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://pic.bstarstatic.com/ugc/a9576a8300c5db8ced05c8bd4e5d5628.jpg",
+  "description": "A minor ego clash spirals into a violent, relentless feud between two hot-headed men, threatening their families and pulling everyone around them into a dangerous cycle of revenge.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Madraskaaran (Hindi Dubbed)",
+          "duration": "2h 06m",
+          "thumbnail": "https://pic.bstarstatic.com/ugc/a9576a8300c5db8ced05c8bd4e5d5628.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/LhmE3UqMJ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "jailer-2-2026-hindi-dubbed",
+  "title": "Jailer 2 (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzZhNGQ3ZmYtODllNS00Njc2LTg2MmItYWI2ZWUwMWQwNGNiXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://assets-in.bmscdn.com/discovery-catalog/events/et00429213-ybjpcqmudp-landscape.jpg",
+  "description": "Retired prison warden 'Tiger' Muthuvel Pandian is pulled back into the criminal underworld when a ruthless new syndicate threatens his family, forcing him to unleash his deadliest instincts once again.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Jailer 2 (Hindi Dubbed)",
+          "duration": "2h 45m",
+          "thumbnail": "https://assets-in.bmscdn.com/discovery-catalog/events/et00429213-ybjpcqmudp-landscape.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/ga1R930jO"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "ranga-2022-hindi-dubbed",
+  "title": "Ranga (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2022,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmNhYzBlY2EtYjUyNy00OWEwLTlkZDEtNjMxY2NkNjVkODc0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/ranga-et00068207-11-05-2022-07-53-31.jpg",
+  "description": "A fiercely loyal and fearless young man gets entangled in a web of underworld rivalries and high-stakes confrontations after standing up to protect those close to him.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Ranga (Hindi Dubbed)",
+          "duration": "2h 10m",
+          "thumbnail": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/ranga-et00068207-11-05-2022-07-53-31.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/O21iZuwVPw"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "the-dark-heaven-2026-hindi-dubbed",
+  "title": "The Dark Heaven (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTUxODAxMGUtMDQwMy00ZDE1LWE2ZTEtODIwYmU1N2EyNjM0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://cdn.district.in/movies-assets/images/cinema/_Cover%20(24)-4565f9b0-a85a-11f1-b11d-11d6a5c3cf72.jpg",
+  "description": "Drawn into an isolated realm shrouded in secrets and supernatural dread, a group of strangers must confront sinister forces and uncover a dark truth before they are consumed by the shadows.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Dark Heaven (Hindi Dubbed)",
+          "duration": "2h 05m",
+          "thumbnail": "https://cdn.district.in/movies-assets/images/cinema/_Cover%20(24)-4565f9b0-a85a-11f1-b11d-11d6a5c3cf72.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Oi1BqjbZP"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
