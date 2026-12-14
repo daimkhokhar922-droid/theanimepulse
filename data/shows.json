@@ -10407,5 +10407,50 @@
       ]
     }
   ]
+},
+{
+  "id": "black-panther-2018-hindi-dubbed",
+  "title": "Black Panther (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2018,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTg1MTY2MjYzNV5BMl5BanBnXkFtZTgwMTc4NTMwNDI@._V1_.jpg",
+  "Backdrop": "https://imageio.forbes.com/blogs-images/scottmendelson/files/2018/02/au_rich_hero_blackpanther_1_3c317c85-1200x526.jpeg?format=jpg&height=900&width=1600&fit=bounds",
+  "description": "T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new king, only to face a powerful challenger who threatens Wakanda's fate and the world.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Black Panther (Hindi Dubbed)",
+          "duration": "2h 14m",
+          "thumbnail": "https://imageio.forbes.com/blogs-images/scottmendelson/files/2018/02/au_rich_hero_blackpanther_1_3c317c85-1200x526.jpeg?format=jpg&height=900&width=1600&fit=bounds",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/F4s4MPD57"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
