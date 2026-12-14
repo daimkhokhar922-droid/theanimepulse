@@ -24,7 +24,6 @@ const CATEGORY_TABS: { key: CategoryFilter; label: string }[] = [
 ];
 
 const MAX_HERO_BACKDROPS = 10;
-const MAX_NEW_ROW_ITEMS = 12;
 const MY_LIST_STORAGE_KEY = "tap-my-list";
 const MY_LIST_EVENT = "tap-my-list-change";
 const EMPTY_SAVED_IDS: string[] = [];
@@ -124,16 +123,16 @@ function matchesCategory(show: Show, category: CategoryFilter): boolean {
 export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const shows = useMemo(() => {
     const allItems = [
+      ...(catalog?.movies ?? []),
       ...(catalog?.trending ?? []),
       ...(catalog?.anime ?? []),
       ...(catalog?.kdramas ?? []),
       ...(catalog?.cartoons ?? []),
-      ...(catalog?.movies ?? []),
     ].filter((show): show is Show => Boolean(show));
 
     const uniqueMap = new Map<string, Show>();
     allItems.forEach((show, idx) => {
-      const key = String(show.id || show.slug || show.title || `item-${idx}`);
+      const key = String(show.id || show.slug || `${show.title || "item"}-${idx}`);
       if (!uniqueMap.has(key)) {
         uniqueMap.set(key, show);
       }
@@ -180,17 +179,6 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const kdramas = catalog?.kdramas ?? [];
   const cartoons = catalog?.cartoons ?? [];
   const movies = catalog?.movies ?? [];
-
-  const newlyAddedShows = useMemo(() => {
-    const reversed = [...shows].reverse();
-    const flagged = reversed.filter((show) =>
-      Boolean((show as Show & { isNew?: boolean }).isNew),
-    );
-    const rest = reversed.filter(
-      (show) => !Boolean((show as Show & { isNew?: boolean }).isNew),
-    );
-    return [...flagged, ...rest].slice(0, MAX_NEW_ROW_ITEMS);
-  }, [shows]);
 
   const categoryFilteredShows = useMemo(() => {
     if (selectedCategory === "all") return shows;
@@ -314,15 +302,6 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
         ) : (
           <>
             <ContentRow
-              id="new-on-the-pulse"
-              eyebrow="Freshly added shows, anime & movies"
-              onMoreInfo={setActiveShow}
-              onToggleSaved={toggleSaved}
-              savedIds={savedIds}
-              shows={newlyAddedShows}
-              title="New on The Pulse"
-            />
-            <ContentRow
               id="trending"
               eyebrow="What everyone is watching on The Pulse"
               onMoreInfo={setActiveShow}
@@ -392,7 +371,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
             />
           </>
         )}
-        <a className="collection-link" href="#new-on-the-pulse">
+        <a className="collection-link" href="#trending">
           <span>THE ANIME PULSE</span>
           <b>Find your next favorite.</b>
           <ArrowUpRight size={21} />
@@ -407,7 +386,6 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
         </div>
         <div className="footer-links">
           <b>BROWSE</b>
-          <a href="#new-on-the-pulse">New on The Pulse</a>
           <a href="#anime">Anime</a>
           <a href="#kdramas">K-Dramas</a>
           <a href="#cartoons">Cartoons</a>
