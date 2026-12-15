@@ -11220,5 +11220,125 @@
       ]
     }
   ]
+},
+{
+  "id": "sacred-jewel-2026-hindi-dubbed",
+  "title": "Sacred Jewel (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": ["Historical", "Drama", "Action"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZWM5MTU4NTktNmQ4Mi00OTZlLTkzOTEtYTliNWQ4YmQ4NjA2XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://media.themoviedb.org/t/p/w780/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+  "description": "In 1258, with defeat looming after decades of war against the Mongols, Goryeo's emperor orders an elite Yabyeolcho convoy led by commander Baek Gyeol and veteran warrior Choi Gu to retrieve the Sacred Jewel of Avalokitesvara across ravaged lands.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "1h 15m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/O6f24FvOY"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "1h 08m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/uqHWloiRH"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "1h 07m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/9kGhVYQia"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "1h 12m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/l9jwSaA_h"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
