@@ -2240,7 +2240,7 @@
               {
                 "serverName": "Fast",
                 "type": "iframe",
-                "url": "https://player.abyssplayer.com/VIlkNDldGM"
+                "url": ""
               }
             ],
             "subtitles": [
@@ -2264,7 +2264,7 @@
               {
                 "serverName": "Fast",
                 "type": "iframe",
-                "url": "https://player.abyssplayer.com/MOFw0PAjNV"
+                "url": ""
               }
             ],
             "subtitles": [
@@ -2288,7 +2288,7 @@
               {
                 "serverName": "Fast",
                 "type": "iframe",
-                "url": "https://player.abyssplayer.com/Js9V_r5_e"
+                "url": ""
               }
             ],
             "subtitles": [
@@ -8334,7 +8334,7 @@
             {
               "serverName": "Fast",
               "type": "iframe",
-              "url": "EPISODE_1_EMBED_URL_HERE"
+              "url": "https://player.abyssplayer.com/VIlkNDldGM"
             }
           ]
         },
@@ -8346,7 +8346,7 @@
             {
               "serverName": "Fast",
               "type": "iframe",
-              "url": "EPISODE_2_EMBED_URL_HERE"
+              "url": "https://player.abyssplayer.com/MOFw0PAjNV"
             }
           ]
         },
@@ -8358,7 +8358,7 @@
             {
               "serverName": "Fast",
               "type": "iframe",
-              "url": "EPISODE_3_EMBED_URL_HERE"
+              "url": "https://player.abyssplayer.com/Js9V_r5_e"
             }
           ]
         },
