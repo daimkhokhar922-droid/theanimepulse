@@ -11340,5 +11340,50 @@
       ]
     }
   ]
+},
+{
+  "id": "kolkata-college-s01-hindi-dubbed",
+  "title": "Kolkata College (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": ["Drama", "Youth"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAIisR3AfcCaLiSoUsPKrZ5ilOcdEYYO_9TMjtkuPjAmjdP6WsKAfW1OgP&s=10",
+  "Backdrop": "https://i.ytimg.com/vi/qbYoBIioMFI/maxresdefault.jpg",
+  "description": "Inside a bustling Kolkata college campus, ambitious students and close-knit friends navigate intense rivalries, secret relationships, and personal turning points in a complete Season 1 compilation.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Season 1 All Episodes (Full Compilation)",
+          "duration": "1h 48m",
+          "thumbnail": "https://i.ytimg.com/vi/qbYoBIioMFI/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/FWnd3FhDM"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
