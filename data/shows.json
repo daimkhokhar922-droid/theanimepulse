@@ -11176,33 +11176,32 @@
     }
   ]
 },
-
 {
-  "id": "kireedam-2026-hindi-dubbed",
-  "title": "Kireedam S01(Hindi Dubbed)",
+  "id": "campus-beats-s08-hindi",
+  "title": "Campus Beats (Hindi)",
   "kind": "Series",
-  "genres": ["Drama", "Action"],
+  "genres": ["Drama", "Romance", "Dance"],
   "year": 2026,
   "rating": "U/A 16+",
-  "language": "Hindi Dubbed",
-  "poster": "https://vegamovies29.co.in/uploads/posts/covers/Kireedam-2026-1.webp",
-  "Backdrop": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/8778/1797091568778-i",
-  "description": "Caught between family duty, moral integrity, and ruthless local power struggles, a principled young man is forced onto a perilous path where every choice carries a heavy price.",
+  "language": "Hindi",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/efb00af4222a82e9d394a5a461693b6c8b87e4a827a154b09b95ccd3d9c446fe.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/e5e9e9204964600e63685791b0d27fffe30534bb6c562bb599030230946cfd3b._SX720_FMpng_.png",
+  "description": "Inside a prestigious dance academy divided by class and ambition, passionate dancers navigate fierce rivalries, hidden secrets, and tangled relationships as high-stakes competitions push every crew to the limit.",
   "seasons": [
     {
-      "seasonNumber": 1,
-      "title": "Season 1",
+      "seasonNumber": 8,
+      "title": "Season 8",
       "episodes": [
         {
           "episodeNumber": 1,
-          "title": "Episode 1-05",
-          "duration": "1h 52m",
-          "thumbnail": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8318/1797177618318-h",
+          "title": "Episode 1",
+          "duration": "32m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/c619597c1dc18b4ad43bb66a973f84ee4e7043f4ae9a017447a8c0da400af68a._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/31/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1648,847,193,156_kvb2ee62466f5f36d1258e7371eef3f15a_.jpg",
           "streams": [
             {
               "serverName": "Fast",
               "type": "iframe",
-              "url": "https://player.abyssplayer.com/CIrIaQ0aC"
+              "url": "https://player.abyssplayer.com/JI0au7xm_"
             }
           ],
           "subtitles": [
