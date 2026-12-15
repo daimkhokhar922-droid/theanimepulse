@@ -10497,5 +10497,635 @@
       ]
     }
   ]
+},
+{
+  "id": "beej-2026-punjabi",
+  "title": "Beej (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWRlODc0ODEtYmQxNi00ZjQ5LWJiMGUtZmRmYTE1MzdjOGJjXkEyXkFqcGc@._V1_QL75_UY281_CR18,0,190,281_.jpg",
+  "Backdrop": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/6783aef3fc90cf5735d77aa8cc2a6ab8.jpg",
+  "description": "Rooted in the heartland of Punjab, a resilient farming family confronts generational struggles, shifting values, and the enduring bond to their ancestral land as a single seed of hope sparks change.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Beej (Punjabi)",
+          "duration": "2h 14m",
+          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/6783aef3fc90cf5735d77aa8cc2a6ab8.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Qm8JLrhS7"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "bol-bhavein-na-bol-2026-punjabi",
+  "title": "Bol Bhavein Na Bol (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmI3ZDUyYzctMDlmNS00MGI5LTkxNTAtNWI5ZWM5MzAwNjg2XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/0fe6ac89ea3b9361b01538aa24deeac7.jpg",
+  "description": "Caught between unspoken emotions, family pride, and deeply rooted misunderstandings, two individuals must confront their silence before distance turns into permanent regret.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Bol Bhavein Na Bol (Punjabi)",
+          "duration": "2h 12m",
+          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/0fe6ac89ea3b9361b01538aa24deeac7.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/_q_ylkHWg"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "vajood-2023-punjabi",
+  "title": "Vajood (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2023,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjc5YzI0YjMtZDIzYi00ZTEyLWE5NzYtMjg4YmNhYTViN2JhXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/acb286d7f2f4374b9727195f2b25e617.jpg",
+  "description": "Facing societal pressures, personal sacrifices, and harsh realities, a determined individual struggles to preserve their identity, dignity, and true purpose against all odds.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Vajood (Punjabi)",
+          "duration": "2h 10m",
+          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/acb286d7f2f4374b9727195f2b25e617.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kFUq7x61C"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "lutt-mubarak-2026-punjabi",
+  "title": "Lutt Mubarak (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Comedy"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzgxYzcyOTktYTY5NS00ZjUxLWIzYWItNjhiMjhlMjBjM2U0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://assets-in.bmscdn.com/discovery-catalog/events/et00517757-jrehwpjncc-landscape.jpg",
+  "description": "When a chaotic heist collides with a grand Punjabi wedding celebration, a group of quirky schemers finds itself tangled in hilarious misunderstandings, family drama, and unexpected twists.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Lutt Mubarak (Punjabi)",
+          "duration": "2h 15m",
+          "thumbnail": "https://assets-in.bmscdn.com/discovery-catalog/events/et00517757-jrehwpjncc-landscape.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/B_ZEEbDJY"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "bebe-main-badmash-banuga-2026-punjabi",
+  "title": "Bebe Main Badmash Banuga (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Comedy"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZjc2NzM3ZmMtNTY2ZC00MTMxLWJiMTEtOGI4YzE5N2I4ZjBiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://i.ytimg.com/vi/mGVbll6vmjA/maxresdefault.jpg",
+  "description": "Determined to earn respect and make a name for himself, a naive young man tries to become a feared local gangster, only to land himself and his spirited mother in hilarious trouble.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Bebe Main Badmash Banuga (Punjabi)",
+          "duration": "2h 16m",
+          "thumbnail": "https://i.ytimg.com/vi/mGVbll6vmjA/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/1yVQNOBGa"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "paro-pinaki-ki-kahani-2026-hindi-dubbed",
+  "title": "Paro Pinaki Ki Kahani (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Romance"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmQzMjdhM2UtYTlmNi00YjdmLTliZDktZTJhNTQ4ZjBlM2Q0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://www.bollywoodhungama.com/wp-content/uploads/2026/02/Paro-Pinaki.jpg",
+  "description": "Two contrasting souls brought together by fate navigate heartfelt emotions, family expectations, and unexpected obstacles as their journey of love and self-discovery unfolds.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Paro Pinaki Ki Kahani (Hindi Dubbed)",
+          "duration": "2h 12m",
+          "thumbnail": "https://www.bollywoodhungama.com/wp-content/uploads/2026/02/Paro-Pinaki.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/bROngHmKk"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "basant-kaur-2026-punjabi",
+  "title": "Basant Kaur (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmRjYzY4Y2YtNjk1YS00MzllLTgyODYtOGU2NDE1ZWU3YTRlXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/0abd58f114646f894b59d8e87875cc60.jpg",
+  "description": "Facing deep-rooted family traditions and societal challenges in rural Punjab, a courageous woman stands firm to protect her dignity, fight for justice, and shape her own destiny.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Basant Kaur (Punjabi)",
+          "duration": "2h 14m",
+          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/0abd58f114646f894b59d8e87875cc60.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/bBprIod8D"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "mitti-de-putt-2026-punjabi",
+  "title": "Mitti De Putt (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZDIxZTNkNmMtNGNiNC00OTRlLTk0NzgtZTM2M2YzZDNiOTUzXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1789578903/amc-cdn/content/general/giacyx2b3h3vqol1x19a.jpg",
+  "description": "Deeply bound to their ancestral land and brotherhood, two sons of Punjab stand together against betrayal, greed, and powerful adversaries to safeguard their family's honor and heritage.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Mitti De Putt (Punjabi)",
+          "duration": "2h 16m",
+          "thumbnail": "https://amc-theatres-res.cloudinary.com/image/upload/c_fill,w_3840,h_2052,g_auto/f_auto/q_auto/v1789578903/amc-cdn/content/general/giacyx2b3h3vqol1x19a.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kO6TRiMcPa"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "jihne-mera-ghar-patteya-2026-punjabi",
+  "title": "Jihne Mera Ghar Patteya (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Comedy"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/dace93857916a722e2b09a30c0dcba70e5c0d598592088f6facbf7ccab28e539.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/6e8eba973cf1157a0d1669ffd55bdfc8ceec180097fb9e363f5bf07260a7bbe7._SX1080_FMjpg_.jpg",
+  "description": "When an eccentric relative and an unexpected dispute turn a peaceful household upside down, a bewildered family navigates hilarious chaos, sharp banter, and comical misunderstandings to restore order.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Jihne Mera Ghar Patteya (Punjabi)",
+          "duration": "2h 14m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/6e8eba973cf1157a0d1669ffd55bdfc8ceec180097fb9e363f5bf07260a7bbe7._SX1080_FMjpg_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/n43q3ltVr"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "mr-hustler-2026-punjabi",
+  "title": "Mr. Hustler (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Comedy"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/e717da74939ad8c29fbd2fd328ff2cca8e9fe65c3329d383efea60f6a504cf8c.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/74212616238f614f437b1c4416d26207c436d0b1304c4e644db0e637813b8fb1._SX1080_FMjpg_.jpg",
+  "description": "Always chasing the next big shortcut to fortune, a street-smart smooth talker finds his clever schemes spiraling out of control when a high-stakes hustle entangles him with dangerous rivals.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Mr. Hustler (Punjabi)",
+          "duration": "2h 15m",
+          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/58d3f361b4c43c7b63e9e8c57db3a070.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/lLDpqEXWG"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "thaapi-2026-punjabi",
+  "title": "Thaapi (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Action"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWU4NGNkNzQtMmZiMC00MTQ1LThjZWItYjBmYjdkNzEzYzg4XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://cdn.district.in/movies-assets/images/cinema/thaapi-co-er-cf3edad0-b8f4-11f1-b59c-4516b3d20e4a.jpg?im=Resize,width=720",
+  "description": "Driven by pride, grit, and an unbreakable spirit, a fierce contender steps into the arena to challenge ruthless rivals and defend the honor of his family and village.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Thaapi (Punjabi)",
+          "duration": "2h 14m",
+          "thumbnail": "https://cdn.district.in/movies-assets/images/cinema/thaapi-co-er-cf3edad0-b8f4-11f1-b59c-4516b3d20e4a.jpg?im=Resize,width=720",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/HT6MwREzD"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "the-last-treatment-2026-punjabi",
+  "title": "The Last Treatment (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/7aace1682be3e326d200a467d69afaa228610e95e812a1dc3f2b7e6ed6026628.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/6f5480bbacd81f5847c7c84a8df4fc5ecfc3364009b1f7a5ac9bf07bb4686c0a._SX720_FMjpg_.jpg",
+  "description": "When an experimental medical procedure goes dangerously wrong behind closed doors, a desperate race against time uncovers chilling secrets, hidden agendas, and a deadly trap.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Last Treatment (Punjabi)",
+          "duration": "2h 11m",
+          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/7f68e68b08bd8e910cfef118570300bc.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/PL7bW9WWG"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "sippiyan-sitare-2026-punjabi",
+  "title": "Sippiyan Sitare (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Punjabi",
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/sippiyan-sitaare-a07e3b70-c950-11f1-815e-e3f096c75d2a.jpg",
+  "Backdrop": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/346ed0405ec1daf86ab7b26abe43c2d0.jpg",
+  "description": "Set against quiet coastal shores and heartfelt family ties, two lives cross paths as dreams, quiet longings, and everyday struggles guide them toward hope and belonging.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Sippiyan Sitare (Punjabi)",
+          "duration": "2h 13m",
+          "thumbnail": "https://jiotvimages.cdn.jio.com/imagespublic/metadata/346ed0405ec1daf86ab7b26abe43c2d0.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/6UU4c36Eh"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "murder-in-melbourne-2026-punjabi",
+  "title": "Murder In Melbourne (Punjabi)",
+  "kind": "Movie",
+  "genres": ["Crime", "Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Punjabi",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/fcf81a41642e951f9c23a9af800e665e72715bc9060c19e569e3af4f1bdf0c70.jpg",
+  "Backdrop": "https://images.justwatch.com/backdrop/356214110/s640/murder-in-melbourne.jpg",
+  "description": "Beneath the vibrant streets of Melbourne, a shocking crime shatters an immigrant community, drawing investigators and ordinary lives into a tense web of secrets, betrayal, and survival.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Murder In Melbourne (Punjabi)",
+          "duration": "2h 15m",
+          "thumbnail": "https://i.ytimg.com/vi/5u0BFQinxiE/sddefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Zz0mhEOde"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
