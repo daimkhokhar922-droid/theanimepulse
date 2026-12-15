@@ -11180,7 +11180,7 @@
   "id": "campus-beats-s08-hindi",
   "title": "Campus Beats (Hindi)",
   "kind": "Series",
-  "genres": ["Drama", "Romance", "Dance"],
+  "genres": ["Romance"],
   "year": 2026,
   "rating": "U/A 16+",
   "language": "Hindi",
@@ -11194,8 +11194,8 @@
       "episodes": [
         {
           "episodeNumber": 1,
-          "title": "Episode 1",
-          "duration": "32m",
+          "title": "Episode 1-15",
+          "duration": "6h 57m",
           "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/c619597c1dc18b4ad43bb66a973f84ee4e7043f4ae9a017447a8c0da400af68a._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/31/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1648,847,193,156_kvb2ee62466f5f36d1258e7371eef3f15a_.jpg",
           "streams": [
             {
