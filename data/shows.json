@@ -11175,5 +11175,51 @@
       ]
     }
   ]
+},
+
+{
+  "id": "kireedam-2026-hindi-dubbed",
+  "title": "Kireedam S01(Hindi Dubbed)",
+  "kind": "Series",
+  "genres": ["Drama", "Action"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://vegamovies29.co.in/uploads/posts/covers/Kireedam-2026-1.webp",
+  "Backdrop": "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/8778/1797091568778-i",
+  "description": "Caught between family duty, moral integrity, and ruthless local power struggles, a principled young man is forced onto a perilous path where every choice carries a heavy price.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1-05",
+          "duration": "1h 52m",
+          "thumbnail": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8318/1797177618318-h",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/CIrIaQ0aC"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
