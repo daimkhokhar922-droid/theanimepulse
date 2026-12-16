@@ -17,11 +17,10 @@ export interface SubtitleTrack {
 }
 
 export interface Episode {
-  episodeNumber?: number;
-  number?: number;
+  episodeNumber: number;
   title: string;
   duration: string;
-  thumbnail?: string;
+  thumbnail: string;
   streams: StreamSource[];
   introStart?: number;
   introEnd?: number;
@@ -29,33 +28,29 @@ export interface Episode {
 }
 
 export interface Season {
-  seasonNumber?: number;
-  number?: number;
+  seasonNumber: number;
   title: string;
   episodes: Episode[];
 }
 
 export interface Show {
   id: string;
-  slug?: string;
+  slug: string;
   title: string;
-  type?: ShowType;
-  kind?: string;
+  type: ShowType;
   language: string;
   year: number;
   rating: string;
   genres: string[];
-  status?: ShowStatus;
-  featured?: boolean;
-  subtitles?: string[];
-  bannerImage?: string;
-  Backdrop?: string;
-  posterImage?: string;
-  poster?: string;
-  Poster?: string;
+  bannerImage: string;
+  posterImage: string;
   description: string;
   seasons: Season[];
   tmdbUrl?: string;
+  // Naye metadata fields
+  status?: ShowStatus;
+  featured?: boolean;
+  subtitles?: string[];
 }
 
 export interface HomeCatalog {

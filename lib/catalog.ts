@@ -1,5 +1,5 @@
 import showsData from "@/data/shows.json";
-import type { Episode, Show, StreamSource } from "@/types/show";
+import type { Episode, Show, ShowStatus, StreamSource } from "@/types/show";
 
 interface UploadedStream {
   name?: string;
@@ -46,6 +46,9 @@ interface UploadedShow {
   bannerImage?: string;
   posterImage?: string;
   seasons?: UploadedSeason[];
+  status?: ShowStatus | string;
+  featured?: boolean;
+  subtitles?: string[];
 }
 
 export interface WatchRouteEntry {
@@ -62,6 +65,12 @@ export interface WatchRouteEntry {
 }
 
 const ALLOWED_STREAM_TYPES = new Set(["mp4", "hls", "iframe", "embed"]);
+const ALLOWED_STATUSES = new Set<ShowStatus>([
+  "Completed",
+  "Ongoing",
+  "Released",
+  "Upcoming",
+]);
 const MAX_HERO_BACKDROPS = 10;
 
 function toSlugPart(value: string): string {
@@ -76,15 +85,51 @@ function getShowType(kind = ""): Show["type"] {
   const normalized = kind.toLowerCase();
   if (normalized.includes("anime")) return "anime";
   if (normalized.includes("k-drama") || normalized.includes("kdrama")) return "kdrama";
-  if (normalized.includes("cartoon") || normalized.includes("kids") || normalized.includes("child")) return "cartoon";
+  if (
+    normalized.includes("cartoon") ||
+    normalized.includes("kids") ||
+    normalized.includes("child")
+  ) {
+    return "cartoon";
+  }
   if (normalized.includes("movie")) return "movie";
   return "series";
+}
+
+function normalizeStatus(rawStatus?: string): ShowStatus | undefined {
+  if (!rawStatus) return undefined;
+  const formatted =
+    rawStatus.trim().charAt(0).toUpperCase() + rawStatus.trim().slice(1).toLowerCase();
+  return ALLOWED_STATUSES.has(formatted as ShowStatus)
+    ? (formatted as ShowStatus)
+    : undefined;
+}
+
+function normalizeSubtitleLabels(
+  uploadSubtitles?: string[],
+  episodeSubtitles?: UploadedEpisode["subtitles"],
+): string[] | undefined {
+  if (Array.isArray(uploadSubtitles) && uploadSubtitles.length > 0) {
+    return uploadSubtitles.map((s) => String(s).trim()).filter(Boolean);
+  }
+  if (Array.isArray(episodeSubtitles) && episodeSubtitles.length > 0) {
+    const labels = Array.from(
+      new Set(
+        episodeSubtitles
+          .map((track) => (track.label || track.language || "").trim())
+          .filter(Boolean),
+      ),
+    );
+    return labels.length > 0 ? labels : undefined;
+  }
+  return undefined;
 }
 
 function normalizeStreams(rawStreams: UploadedStream[] = []): StreamSource[] {
   return rawStreams.flatMap((stream): StreamSource[] => {
     const trimmedUrl = typeof stream.url === "string" ? stream.url.trim() : "";
-    const normalizedType = typeof stream.type === "string" ? stream.type.trim().toLowerCase() : "";
+    const normalizedType =
+      typeof stream.type === "string" ? stream.type.trim().toLowerCase() : "";
 
     if (!trimmedUrl || !ALLOWED_STREAM_TYPES.has(normalizedType)) {
       return [];
@@ -108,39 +153,52 @@ function toShow(upload: UploadedShow): Show {
   const posterImage = upload.posterImage ?? upload.poster ?? upload.Poster ?? "";
   const resolvedSlug = toSlugPart(upload.slug || upload.id || upload.title);
 
+  const normalizedSeasons = (Array.isArray(upload.seasons) ? upload.seasons : []).map(
+    (season, seasonIdx) => {
+      const seasonNum = season.seasonNumber ?? season.number ?? seasonIdx + 1;
+      return {
+        seasonNumber: seasonNum,
+        title: season.title ?? `Season ${seasonNum}`,
+        episodes: (Array.isArray(season.episodes) ? season.episodes : []).map(
+          (episode, epIdx): Episode => {
+            const epNum = episode.episodeNumber ?? episode.number ?? epIdx + 1;
+            return {
+              ...episode,
+              episodeNumber: epNum,
+              title: episode.title ?? episode.description ?? `Episode ${epNum}`,
+              duration: episode.duration ?? "",
+              thumbnail: episode.thumbnail ?? posterImage,
+              introStart: episode.introStart,
+              introEnd: episode.introEnd,
+              subtitles: episode.subtitles,
+              streams: normalizeStreams(episode.streams),
+            };
+          },
+        ),
+      };
+    },
+  );
+
+  const firstEpisodeSubs = normalizedSeasons[0]?.episodes[0]?.subtitles;
+  const resolvedSubtitles = normalizeSubtitleLabels(upload.subtitles, firstEpisodeSubs);
+
   return {
     id: upload.id,
     slug: resolvedSlug || upload.id,
     title: upload.title.trim(),
     type: getShowType(upload.kind),
-    language: upload.language ?? (/hindi dubbed/i.test(upload.title) ? "Hindi Dubbed" : "Original audio"),
+    language:
+      upload.language ?? (/hindi dubbed/i.test(upload.title) ? "Hindi Dubbed" : "Original audio"),
     year,
     rating: upload.rating,
     genres: upload.genres ?? (upload.genre ? [upload.genre] : []),
     bannerImage: upload.bannerImage ?? upload.backdrop ?? upload.Backdrop ?? posterImage,
     posterImage,
     description: upload.description,
-    seasons: (Array.isArray(upload.seasons) ? upload.seasons : []).map((season, seasonIdx) => {
-      const seasonNum = season.seasonNumber ?? season.number ?? seasonIdx + 1;
-      return {
-        seasonNumber: seasonNum,
-        title: season.title ?? `Season ${seasonNum}`,
-        episodes: (Array.isArray(season.episodes) ? season.episodes : []).map((episode, epIdx): Episode => {
-          const epNum = episode.episodeNumber ?? episode.number ?? epIdx + 1;
-          return {
-            ...episode,
-            episodeNumber: epNum,
-            title: episode.title ?? episode.description ?? `Episode ${epNum}`,
-            duration: episode.duration ?? "",
-            thumbnail: episode.thumbnail ?? posterImage,
-            introStart: episode.introStart,
-            introEnd: episode.introEnd,
-            subtitles: episode.subtitles,
-            streams: normalizeStreams(episode.streams),
-          };
-        }),
-      };
-    }),
+    seasons: normalizedSeasons,
+    status: normalizeStatus(upload.status),
+    featured: Boolean(upload.featured),
+    subtitles: resolvedSubtitles,
   };
 }
 
@@ -177,9 +235,11 @@ export function getHeroBackdrops(limit = MAX_HERO_BACKDROPS): string[] {
   const seen = new Set<string>();
   const backdrops: string[] = [];
 
-  // Agar aap shows.json mein naya content end mein add karte hain toh reverse() naye item ko pehle layega.
-  // Agar naya content top par add karte hain toh [...shows] use karein.
-  for (const show of [...shows].reverse()) {
+  const prioritized = [...shows].sort(
+    (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)),
+  );
+
+  for (const show of prioritized) {
     const backdrop = (show.bannerImage || show.posterImage || "").trim();
     if (!backdrop || seen.has(backdrop)) continue;
 
