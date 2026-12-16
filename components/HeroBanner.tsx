@@ -66,6 +66,7 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
   const heroShows = useMemo(() => prepareHeroShows(shows, MAX_HERO_BACKDROPS), [shows]);
   const [activeIndex, setActiveIndex] = useState(0);
   const [slideDirection, setSlideDirection] = useState<"next" | "prev">("next");
+  const [hasSlid, setHasSlid] = useState(false);
   const [paused, setPaused] = useState(false);
 
   const safeActiveIndex = heroShows.length === 0 ? 0 : activeIndex % heroShows.length;
@@ -74,21 +75,27 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
   const goToIndex = (nextIndex: number, direction: "next" | "prev" = "next") => {
     if (heroShows.length === 0) return;
     const normalized = ((nextIndex % heroShows.length) + heroShows.length) % heroShows.length;
+    setHasSlid(true);
     setSlideDirection(direction);
     setActiveIndex(normalized);
   };
 
   useEffect(() => {
-    if (
-      heroShows.length < 2 ||
-      paused ||
-      typeof window === "undefined" ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
+    if (heroShows.length < 2 || paused) {
+      return;
+    }
+
+    const prefersReducedMotion =
+      typeof window !== "undefined" &&
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (prefersReducedMotion) {
       return;
     }
 
     const intervalId = window.setInterval(() => {
+      setHasSlid(true);
       setSlideDirection("next");
       setActiveIndex((index) => (index + 1) % heroShows.length);
     }, 3000);
@@ -103,11 +110,13 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
   const backdropImage = (show.bannerImage || show.posterImage || "").trim();
   const genresText = show.genres.length > 0 ? show.genres.join(" · ") : "Featured";
   const slideKey = `${show.id || show.slug || show.title}-${safeActiveIndex}`;
+  const animClass = hasSlid ? "hero-slide-enter" : "";
+  const dirClass = hasSlid ? `hero-slide-${slideDirection}` : "";
 
   return (
     <section
       aria-label={`Featured title: ${show.title}`}
-      className={`hero-banner ${isLongTitle ? "is-long-title" : ""} hero-slide-${slideDirection}`}
+      className={`hero-banner ${isLongTitle ? "is-long-title" : ""} ${dirClass}`.trim()}
       id="home"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
@@ -122,11 +131,11 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
       <div
         key={`bg-${slideKey}`}
         aria-hidden="true"
-        className="hero-backdrop hero-slide-enter"
+        className={`hero-backdrop ${animClass}`.trim()}
         style={backdropImage ? { backgroundImage: `url("${backdropImage}")` } : undefined}
       />
       <div className="hero-vignette" />
-      <div key={`content-${slideKey}`} className="hero-content hero-slide-enter">
+      <div key={`content-${slideKey}`} className={`hero-content ${animClass}`.trim()}>
         <div className="hero-kicker">
           <span className="pulse-dot" /> FEATURED THIS WEEK
         </div>

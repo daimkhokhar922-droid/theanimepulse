@@ -223,31 +223,31 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
   }, [filteredShows, selectedCategory]);
 
   const featured =
-    shows.find((s) => s.featured) ??
+    [...shows].reverse().find((s) => s.featured) ??
+    [...shows].reverse()[0] ??
     anime[0] ??
     trending[0] ??
     movies[0] ??
     kdramas[0] ??
-    cartoons[0] ??
-    shows[0];
+    cartoons[0];
 
   const heroShows = useMemo(() => {
-    const featuredFirst = [...shows].sort(
+    const newestFirst = [...shows].reverse().sort(
       (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)),
     );
-
-    const byBackdrop = new Map<string, Show>();
-    for (const show of featuredFirst) {
-      const url = (show.bannerImage || show.posterImage || "").trim();
-      if (url && !byBackdrop.has(url)) {
-        byBackdrop.set(url, show);
-      }
-    }
 
     const ordered: Show[] = [];
     const usedKeys = new Set<string>();
 
     if (Array.isArray(backdrops) && backdrops.length > 0) {
+      const byBackdrop = new Map<string, Show>();
+      for (const show of newestFirst) {
+        const url = (show.bannerImage || show.posterImage || "").trim();
+        if (url && !byBackdrop.has(url)) {
+          byBackdrop.set(url, show);
+        }
+      }
+
       for (const rawUrl of backdrops.slice(0, MAX_HERO_BACKDROPS)) {
         const matched = byBackdrop.get(String(rawUrl || "").trim());
         if (matched) {
@@ -261,7 +261,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
       }
     }
 
-    for (const show of featuredFirst) {
+    for (const show of newestFirst) {
       if (ordered.length >= MAX_HERO_BACKDROPS) break;
       const key = String(show.id || show.slug || show.title);
       if (usedKeys.has(key)) continue;

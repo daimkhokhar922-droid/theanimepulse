@@ -11745,5 +11745,175 @@
       ]
     }
   ]
+},
+{
+  "id": "the-substitute-2026-s01-hindi-dubbed",
+  "title": "The Substitute (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": ["Crime", "Thriller", "Drama"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZA6XMKZC4ztZeR_2aZSql3BANC05-t9EGvDm97O7lgCUwvdlz1WwEBnD&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+  "description": "At an elite high school, top scholarship student Kang Geon-tae secretly works as a proxy test-taker until a privileged classmate discovers his secret and blackmails him into taking a university entrance exam in his place, drawing them into a dangerous web of manipulation and corruption.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "54m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/7GNqHTnqs"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "48m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Yx0GleMlp"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "49m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Ok-oRx-dp"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/LLY3enYcJ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "59m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kQSnceJnG"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6",
+          "duration": "52m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Sowrjp-ln"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]

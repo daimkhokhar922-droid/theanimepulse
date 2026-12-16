@@ -49,6 +49,7 @@ interface UploadedShow {
   status?: ShowStatus | string;
   featured?: boolean;
   subtitles?: string[];
+  tmdbUrl?: string;
 }
 
 export interface WatchRouteEntry {
@@ -196,6 +197,7 @@ function toShow(upload: UploadedShow): Show {
     posterImage,
     description: upload.description,
     seasons: normalizedSeasons,
+    tmdbUrl: upload.tmdbUrl,
     status: normalizeStatus(upload.status),
     featured: Boolean(upload.featured),
     subtitles: resolvedSubtitles,
@@ -235,9 +237,9 @@ export function getHeroBackdrops(limit = MAX_HERO_BACKDROPS): string[] {
   const seen = new Set<string>();
   const backdrops: string[] = [];
 
-  const prioritized = [...shows].sort(
-    (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)),
-  );
+  const prioritized = [...shows]
+    .reverse()
+    .sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
 
   for (const show of prioritized) {
     const backdrop = (show.bannerImage || show.posterImage || "").trim();
