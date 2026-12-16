@@ -25,19 +25,20 @@ export default function ShowCard({
     season.episodes.some((episode) => episode.streams.length > 0),
   );
 
-  const rawKind = String(show.type || show.kind || "").trim().toLowerCase();
+  const rawKind = String(show.type || "").trim().toLowerCase();
   const stampLabel =
     rawKind === "kdrama" || rawKind === "k-drama"
       ? "K-DRAMA"
       : rawKind === "cartoon"
         ? "CARTOONS"
-        : (show.type || show.kind || "SHOW").toUpperCase();
+        : (show.type || "SHOW").toUpperCase();
 
-  const posterUrl = show.posterImage || show.poster || show.Poster || "";
+  const posterUrl = show.posterImage || "";
   const hrefSlug = show.slug || show.id;
-  const subtitleText = Array.isArray(show.subtitles) && show.subtitles.length > 0
-    ? `Sub: ${show.subtitles.join(", ")}`
-    : null;
+  const subtitleText =
+    Array.isArray(show.subtitles) && show.subtitles.length > 0
+      ? `Sub: ${show.subtitles.join(", ")}`
+      : null;
 
   return (
     <article className="show-card">

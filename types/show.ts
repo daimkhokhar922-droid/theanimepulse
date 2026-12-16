@@ -47,7 +47,6 @@ export interface Show {
   description: string;
   seasons: Season[];
   tmdbUrl?: string;
-  // Naye metadata fields
   status?: ShowStatus;
   featured?: boolean;
   subtitles?: string[];
