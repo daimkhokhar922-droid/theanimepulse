@@ -11879,7 +11879,7 @@
           "title": "Episode 15",
           "duration": "1h 10m",
           "thumbnail": "https://i.ytimg.com/vi/LHrcMOjvTIM/maxresdefault.jpg",
-          "streams": [{ "serverName": "Fast", "type": "iframe", "url": "https://player.abyssplayer.com/GAWKIHXRu" }],
+          "streams": [{ "serverName": "Fast", "type": "iframe", "url": "" }],
           "subtitles": [{ "label": "English", "language": "en", "url": "" }, { "label": "Hindi", "language": "hi", "url": "" }]
         },
         {
