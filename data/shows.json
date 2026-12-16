@@ -11915,5 +11915,175 @@
       ]
     }
   ]
+},
+{
+  "id": "a-knight-of-the-seven-kingdoms-s01-hindi-dubbed",
+  "title": "A Knight of the Seven Kingdoms (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": ["Fantasy", "Adventure", "Drama"],
+  "year": 2026,
+  "rating": "A",
+  "language": "Hindi Dubbed",
+  "poster": "https://resizing.flixster.com/QQQKrYEmeecYVjlUyjemL8eQ3eA=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNjE5MmI2Y2QtZjIzNy00NzE3LWI3NWMtODRmODYxMTY1OWMyLmpwZw==",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/b0006d30ea1d2a311701b8c496383e3916ff982e9650764de837b9301e87597f.jpg",
+  "description": "A century before the events of Game of Thrones, two unlikely heroes wander Westeros: a young, naïve but courageous hedge knight, Ser Duncan the Tall, and his diminutive squire, Egg, set in an age when the Targaryen line still holds the Iron Throne.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Hedge Knight",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b0006d30ea1d2a311701b8c496383e3916ff982e9650764de837b9301e87597f.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/08H0htO3V"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Hard Salt Beef",
+          "duration": "33m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b0006d30ea1d2a311701b8c496383e3916ff982e9650764de837b9301e87597f.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/H_jeB3Y9R"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "The Squire",
+          "duration": "31m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b0006d30ea1d2a311701b8c496383e3916ff982e9650764de837b9301e87597f.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/dHA-ZKHz_"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Seven",
+          "duration": "34m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b0006d30ea1d2a311701b8c496383e3916ff982e9650764de837b9301e87597f.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/htG0Z7XYz"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "In the Name of the Mother",
+          "duration": "37m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b0006d30ea1d2a311701b8c496383e3916ff982e9650764de837b9301e87597f.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/_mjtnPMQE"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "The Morrow",
+          "duration": "31m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b0006d30ea1d2a311701b8c496383e3916ff982e9650764de837b9301e87597f.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/QGAPlzNPB"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
