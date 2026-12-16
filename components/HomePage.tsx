@@ -97,7 +97,7 @@ function writeSavedIdsToStorage(nextIds: string[]): void {
 
 function matchesCategory(show: Show, category: CategoryFilter): boolean {
   if (category === "all") return true;
-  const rawType = String(show.type || "").trim().toLowerCase();
+  const rawType = String(show.type || show.kind || "").trim().toLowerCase();
   const genres = Array.isArray(show.genres)
     ? show.genres.map((g) => String(g).trim().toLowerCase())
     : [];
@@ -143,6 +143,8 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
 
   const [search, setSearch] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<CategoryFilter>("all");
+  const [selectedGenre, setSelectedGenre] = useState<string>("all");
+  const [selectedStatus, setSelectedStatus] = useState<string>("all");
   const searchResultsRef = useRef<HTMLDivElement | null>(null);
 
   const savedIds = useSyncExternalStore(
@@ -162,17 +164,53 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
     writeSavedIdsToStorage(next);
   };
 
+  const genreOptions = useMemo(() => {
+    const set = new Set<string>();
+    for (const show of shows) {
+      for (const g of show.genres ?? []) {
+        if (g) set.add(String(g).trim());
+      }
+    }
+    return ["all", ...Array.from(set).sort()];
+  }, [shows]);
+
+  const statusOptions = useMemo(() => {
+    const set = new Set<string>();
+    for (const show of shows) {
+      if (show.status) set.add(String(show.status).trim());
+    }
+    return ["all", ...Array.from(set)];
+  }, [shows]);
+
   const trimmedQuery = search.trim().toLowerCase();
 
   const filteredShows = useMemo(() => {
-    if (!trimmedQuery) return shows;
     return shows.filter((show) => {
-      const genres = Array.isArray(show.genres) ? show.genres.join(" ") : "";
-      return `${show.title || ""} ${genres} ${show.type || ""} ${show.language || ""}`
-        .toLowerCase()
-        .includes(trimmedQuery);
+      const genres = Array.isArray(show.genres) ? show.genres : [];
+      const subs = Array.isArray(show.subtitles) ? show.subtitles.join(" ") : "";
+
+      if (trimmedQuery) {
+        const hay = `${show.title || ""} ${genres.join(" ")} ${show.type || show.kind || ""} ${show.language || ""} ${show.year || ""} ${subs}`
+          .toLowerCase();
+        if (!hay.includes(trimmedQuery)) return false;
+      }
+
+      if (selectedGenre !== "all") {
+        const matchGenre = genres.some(
+          (g) => String(g).trim().toLowerCase() === selectedGenre.toLowerCase(),
+        );
+        if (!matchGenre) return false;
+      }
+
+      if (selectedStatus !== "all") {
+        if (String(show.status || "").toLowerCase() !== selectedStatus.toLowerCase()) {
+          return false;
+        }
+      }
+
+      return true;
     });
-  }, [shows, trimmedQuery]);
+  }, [shows, trimmedQuery, selectedGenre, selectedStatus]);
 
   const trending = catalog?.trending ?? [];
   const anime = catalog?.anime ?? [];
@@ -181,20 +219,69 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const movies = catalog?.movies ?? [];
 
   const categoryFilteredShows = useMemo(() => {
-    if (selectedCategory === "all") return shows;
-    if (selectedCategory === "anime" && anime.length > 0) return anime;
-    if (selectedCategory === "kdrama" && kdramas.length > 0) return kdramas;
-    if (selectedCategory === "movies" && movies.length > 0) return movies;
-    if (selectedCategory === "cartoons" && cartoons.length > 0) return cartoons;
-    return shows.filter((show) => matchesCategory(show, selectedCategory));
-  }, [selectedCategory, shows, anime, kdramas, movies, cartoons]);
+    const base =
+      selectedCategory === "all"
+        ? filteredShows
+        : selectedCategory === "anime" && anime.length > 0
+          ? anime
+          : selectedCategory === "kdrama" && kdramas.length > 0
+            ? kdramas
+            : selectedCategory === "movies" && movies.length > 0
+              ? movies
+              : selectedCategory === "cartoons" && cartoons.length > 0
+                ? cartoons
+                : shows.filter((show) => matchesCategory(show, selectedCategory));
 
-  const featured = anime[0] ?? trending[0] ?? movies[0] ?? kdramas[0] ?? cartoons[0] ?? shows[0];
+    return base.filter((show) => {
+      if (selectedGenre !== "all") {
+        const ok = (show.genres ?? []).some(
+          (g) => String(g).trim().toLowerCase() === selectedGenre.toLowerCase(),
+        );
+        if (!ok) return false;
+      }
+      if (selectedStatus !== "all") {
+        if (String(show.status || "").toLowerCase() !== selectedStatus.toLowerCase()) {
+          return false;
+        }
+      }
+      return true;
+    });
+  }, [
+    selectedCategory,
+    filteredShows,
+    shows,
+    anime,
+    kdramas,
+    movies,
+    cartoons,
+    selectedGenre,
+    selectedStatus,
+  ]);
+
+  const featured =
+    shows.find((s) => s.featured) ??
+    anime[0] ??
+    trending[0] ??
+    movies[0] ??
+    kdramas[0] ??
+    cartoons[0] ??
+    shows[0];
 
   const heroShows = useMemo(() => {
+    const featuredFirst = [...shows].sort(
+      (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)),
+    );
+
     const byBackdrop = new Map<string, Show>();
-    for (const show of shows) {
-      const url = (show.bannerImage || show.posterImage || "").trim();
+    for (const show of featuredFirst) {
+      const url = (
+        show.bannerImage ||
+        show.Backdrop ||
+        show.posterImage ||
+        show.poster ||
+        show.Poster ||
+        ""
+      ).trim();
       if (url && !byBackdrop.has(url)) {
         byBackdrop.set(url, show);
       }
@@ -217,7 +304,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
       }
     }
 
-    for (const show of shows) {
+    for (const show of featuredFirst) {
       if (ordered.length >= MAX_HERO_BACKDROPS) break;
       const key = String(show.id || show.slug || show.title);
       if (usedKeys.has(key)) continue;
@@ -243,6 +330,12 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const activeCategoryLabel =
     CATEGORY_TABS.find((tab) => tab.key === selectedCategory)?.label ?? "All";
 
+  const hasExtraFilters =
+    Boolean(trimmedQuery) ||
+    selectedCategory !== "all" ||
+    selectedGenre !== "all" ||
+    selectedStatus !== "all";
+
   const scrollToAllResults = () => {
     searchResultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
@@ -259,25 +352,55 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
       />
       <HeroBanner onMoreInfo={setActiveShow} shows={heroShows} />
       <div className="browse-content">
-        {!trimmedQuery && (
-          <div aria-label="Filter by category" className="category-pills" role="tablist">
-            {CATEGORY_TABS.map((tab) => {
-              const isActive = selectedCategory === tab.key;
-              return (
-                <button
-                  aria-selected={isActive}
-                  className={`category-pill ${isActive ? "is-active" : ""}`}
-                  key={tab.key}
-                  onClick={() => setSelectedCategory(tab.key)}
-                  role="tab"
-                  type="button"
-                >
-                  {tab.label}
-                </button>
-              );
-            })}
+        <div className="filter-toolbar">
+          {!trimmedQuery && (
+            <div aria-label="Filter by category" className="category-pills" role="tablist">
+              {CATEGORY_TABS.map((tab) => {
+                const isActive = selectedCategory === tab.key;
+                return (
+                  <button
+                    aria-selected={isActive}
+                    className={`category-pill ${isActive ? "is-active" : ""}`}
+                    key={tab.key}
+                    onClick={() => setSelectedCategory(tab.key)}
+                    role="tab"
+                    type="button"
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
+          <div className="meta-filters">
+            <select
+              aria-label="Filter by genre"
+              className="filter-select"
+              onChange={(e) => setSelectedGenre(e.target.value)}
+              value={selectedGenre}
+            >
+              {genreOptions.map((g) => (
+                <option key={g} value={g}>
+                  {g === "all" ? "All Genres" : g}
+                </option>
+              ))}
+            </select>
+
+            <select
+              aria-label="Filter by status"
+              className="filter-select"
+              onChange={(e) => setSelectedStatus(e.target.value)}
+              value={selectedStatus}
+            >
+              {statusOptions.map((st) => (
+                <option key={st} value={st}>
+                  {st === "all" ? "All Status" : st}
+                </option>
+              ))}
+            </select>
           </div>
-        )}
+        </div>
 
         {trimmedQuery ? (
           <div ref={searchResultsRef}>
@@ -290,9 +413,9 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
               title={`Matches for “${search.trim()}”`}
             />
           </div>
-        ) : selectedCategory !== "all" ? (
+        ) : hasExtraFilters ? (
           <ContentRow
-            eyebrow={`Filtered by ${activeCategoryLabel}`}
+            eyebrow={`Filtered: ${activeCategoryLabel}${selectedGenre !== "all" ? ` · ${selectedGenre}` : ""}${selectedStatus !== "all" ? ` · ${selectedStatus}` : ""}`}
             onMoreInfo={setActiveShow}
             onToggleSaved={toggleSaved}
             savedIds={savedIds}

@@ -1,5 +1,7 @@
 export type ShowType = "anime" | "kdrama" | "cartoon" | "movie" | "series";
 
+export type ShowStatus = "Completed" | "Ongoing" | "Released" | "Upcoming";
+
 export type StreamType = "mp4" | "hls" | "iframe" | "embed";
 
 export interface StreamSource {
@@ -15,10 +17,11 @@ export interface SubtitleTrack {
 }
 
 export interface Episode {
-  episodeNumber: number;
+  episodeNumber?: number;
+  number?: number;
   title: string;
   duration: string;
-  thumbnail: string;
+  thumbnail?: string;
   streams: StreamSource[];
   introStart?: number;
   introEnd?: number;
@@ -26,22 +29,30 @@ export interface Episode {
 }
 
 export interface Season {
-  seasonNumber: number;
+  seasonNumber?: number;
+  number?: number;
   title: string;
   episodes: Episode[];
 }
 
 export interface Show {
   id: string;
-  slug: string;
+  slug?: string;
   title: string;
-  type: ShowType;
+  type?: ShowType;
+  kind?: string;
   language: string;
   year: number;
   rating: string;
   genres: string[];
-  bannerImage: string;
-  posterImage: string;
+  status?: ShowStatus;
+  featured?: boolean;
+  subtitles?: string[];
+  bannerImage?: string;
+  Backdrop?: string;
+  posterImage?: string;
+  poster?: string;
+  Poster?: string;
   description: string;
   seasons: Season[];
   tmdbUrl?: string;
