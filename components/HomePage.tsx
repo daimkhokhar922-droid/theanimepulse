@@ -97,7 +97,7 @@ function writeSavedIdsToStorage(nextIds: string[]): void {
 
 function matchesCategory(show: Show, category: CategoryFilter): boolean {
   if (category === "all") return true;
-  const rawType = String(show.type || show.kind || "").trim().toLowerCase();
+  const rawType = String(show.type || "").trim().toLowerCase();
   const genres = Array.isArray(show.genres)
     ? show.genres.map((g) => String(g).trim().toLowerCase())
     : [];
@@ -190,7 +190,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
       const subs = Array.isArray(show.subtitles) ? show.subtitles.join(" ") : "";
 
       if (trimmedQuery) {
-        const hay = `${show.title || ""} ${genres.join(" ")} ${show.type || show.kind || ""} ${show.language || ""} ${show.year || ""} ${subs}`
+        const hay = `${show.title || ""} ${genres.join(" ")} ${show.type || ""} ${show.language || ""} ${show.year || ""} ${subs}`
           .toLowerCase();
         if (!hay.includes(trimmedQuery)) return false;
       }
@@ -219,44 +219,8 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
   const movies = catalog?.movies ?? [];
 
   const categoryFilteredShows = useMemo(() => {
-    const base =
-      selectedCategory === "all"
-        ? filteredShows
-        : selectedCategory === "anime" && anime.length > 0
-          ? anime
-          : selectedCategory === "kdrama" && kdramas.length > 0
-            ? kdramas
-            : selectedCategory === "movies" && movies.length > 0
-              ? movies
-              : selectedCategory === "cartoons" && cartoons.length > 0
-                ? cartoons
-                : shows.filter((show) => matchesCategory(show, selectedCategory));
-
-    return base.filter((show) => {
-      if (selectedGenre !== "all") {
-        const ok = (show.genres ?? []).some(
-          (g) => String(g).trim().toLowerCase() === selectedGenre.toLowerCase(),
-        );
-        if (!ok) return false;
-      }
-      if (selectedStatus !== "all") {
-        if (String(show.status || "").toLowerCase() !== selectedStatus.toLowerCase()) {
-          return false;
-        }
-      }
-      return true;
-    });
-  }, [
-    selectedCategory,
-    filteredShows,
-    shows,
-    anime,
-    kdramas,
-    movies,
-    cartoons,
-    selectedGenre,
-    selectedStatus,
-  ]);
+    return filteredShows.filter((show) => matchesCategory(show, selectedCategory));
+  }, [filteredShows, selectedCategory]);
 
   const featured =
     shows.find((s) => s.featured) ??
@@ -274,14 +238,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
 
     const byBackdrop = new Map<string, Show>();
     for (const show of featuredFirst) {
-      const url = (
-        show.bannerImage ||
-        show.Backdrop ||
-        show.posterImage ||
-        show.poster ||
-        show.Poster ||
-        ""
-      ).trim();
+      const url = (show.bannerImage || show.posterImage || "").trim();
       if (url && !byBackdrop.has(url)) {
         byBackdrop.set(url, show);
       }
