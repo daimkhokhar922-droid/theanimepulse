@@ -1,4 +1,10 @@
-export type ShowType = "anime" | "kdrama" | "cartoon" | "movie" | "series";
+export type ShowType =
+  | "anime"
+  | "animation"
+  | "kdrama"
+  | "cartoon"
+  | "movie"
+  | "series";
 
 export type ShowStatus = "Completed" | "Ongoing" | "Released" | "Upcoming";
 
@@ -55,6 +61,7 @@ export interface Show {
 export interface HomeCatalog {
   trending: Show[];
   anime: Show[];
+  animation?: Show[];
   kdramas: Show[];
   cartoons: Show[];
   movies: Show[];
