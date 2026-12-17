@@ -12670,5 +12670,275 @@
       ]
     }
   ]
+},
+{
+  "id": "kung-fu-jungle-2014-hindi-dubbed",
+  "title": "Kung Fu Jungle (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Crime", "Thriller"],
+  "year": 2014,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNoLiU8JkRJTGtk6JyCd0xTMoOz-k2Xv-PlP20d3SLNZOOS1Yvv_YgrNI&s=10",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGVXGWvJFVaQC6l59b2Zd4vepqvfAsdn9NbeFYivdMaJvmkRt_aT75lmA&s=10",
+  "description": "A martial arts instructor imprisoned for accidental manslaughter offers to help the police catch a ruthless killer who is systematically murdering top martial arts masters in Hong Kong, in exchange for his freedom.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Kung Fu Jungle (Hindi Dubbed)",
+          "duration": "1h 40m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images/q=tbn:ANd9GcQGVXGWvJFVaQC6l59b2Zd4vepqvfAsdn9NbeFYivdMaJvmkRt_aT75lmA&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/fm4SxnA0l"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "kung-fu-panda-2008-hindi-dubbed",
+  "title": "Kung Fu Panda (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Action", "Comedy"],
+  "year": 2008,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZDU5MDNiMGItYjVmZi00NDUxLTg2OTktNGE0NzNlNzM4NzgyXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://media.timeout.com/images/101527289/image.jpg",
+  "description": "Po, a clumsy and food-loving panda who works in his father's noodle shop, is unexpectedly chosen as the Dragon Warrior. Under the strict training of Master Shifu and alongside the legendary Furious Five, he must find the belief within himself to defeat the treacherous snow leopard Tai Lung.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Kung Fu Panda (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 32m",
+          "thumbnail": "https://media.timeout.com/images/101527289/image.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/tP6ZQ7Wk5"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "toy-story-1995-hindi-dubbed",
+  "title": "Toy Story (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 1995,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTA3OWVjOWItNjE1NS00NzZiLWE1MjgtZDZhMWI1ZTlkNzYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BNjk1NjgzMzc1MF5BMl5BanBnXkFtZTcwNzk0MjIyNw@@._V1_.jpg",
+  "description": "A cowboy doll is profoundly threatened and jealous when a new spaceman action figure supplants him as top toy in a boy's bedroom. When they are accidentally separated from their owner, the two rival toys must learn to put aside their differences to find their way back home.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Toy Story (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 21m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNjk1NjgzMzc1MF5BMl5BanBnXkFtZTcwNzk0MjIyNw@@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/_LaZ5cZFy"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "rio-2-2014-hindi-dubbed",
+  "title": "Rio 2 (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2014,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTgzMDczMDYzNl5BMl5BanBnXkFtZTgwMzk2MDIwMTE@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://media.themoviedb.org/t/p/w780/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+  "description": "It's a jungle out there for Blu, Jewel, and their three kids after they're hurtled from Rio de Janeiro to the wilds of the Amazon. As Blu tries to fit in, he goes beak-to-beak with the vengeful Nigel and meets the most fearsome adversary of all: his father-in-law.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Rio 2 (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 41m",
+          "thumbnail": "https://media.themoviedb.org/t/p/w780/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/HVJGkFukV"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "minions-2015-hindi-dubbed",
+  "title": "Minions (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2015,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODI4NzMyNjE0MF5BMl5BanBnXkFtZTgwMTcwNzI0MzE@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BMjE4NjQzNjg5MV5BMl5BanBnXkFtZTgwNzQ1NDgwNjE@._V1_.jpg",
+  "description": "Minions Stuart, Kevin, and Bob are recruited by Scarlet Overkill, a supervillain who, alongside her inventor husband Herb, hatches a plot to take over the world.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Minions (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 31m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjE4NjQzNjg5MV5BMl5BanBnXkFtZTgwNzQ1NDgwNjE@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/H88Hlm_Te"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "rio-2011-hindi-dubbed",
+  "title": "Rio (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2011,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTU2MDY3MzAzMl5BMl5BanBnXkFtZTcwMTg0NjM5NA@@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://occ-0-2794-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABcDII1nEn0x2OFqsYtJHeE4vVW-2wQWh_d_tECJUCc-epCj4fXIUXCaXCFK9sFBNw45UU_cJI2el9beZeguF5zmatve5EFPSPNvhosRZKDjZfkPQ8Z3IMR1Btw.jpg?r=655",
+  "description": "When Blu, a domesticated macaw from small-town Minnesota, meets the fiercely independent Jewel, he takes off on an adventure to Rio de Janeiro with the bird of his dreams.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Rio (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 36m",
+          "thumbnail": "https://occ-0-2794-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABcDII1nEn0x2OFqsYtJHeE4vVW-2wQWh_d_tECJUCc-epCj4fXIUXCaXCFK9sFBNw45UU_cJI2el9beZeguF5zmatve5EFPSPNvhosRZKDjZfkPQ8Z3IMR1Btw.jpg?r=655",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/BQ7y7UoaV"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
