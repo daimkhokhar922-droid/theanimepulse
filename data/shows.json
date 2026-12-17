@@ -12940,5 +12940,50 @@
       ]
     }
   ]
+},
+{
+  "id": "avengers-doomsday-2026-hindi-dubbed",
+  "title": "Avengers: Doomsday (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Sci-Fi"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BZjA1MDVhYWEtYzI5Zi00NTlmLWJlNWQtNTZkYTYyNzEyNDM0XkEyXkFqcGc@._V1_.jpg",
+  "description": "Earth's Mightiest Heroes reunite to face their deadliest threat yet as Doctor Doom emerges to challenge the multiverse.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Avengers: Doomsday (Hindi Dubbed)",
+          "duration": "2h 30m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZjA1MDVhYWEtYzI5Zi00NTlmLWJlNWQtNTZkYTYyNzEyNDM0XkEyXkFqcGc@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/-VlXcBpnw"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
