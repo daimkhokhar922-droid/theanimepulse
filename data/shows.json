@@ -12085,5 +12085,185 @@
       ]
     }
   ]
+},
+{
+  "id": "moana-2016-hindi-dubbed",
+  "title": "Moana (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2016,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuEOxUZWRvxet5tcKdF5ayuWlqFtdYjElNb1v5uwwUpg&s=10",
+  "Backdrop": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1a76b995-54ee-4efb-8309-ce1b851dcd5c/compose?aspectRatio=1.78&format=webp&width=1200",
+  "description": "In ancient Polynesia, when a terrible curse incurred by the demigod Maui reaches Moana's island, she answers the Ocean's call to seek out the demigod to set things right.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Moana (Hindi Dubbed)",
+          "duration": "1h 47m",
+          "thumbnail": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1a76b995-54ee-4efb-8309-ce1b851dcd5c/compose?aspectRatio=1.78&format=webp&width=1200",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/n5CTL_31nz"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "the-good-dinosaur-2015-hindi-dubbed",
+  "title": "The Good Dinosaur (Cartoon) (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Family"],
+  "year": 2015,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://lumiere-a.akamaihd.net/v1/images/p_thegooddinosaur_19753_03c2af0a.jpeg",
+  "Backdrop": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/3defb044-c9dc-485c-bc74-1ad787b17eac/compose?aspectRatio=1.78&format=webp&width=1200",
+  "description": "In an alternate history where the asteroid that forever changed life on Earth missed the planet completely, a timid Apatosaurus named Arlo gets swept away from home and makes an unlikely human friend while traveling through a harsh and mysterious landscape to find his way back.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Good Dinosaur (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 33m",
+          "thumbnail": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/3defb044-c9dc-485c-bc74-1ad787b17eac/compose?aspectRatio=1.78&format=webp&width=1200",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/WiJjFjvxP"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "tangled-before-ever-after-2017-hindi-dubbed",
+  "title": "Tangled: Before Ever After (Cartoon) (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Family"],
+  "year": 2017,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZjRlMjEzMDMtMWVmMS00Mjk2LTlhMmMtMzJhOThlZTAyZGM1XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BOWFkNjljZjktMmM5NS00OWZiLWJhODUtZDRiZDQ2MWM3NmIyXkEyXkFqcGc@._V1_.jpg",
+  "description": "Before her wedding to Eugene, Rapunzel struggles to adjust to royal life and the heavy expectations of her father. Yearning for freedom, she sneaks out of the castle with Cassandra and discovers a mysterious force that magically brings back her long, golden hair.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Tangled: Before Ever After (Cartoon) (Hindi Dubbed)",
+          "duration": "55m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BOWFkNjljZjktMmM5NS00OWZiLWJhODUtZDRiZDQ2MWM3NmIyXkEyXkFqcGc@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/YFjISwv2q"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "the-boss-baby-2017-hindi-dubbed",
+  "title": "The Boss Baby (Cartoon) (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Comedy", "Family"],
+  "year": 2017,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWI2NWE1NzUtNTUyOS00MTNhLTg2NjQtNWM1ZmE4OWQzYTE1XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BY2E1YmI1MjAtODY5Mi00NGUyLTg4NGYtNWFmNjc0ZjI3NjA0XkEyXkFqcGc@._V1_.jpg",
+  "description": "A seven-year-old boy named Tim becomes jealous when his parents bring home a suit-wearing, briefcase-carrying baby who secretly speaks and is on a mission to stop a rival company from stealing love away from babies.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Boss Baby (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 37m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BY2E1YmI1MjAtODY5Mi00NGUyLTg4NGYtNWFmNjc0ZjI3NjA0XkEyXkFqcGc@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/h1rbwuLCC"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
