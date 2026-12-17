@@ -343,7 +343,7 @@
     "id": "chhota-bheem-aur-krishna-pataliputra",
     "title": "Chhota Bheem aur Krishna: Pataliputra - City of the Dead",
     "kind": "Cartoon",
-    "genres": ["Adventure"],
+    "genres": ["Animation,Adventure,Comedy,Action"],
     "year": 2009,
     "rating": "TV-Y7",
     "language": "Hindi",
@@ -12247,6 +12247,321 @@
               "serverName": "Fast",
               "type": "iframe",
               "url": "https://player.abyssplayer.com/h1rbwuLCC"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "transformers-prime-beast-hunters-predacons-rising-2013-hindi-dubbed",
+  "title": "Transformers Prime Beast Hunters: Predacons Rising (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Action", "Sci-Fi"],
+  "year": 2013,
+  "rating": "U/A 7+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb4LLlBgzWiWLa6RWXGEq_Xs0QQqtb-Y72CHABmRgqQR0hFUDyoTF0nZft&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/f94ab334be5ae5aec44a6ac8e6a35a20816bd097ae98434d4bbb5031eb79b609._SX1080_FMjpg_.jpg",
+  "description": "A resurrected Unicron takes over the body of Megatron to destroy Cybertron, forcing the Autobots, Decepticons, and Predaking to form an unlikely alliance to stop him and save their reborn homeworld.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Transformers Prime Beast Hunters: Predacons Rising (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 5m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/f94ab334be5ae5aec44a6ac8e6a35a20816bd097ae98434d4bbb5031eb79b609._SX1080_FMjpg_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/0NhxzugTrl"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "kung-fu-panda-3-2016-hindi-dubbed",
+  "title": "Kung Fu Panda 3 (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Action", "Comedy"],
+  "year": 2016,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTUyNzgxNjg2M15BMl5BanBnXkFtZTgwMTY1NDI1NjE@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BMTUyNDk3MTQ2Ml5BMl5BanBnXkFtZTgwOTQwMDkxNzE@._V1_.jpg",
+  "description": "When Po's long-lost panda father suddenly reappears, the reunited duo travels to a secret panda paradise to meet scores of hilarious new panda characters. But when the supernatural villain Kai begins to sweep across China defeating all the kung fu masters, Po must train a village full of his fun-loving, clumsy brethren to become the ultimate band of Kung Fu Pandas.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Kung Fu Panda 3 (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 35m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTUyNDk3MTQ2Ml5BMl5BanBnXkFtZTgwOTQwMDkxNzE@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/pT6U6CEtW"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "the-princess-and-the-frog-2009-hindi-dubbed",
+  "title": "The Princess and the Frog (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Family", "Fantasy"],
+  "year": 2009,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://lumiere-a.akamaihd.net/v1/images/p_theprincessandthefrog_20499_1c5f55a1.jpeg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BMTg3MDYyMTkyMF5BMl5BanBnXkFtZTcwNTUwMjIyNw@@._V1_.jpg",
+  "description": "In 1920s New Orleans, a hardworking waitress named Tiana dreams of opening her own restaurant, but her plans take a magical detour when a fateful kiss with a prince turned into a frog transforms her into an amphibian too.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Princess and the Frog (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 37m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTg3MDYyMTkyMF5BMl5BanBnXkFtZTcwNTUwMjIyNw@@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/vuDNeMVf5"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "megamind-2010-hindi-dubbed",
+  "title": "Megamind (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Action", "Comedy"],
+  "year": 2010,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8cw57xD2arQSaNgudzhXITVqFikJYdsObpcC7NUCZW77qQrF-QaFHnSj4&s=10",
+  "Backdrop": "https://media.themoviedb.org/t/p/w780/irpJXGiVr539uuspcQcNdkhS2lq.jpg",
+  "description": "Supervillain Megamind finally defeats his longtime nemesis, the superhero Metro Man. But without a hero to battle, life loses its purpose—so he creates a new superhero to fight, only for the new hero to turn evil himself.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Megamind (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 35m",
+          "thumbnail": "https://media.themoviedb.org/t/p/w780/irpJXGiVr539uuspcQcNdkhS2lq.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/tz_eTZRWh"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "ice-age-dawn-of-the-dinosaurs-2009-hindi-dubbed",
+  "title": "Ice Age: Dawn of the Dinosaurs (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2009,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZsd1aLhONA8uRs5y_9s3aUzG09KplUcKnpySypf5tojLwVCeiwnDacbok&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BMTU0ODg3MjcyNV5BMl5BanBnXkFtZTcwNjcyMjU2Mg@@._V1_.jpg",
+  "description": "When Sid tries to adopt three dinosaur eggs he finds underground, he is abducted by their real mother. Manny, Ellie, Diego, and Crash & Eddie venture into a mysterious subterranean world of dinosaurs to rescue him, aided by a rugged, one-eyed weasel named Buck.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Ice Age: Dawn of the Dinosaurs (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 34m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMTU0ODg3MjcyNV5BMl5BanBnXkFtZTcwNjcyMjU2Mg@@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Ra4vJZRIc"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "ice-age-continental-drift-2012-hindi-dubbed",
+  "title": "Ice Age: Continental Drift (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2012,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTM3NDM5MzY5Ml5BMl5BanBnXkFtZTcwNjExMDUwOA@@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB-OhZffyLs_ht95PwIeAecbqm8v8yn2yIfbYIt2zomzCDp1NKrgDxl1gt&s=10",
+  "description": "Manny, Diego, and Sid embark upon another adventure after their continent is set adrift. Using an iceberg as a ship, they encounter sea creatures and battle pirates as they explore a new world.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Ice Age: Continental Drift (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 28m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB-OhZffyLs_ht95PwIeAecbqm8v8yn2yIfbYIt2zomzCDp1NKrgDxl1gt&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/CM1VobnKj"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "ice-age-the-meltdown-2006-hindi-dubbed",
+  "title": "Ice Age: The Meltdown (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2006,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDHpCfRyrAlkcQdAuHVQqkElwEX9NrdhHyYuzyhqFXajXOa6aXnY7bNYMn&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BMjA1OTAxNjUzMl5BMl5BanBnXkFtZTcwODc2NjYyMw@@._V1_.jpg",
+  "description": "As the Ice Age comes to an end and the valley begins to melt, Manny, Sid, and Diego must warn their fellow creatures and embark on a perilous journey to reach a massive boat before a catastrophic flood swallows their home.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Ice Age: The Meltdown (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 31m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjA1OTAxNjUzMl5BMl5BanBnXkFtZTcwODc2NjYyMw@@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/UesYqpDg9M"
             }
           ],
           "subtitles": [
