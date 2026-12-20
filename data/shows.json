@@ -13905,5 +13905,185 @@
       ]
     }
   ]
+},
+{
+  "id": "cloudy-with-a-chance-of-meatballs-2-2013-hindi-dubbed",
+  "title": "Cloudy with a Chance of Meatballs 2 (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2013,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ_l2Pd9oqqAGQJ6_kzFXlQSBMchoAnzqRRFSWGNGqk44qCMCACHGV27Do&s=10",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXCEpRCOn-b_KXzuu8GnAH7-K9itZqe-laZZXYKQfMm8qiLpVZQ3jAJ68&s=10",
+  "description": "Flint Lockwood now works at The Live Corp Company for his idol Chester V. But he's forced to leave his post when he learns that his most infamous machine is still operational and is churning out menacing food-animal hybrids.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Cloudy with a Chance of Meatballs 2 (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 35m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXCEpRCOn-b_KXzuu8GnAH7-K9itZqe-laZZXYKQfMm8qiLpVZQ3jAJ68&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/r967TFA7a"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "despicable-me-3-2017-hindi-dubbed",
+  "title": "Despicable Me 3 (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2017,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjUyNzQ2MTg3Ml5BMl5BanBnXkFtZTgwNzE4NDM3MTI@._V1_.jpg",
+  "Backdrop": "https://www.framerated.co.uk/wp-content/uploads/2017/06/despicableme3_01.jpg",
+  "description": "Gru meets his long-lost, charming, cheerful, and more successful twin brother Dru, who wants to team up with him for one last criminal heist against a former child star turned 1980s-obsessed supervillain.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Despicable Me 3 (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 29m",
+          "thumbnail": "https://www.framerated.co.uk/wp-content/uploads/2017/06/despicableme3_01.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Oh4mI_0XH"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "big-hero-6-2014-hindi-dubbed",
+  "title": "Big Hero 6 (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Action", "Adventure"],
+  "year": 2014,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://lumiere-a.akamaihd.net/v1/images/p_bighero6_19753_20bd6206.jpeg",
+  "Backdrop": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/15090406/big-hero-6.0.0.1537481908.jpg?quality=90&strip=all&crop=3.125,0,93.75,100",
+  "description": "A special bond develops between plus-sized inflatable robot Baymax and prodigy Hiro Hamada, who team up with a group of friends to form a band of high-tech heroes in San Fransokyo.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Big Hero 6 (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 42m",
+          "thumbnail": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/15090406/big-hero-6.0.0.1537481908.jpg?quality=90&strip=all&crop=3.125,0,93.75,100",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/0G4U3X17X"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "zootopia-2016-hindi-dubbed",
+  "title": "Zootopia (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2016,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD9aNdyAh1ltEfcFsacFBnwov9POw2vkVymdkPxtIpULi_gp3hXXv3LhPc&s=10",
+  "Backdrop": "https://media.themoviedb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+  "description": "In a city of anthropomorphic animals, a rookie bunny cop and a cynical con artist fox must work together to uncover a conspiracy.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Zootopia (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 48m",
+          "thumbnail": "https://media.themoviedb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/5-kAJBsur"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
