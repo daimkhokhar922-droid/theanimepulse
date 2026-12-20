@@ -13455,5 +13455,230 @@
       ]
     }
   ]
+},
+{
+  "id": "16-blocks-2006-hindi-dubbed",
+  "title": "16 Blocks (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Crime", "Thriller"],
+  "year": 2006,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/8f126bf496deb556a152d290500a044b0c13091a9e2b3b3c9d8a7ca302aeaccb.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKAg2wv7hOjbUNcDDoqo_UgVsrFjdsCX_sxcgCmAGxpquzgC7bzlvn2K1r&s=10",
+  "description": "A burnt-out detective is tasked with escorting a talkative witness 16 blocks to a courthouse to testify, only to find himself targeted by corrupt cops trying to silence them.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "16 Blocks (Hindi Dubbed)",
+          "duration": "1h 42m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKAg2wv7hOjbUNcDDoqo_UgVsrFjdsCX_sxcgCmAGxpquzgC7bzlvn2K1r&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/0ZsVIgdKW"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "eetha-2026-hindi",
+  "title": "Eetha (Hindi)",
+  "kind": "Movie",
+  "genres": ["Drama", "Biography", "Musical"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZjQ3YWQ2ZTEtYmQ1Zi00NjlkLTk5YjgtYzI2OGUwMGQyNWQ0XkEyXkFqcGc@._V1_QL75_UY281_CR18,0,190,281_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUNsuYITD1NiRKgZX4DXprjnKtsWghcAyoKnCWbIILrNcR6ItHi2jDg-E&s=10",
+  "description": "Inspired by true events in post-Independence India, the biographical drama follows folk performer Eetha as she battles prejudice and power to forge her own legacy in the world of Tamasha and Lavani.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Eetha (Hindi)",
+          "duration": "2h 52m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUNsuYITD1NiRKgZX4DXprjnKtsWghcAyoKnCWbIILrNcR6ItHi2jDg-E&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/y7AtQVxQt"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "orijinal-2026-hindi-dubbed",
+  "title": "Orijinal (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Sci-Fi", "Comedy", "Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMEaWcAd_251WCrGSk-UE6NTh-iBHSk9Kd3Vo5JkNtz2-VO9UlqojWo0B0&s=10",
+  "Backdrop": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/orijinal-et00513837-1787574335.jpg",
+  "description": "When the 2024 version of aspiring filmmaker Rijin travels back to 2012, he urges his younger self to claim future movie ideas before their original creators make them, sparking a moral conflict over originality, ethics, and shifting timelines.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Orijinal (Hindi Dubbed)",
+          "duration": "2h 12m",
+          "thumbnail": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/orijinal-et00513837-1787574335.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/VPQp-G06a"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "fall-2-deadpoint-2026-hindi-dubbed",
+  "title": "Fall 2 - Deadpoint (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Thriller", "Survival", "Adventure"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTI4MjNjNDgtOWY2ZC00YTdjLThhMGItZjZiYjRhNmVhY2JhXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://i.ytimg.com/vi/s1lSPL9nVxU/maxresdefault.jpg",
+  "description": "Grieving the loss of her sister, a climber travels to a towering peak in Thailand for a healing climb, only to become stranded thousands of feet above the ground in a desperate fight for survival.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Fall 2 - Deadpoint (Hindi Dubbed)",
+          "duration": "1h 45m",
+          "thumbnail": "https://i.ytimg.com/vi/s1lSPL9nVxU/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/AFWm9kh--"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "bad-day-2026-hindi-dubbed",
+  "title": "Bad Day (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Comedy", "Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzZjNWUxYmYtYmQyYS00MzZiLTlhMWItZGY5ZDc1NDU4YmYxXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BZDEyZDcwZTctYzQxOS00NWZiLWI3ZDItMGNiNDRkNzZkNmQ0XkEyXkFqcGdeQXZ3ZXNsZXk@._V1_QL75_UX500_CR0,0,500,281_.jpg",
+  "description": "What starts as an ordinary day spirals out of control into a chaotic chain of mishaps, forcing an unsuspecting protagonist to survive nonstop trouble before the clock runs out.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Bad Day (Hindi Dubbed)",
+          "duration": "1h 42m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BZDEyZDcwZTctYzQxOS00NWZiLWI3ZDItMGNiNDRkNzZkNmQ0XkEyXkFqcGdeQXZ3ZXNsZXk@._V1_QL75_UX500_CR0,0,500,281_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/OZNADGUCz"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
