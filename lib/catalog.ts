@@ -74,6 +74,8 @@ const ALLOWED_STATUSES = new Set<ShowStatus>([
 ]);
 const MAX_HERO_BACKDROPS = 10;
 
+const SERIES_KDRAMA_GROUP = new Set<Show["type"]>(["series", "kdrama"]);
+
 function toSlugPart(value: string): string {
   return value
     .trim()
@@ -293,35 +295,24 @@ export function getAllWatchRoutes(onlyPlayable = true): WatchRouteEntry[] {
   return routes;
 }
 
+function isSameCategoryGroup(a: Show["type"], b: Show["type"]): boolean {
+  if (a === b) return true;
+  if (SERIES_KDRAMA_GROUP.has(a) && SERIES_KDRAMA_GROUP.has(b)) return true;
+  return false;
+}
+
 export function getRecommendedShows(currentShow: Show, limit = 8): Show[] {
-  const currentGenres = new Set(
-    (currentShow.genres ?? []).map((g) => String(g).trim().toLowerCase()).filter(Boolean),
-  );
-  const currentLang = (currentShow.language ?? "").trim().toLowerCase();
-
   return shows
-    .filter((candidate) => candidate.id !== currentShow.id && candidate.slug !== currentShow.slug)
-    .map((candidate) => {
-      let score = 0;
-
-      if (candidate.type === currentShow.type) score += 5;
-
-      for (const genre of candidate.genres ?? []) {
-        if (currentGenres.has(String(genre).trim().toLowerCase())) {
-          score += 3;
-        }
-      }
-
-      if (currentLang && (candidate.language ?? "").trim().toLowerCase() === currentLang) {
-        score += 2;
-      }
-
-      if (candidate.featured) score += 1;
-
-      return { show: candidate, score };
+    .filter(
+      (candidate) =>
+        candidate.id !== currentShow.id &&
+        candidate.slug !== currentShow.slug &&
+        isSameCategoryGroup(currentShow.type, candidate.type),
+    )
+    .sort((a, b) => {
+      const featuredDiff = Number(Boolean(b.featured)) - Number(Boolean(a.featured));
+      if (featuredDiff !== 0) return featuredDiff;
+      return (b.year || 0) - (a.year || 0);
     })
-    .filter((entry) => entry.score > 0)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map((entry) => entry.show);
+    .slice(0, limit);
 }
