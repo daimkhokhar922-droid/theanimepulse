@@ -98,7 +98,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
     ? show.title
     : `${show.title} Season ${seasonNumber} Episode ${episodeNumber} - ${episode.title}`;
   const thumbnailUrl = episode.thumbnail || show.bannerImage || show.posterImage;
-  const recommendations = getRecommendedShows(show, 6);
+  const recommendations = getRecommendedShows(show, 50);
 
   const structuredData = {
     "@context": "https://schema.org",
