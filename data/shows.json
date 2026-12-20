@@ -14175,5 +14175,95 @@
       ]
     }
   ]
+},
+{
+  "id": "delhi-safari-2012-hindi",
+  "title": "Delhi Safari (Hindi)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2012,
+  "rating": "U",
+  "language": "Hindi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjIyOTg2NzAwM15BMl5BanBnXkFtZTcwMTUxNjU0OA@@._V1_.jpg",
+  "Backdrop": "https://i.ytimg.com/vi/9belq1G5CiU/maxresdefault.jpg",
+  "description": "A group of animals from the Sanjay Gandhi National Park in Mumbai embark on a journey to Delhi to ask the Parliament why their forest home is being destroyed by human builders.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Delhi Safari (Cartoon) (Hindi)",
+          "duration": "1h 36m",
+          "thumbnail": "https://i.ytimg.com/vi/9belq1G5CiU/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/eDluKi6mm"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "chhota-bheem-and-the-curse-of-damyaan-2012-hindi",
+  "title": "Chhota Bheem and the Curse of Damyaan (Hindi)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Action", "Adventure"],
+  "year": 2012,
+  "rating": "U",
+  "language": "Hindi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYThkODA4OTYtMWQxYy00Mjg0LWI4OTMtYWQwZjZmMDVhMmZiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://i.ytimg.com/vi/InKuY8sX5rA/maxresdefault.jpg",
+  "description": "Chhota Bheem and his friends travel back in time to the ancient city of Sonapur to defeat the evil demon Damyaan and free the city from his curse.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Chhota Bheem and the Curse of Damyaan (Cartoon) (Hindi)",
+          "duration": "1h 27m",
+          "thumbnail": "https://i.ytimg.com/vi/InKuY8sX5rA/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/tO8oqLXqF"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
