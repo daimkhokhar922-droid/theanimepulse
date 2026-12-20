@@ -13680,5 +13680,230 @@
       ]
     }
   ]
+},
+{
+  "id": "proxies-2027-hindi-dubbed",
+  "title": "Proxies (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Sci-Fi", "Action", "Thriller"],
+  "year": 2027,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWEwMTZkNmYtYTBhNi00ZmU1LWExM2EtNmJlNjU2ZGM2ZTk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgBdywX04hlWwWBU1Yy7eKKLZHf1WiIGFJKChyHidbgjrb-OMgj3kPU4wH&s=10",
+  "description": "In a near-future world where digital surrogates replace human presence, a covert operative uncovers a deadly conspiracy that blurs the line between reality and control.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Proxies (Hindi Dubbed)",
+          "duration": "1h 48m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgBdywX04hlWwWBU1Yy7eKKLZHf1WiIGFJKChyHidbgjrb-OMgj3kPU4wH&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/7il2oSfwD"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "bandaa-singh-chaudhary-2026-hindi",
+  "title": "Bandaa Singh Chaudhary (Hindi)",
+  "kind": "Movie",
+  "genres": ["Action", "Drama", "Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/3/35/Bandaa_Singh_Chaudhary_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTviOXzBDigjBLSU8M1bzhMlSgb7U4rm9vH7T3UoKIoT0wMVYEZ_aw1d60y&s=10",
+  "description": "Set in 1971 Punjab during turbulent times, an ordinary man named Bandaa Singh Chaudhary stands up against violent insurgents to protect his family, his home, and his principles.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Bandaa Singh Chaudhary (Hindi)",
+          "duration": "2h 15m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTviOXzBDigjBLSU8M1bzhMlSgb7U4rm9vH7T3UoKIoT0wMVYEZ_aw1d60y&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/vuWPtVuAM"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "the-night-mother-return-home-2026-hindi-dubbed",
+  "title": "The Night Mother Return Home (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Horror", "Mystery", "Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjgxZWRiMGUtNTYyYi00OWE4LTgzNDktZTUwYjMzM2Q0ZTI4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://media.themoviedb.org/t/p/w780/btZ0C3beJk6XN0oVvcQdvUiVpjV.jpg",
+  "description": "When a dark, unsettling presence resurfaces at an isolated family home, long-buried secrets come to light, forcing those inside to survive a terrifying night.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Night Mother Return Home (Hindi Dubbed)",
+          "duration": "1h 40m",
+          "thumbnail": "https://media.themoviedb.org/t/p/w780/btZ0C3beJk6XN0oVvcQdvUiVpjV.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/oko3HGodYE"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "devi-vigyanam-2026-hindi-dubbed",
+  "title": "Devi Vigyanam (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Mystery", "Thriller", "Supernatural"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjM1YzU3MTItYzk3My00Yzg1LWIyZjMtYWRmOTNlMTc1NDk4XkEyXkFqcGc@._V1_QL75_UY281_CR18,0,190,281_.jpg",
+  "Backdrop": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524872-nxyfgtsbfj-landscape.jpg",
+  "description": "When ancient divine lore collides with modern science, a gripping mystery unfolds as hidden truths and unexplained phenomena threaten to upend everything people believe.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Devi Vigyanam (Hindi Dubbed)",
+          "duration": "2h 15m",
+          "thumbnail": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524872-nxyfgtsbfj-landscape.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/MTu1MO6Q9"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "ene-repeat-2026-hindi-dubbed",
+  "title": "Ene Repeat (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Comedy", "Drama"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmMxYjI1MjYtMjgzOS00NjI4LTk0NjEtNDY4OThkOWEyMzg5XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://i.ytimg.com/vi/Y4Zzy7SVLp4/maxresdefault.jpg",
+  "description": "An entertaining ride filled with humor, unexpected twists, and unforgettable moments as the characters navigate life's chaotic turns.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Ene Repeat (Hindi Dubbed)",
+          "duration": "2h 10m",
+          "thumbnail": "https://i.ytimg.com/vi/Y4Zzy7SVLp4/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/4mktOT6za"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
