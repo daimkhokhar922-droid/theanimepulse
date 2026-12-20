@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import RecommendedRow from "@/components/RecommendedRow";
 import VideoPlayer from "@/components/VideoPlayer";
-import { getEpisode, getShowBySlug, getWatchUrl } from "@/lib/catalog";
+import {
+  getEpisode,
+  getRecommendedShows,
+  getShowBySlug,
+  getWatchUrl,
+} from "@/lib/catalog";
 
 const siteUrl = "https://theanimepulse.vercel.app";
 const siteName = "The Anime Pulse";
@@ -92,6 +98,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
     ? show.title
     : `${show.title} Season ${seasonNumber} Episode ${episodeNumber} - ${episode.title}`;
   const thumbnailUrl = episode.thumbnail || show.bannerImage || show.posterImage;
+  const recommendations = getRecommendedShows(show, 6);
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -127,6 +134,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <VideoPlayer initialEpisode={episodeNumber} initialSeason={seasonNumber} show={show} />
+      <RecommendedRow shows={recommendations} title="Recommended for You" />
     </>
   );
 }
