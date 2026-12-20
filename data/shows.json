@@ -14085,5 +14085,95 @@
       ]
     }
   ]
+},
+{
+  "id": "cars-3-2017-hindi-dubbed",
+  "title": "Cars 3 (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2017,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUubkH0NUVg1IYdh09Z7iAzDS-A7q2vBcCZ3PMc-CoVSa3GyoBkfJCR-aX&s=10",
+  "Backdrop": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/0af8b4cd-4704-4ba2-a74b-7bf56dbeed93/compose?aspectRatio=1.78&format=webp&width=1200",
+  "description": "Lightning McQueen sets out to prove to a new generation of racers that he's still the best race car in the world.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Cars 3 (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 42m",
+          "thumbnail": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/0af8b4cd-4704-4ba2-a74b-7bf56dbeed93/compose?aspectRatio=1.78&format=webp&width=1200",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/X7bmdBwAV"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "sheep-and-wolves-2016-hindi-dubbed",
+  "title": "Sheep and Wolves (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Adventure", "Comedy"],
+  "year": 2016,
+  "rating": "U",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzM5NjFkMGItNjg3ZS00NmNmLTljZGMtM2YxMmNjMDQ4MzcxXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BYjVlNGZiMDAtYTRmMi00ZTMzLTk3MGUtMzY5Y2RkNTEyNzljXkEyXkFqcGc@._V1_.jpg",
+  "description": "In a magical faraway land, a carefree wolf named Grey accidentally drinks a magic potion that transforms him into a ram, forcing him to live among a flock of sheep and win back his pack before it's too late.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Cartoon",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Sheep and Wolves (Cartoon) (Hindi Dubbed)",
+          "duration": "1h 25m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BYjVlNGZiMDAtYTRmMi00ZTMzLTk3MGUtMzY5Y2RkNTEyNzljXkEyXkFqcGc@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/yfaiQpGev3"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
