@@ -73,8 +73,50 @@ const ALLOWED_STATUSES = new Set<ShowStatus>([
   "Upcoming",
 ]);
 const MAX_HERO_BACKDROPS = 10;
+const MAX_RECOMMENDATIONS = 50;
+const MIN_RECOMMENDATIONS = 20;
 
 const SERIES_KDRAMA_GROUP = new Set<Show["type"]>(["series", "kdrama"]);
+
+const FRANCHISE_GROUPS: string[][] = [
+  [
+    "avengers",
+    "iron man",
+    "black panther",
+    "captain america",
+    "thor",
+    "hulk",
+    "doctor strange",
+    "guardians of the galaxy",
+    "ant-man",
+    "black widow",
+    "shang-chi",
+    "eternals",
+    "marvel",
+    "mcu",
+    "civil war",
+    "infinity war",
+    "endgame",
+    "age of ultron",
+    "ragnarok",
+    "winter soldier",
+    "wakanda forever",
+  ],
+  ["spider-man", "spiderman", "into the spider-verse", "across the spider-verse", "no way home"],
+  ["deadpool", "wolverine", "x-men", "logan"],
+  ["john wick"],
+  ["fast and furious", "fast & furious", "fast x", "hobbs & shaw"],
+  ["kung fu panda"],
+  ["how to train your dragon"],
+  ["toy story"],
+  ["despicable me", "minions"],
+  ["jujutsu kaisen"],
+  ["demon slayer", "kimetsu no yaiba"],
+  ["attack on titan", "shingeki no kyojin"],
+  ["naruto", "boruto"],
+  ["dragon ball"],
+  ["my hero academia", "boku no hero academia"],
+];
 
 function toSlugPart(value: string): string {
   return value
@@ -301,8 +343,46 @@ function isSameCategoryGroup(a: Show["type"], b: Show["type"]): boolean {
   return false;
 }
 
-export function getRecommendedShows(currentShow: Show, limit = 20): Show[] {
-  const targetLimit = Math.max(limit, 20);
+function normalizeFranchiseText(title: string): string {
+  return title
+    .toLowerCase()
+    .replace(/\(.*?\)|\[.*?\]/g, " ")
+    .replace(/\b(hindi|dubbed|eng|english|sub|subbed|dual audio|cam|hd|4k|part|vol|volume|season|s\d+|ep\d+)\b/g, " ")
+    .replace(/\b([ivx]+|\d+)\b/g, " ")
+    .replace(/[^a-z0-9\s-]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function getFranchiseScore(currentShow: Show, candidate: Show): number {
+  const currentBase = normalizeFranchiseText(currentShow.title);
+  const candidateBase = normalizeFranchiseText(candidate.title);
+  let score = 0;
+
+  if (currentBase && candidateBase) {
+    if (currentBase === candidateBase) score += 20;
+    else if (currentBase.includes(candidateBase) || candidateBase.includes(currentBase)) {
+      score += 14;
+    }
+  }
+
+  const currentHaystack = `${currentShow.title} ${currentShow.slug}`.toLowerCase();
+  const candidateHaystack = `${candidate.title} ${candidate.slug}`.toLowerCase();
+
+  for (const group of FRANCHISE_GROUPS) {
+    const currentHit = group.some((token) => currentHaystack.includes(token));
+    const candidateHit = group.some((token) => candidateHaystack.includes(token));
+    if (currentHit && candidateHit) {
+      score += 12;
+      break;
+    }
+  }
+
+  return score;
+}
+
+export function getRecommendedShows(currentShow: Show, limit = MAX_RECOMMENDATIONS): Show[] {
+  const targetLimit = Math.min(Math.max(limit, MIN_RECOMMENDATIONS), MAX_RECOMMENDATIONS);
   const seenIds = new Set<string>([currentShow.id, currentShow.slug]);
 
   const currentGenres = new Set(
@@ -321,8 +401,11 @@ export function getRecommendedShows(currentShow: Show, limit = 20): Show[] {
     return count;
   };
 
-  const sortByGenreAndPriority = (items: Show[]) =>
+  const sortByPriority = (items: Show[]) =>
     [...items].sort((a, b) => {
+      const franchiseDiff = getFranchiseScore(currentShow, b) - getFranchiseScore(currentShow, a);
+      if (franchiseDiff !== 0) return franchiseDiff;
+
       const genreDiff = matchingGenreCount(b) - matchingGenreCount(a);
       if (genreDiff !== 0) return genreDiff;
 
@@ -352,9 +435,16 @@ export function getRecommendedShows(currentShow: Show, limit = 20): Show[] {
     }
   };
 
-  // 1. Same category group + matching genre (lazmi)
+  // 0. Franchise / baaki parts (Avengers, Black Panther, Iron Man waghera sabse upar)
   pushUnique(
-    sortByGenreAndPriority(
+    sortByPriority(
+      shows.filter((candidate) => getFranchiseScore(currentShow, candidate) > 0),
+    ),
+  );
+
+  // 1. Same category group + matching genre
+  pushUnique(
+    sortByPriority(
       shows.filter(
         (candidate) =>
           isSameCategoryGroup(currentShow.type, candidate.type) &&
@@ -365,13 +455,13 @@ export function getRecommendedShows(currentShow: Show, limit = 20): Show[] {
 
   // 2. Baaki same category group (cartoon -> cartoon, movie -> movie, series <-> kdrama)
   pushUnique(
-    sortByGenreAndPriority(
+    sortByPriority(
       shows.filter((candidate) => isSameCategoryGroup(currentShow.type, candidate.type)),
     ),
   );
 
-  // 3. Agar 20 se kam hon to baaki catalog se fill kar do
-  pushUnique(sortByGenreAndPriority(shows));
+  // 3. Baaki catalog se fill (max 50)
+  pushUnique(sortByPriority(shows));
 
   return results;
 }
