@@ -14265,5 +14265,275 @@
       ]
     }
   ]
+},
+{
+  "id": "amidst-a-snowstorm-of-love-season-1-hindi",
+  "title": "Amidst a Snowstorm of Love (Hindi)",
+  "kind": "Series",
+  "genres": ["Drama", "Romance", "Sports"],
+  "year": 2024,
+  "rating": "U/A 13+",
+  "language": "Hindi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzA4NzYyYTAtN2UzMy00ZGQ2LWIwNDctMzYwNzM0ZWM5MTYxXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+  "description": "During a rare snowstorm, former snooker prodigy Lin Yiyang meets rising nine-ball player Yin Guo. Drawn together by their shared passion for billiards, their bond deepens as they help each other overcome past setbacks and chase their championship dreams.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/DEGcl-ivj"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/wq1fud5sd"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/x4REM7HVT"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Y57HLNfCw"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Z6BxFzmxw"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Ikx_bR3JF"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/iPPwErla5"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kJmGeko6"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 9,
+          "title": "Episode 9 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/PkVw9SbvZ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 10,
+          "title": "Episode 10 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/R3VPxIdnY"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
