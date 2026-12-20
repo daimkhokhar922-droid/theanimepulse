@@ -301,18 +301,77 @@ function isSameCategoryGroup(a: Show["type"], b: Show["type"]): boolean {
   return false;
 }
 
-export function getRecommendedShows(currentShow: Show, limit = 8): Show[] {
-  return shows
-    .filter(
-      (candidate) =>
-        candidate.id !== currentShow.id &&
-        candidate.slug !== currentShow.slug &&
-        isSameCategoryGroup(currentShow.type, candidate.type),
-    )
-    .sort((a, b) => {
+export function getRecommendedShows(currentShow: Show, limit = 20): Show[] {
+  const targetLimit = Math.max(limit, 20);
+  const seenIds = new Set<string>([currentShow.id, currentShow.slug]);
+
+  const currentGenres = new Set(
+    (currentShow.genres ?? []).map((g) => String(g).trim().toLowerCase()).filter(Boolean),
+  );
+  const currentLang = (currentShow.language ?? "").trim().toLowerCase();
+
+  const matchingGenreCount = (candidate: Show) => {
+    if (currentGenres.size === 0) return 0;
+    let count = 0;
+    for (const g of candidate.genres ?? []) {
+      if (currentGenres.has(String(g).trim().toLowerCase())) {
+        count += 1;
+      }
+    }
+    return count;
+  };
+
+  const sortByGenreAndPriority = (items: Show[]) =>
+    [...items].sort((a, b) => {
+      const genreDiff = matchingGenreCount(b) - matchingGenreCount(a);
+      if (genreDiff !== 0) return genreDiff;
+
+      const sameTypeDiff =
+        Number(b.type === currentShow.type) - Number(a.type === currentShow.type);
+      if (sameTypeDiff !== 0) return sameTypeDiff;
+
+      const langDiff =
+        Number(Boolean(currentLang && (b.language ?? "").trim().toLowerCase() === currentLang)) -
+        Number(Boolean(currentLang && (a.language ?? "").trim().toLowerCase() === currentLang));
+      if (langDiff !== 0) return langDiff;
+
       const featuredDiff = Number(Boolean(b.featured)) - Number(Boolean(a.featured));
       if (featuredDiff !== 0) return featuredDiff;
+
       return (b.year || 0) - (a.year || 0);
-    })
-    .slice(0, limit);
+    });
+
+  const results: Show[] = [];
+  const pushUnique = (items: Show[]) => {
+    for (const item of items) {
+      if (results.length >= targetLimit) break;
+      if (seenIds.has(item.id) || seenIds.has(item.slug)) continue;
+      results.push(item);
+      seenIds.add(item.id);
+      seenIds.add(item.slug);
+    }
+  };
+
+  // 1. Same category group + matching genre (lazmi)
+  pushUnique(
+    sortByGenreAndPriority(
+      shows.filter(
+        (candidate) =>
+          isSameCategoryGroup(currentShow.type, candidate.type) &&
+          matchingGenreCount(candidate) > 0,
+      ),
+    ),
+  );
+
+  // 2. Baaki same category group (cartoon -> cartoon, movie -> movie, series <-> kdrama)
+  pushUnique(
+    sortByGenreAndPriority(
+      shows.filter((candidate) => isSameCategoryGroup(currentShow.type, candidate.type)),
+    ),
+  );
+
+  // 3. Agar 20 se kam hon to baaki catalog se fill kar do
+  pushUnique(sortByGenreAndPriority(shows));
+
+  return results;
 }
