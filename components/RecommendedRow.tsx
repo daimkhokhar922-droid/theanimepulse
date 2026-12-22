@@ -6,6 +6,16 @@ import { useRef } from "react";
 import { getWatchUrl } from "@/lib/catalog";
 import type { Show } from "@/types/show";
 
+function cleanDisplayTitle(rawTitle: string): string {
+  const title = rawTitle.trim().replace(/\s+/g, " ");
+  return title
+    .replace(
+      /(\(\s*hindi(?:\s*dubbed)?\s*\)|\bhindi\s+dubbed\b|\bhindi\b)\s*([(\[]?\s*hindi(?:\s*dubbed)?\s*[)\]]?)$/i,
+      "$1",
+    )
+    .trim();
+}
+
 interface RecommendedRowProps {
   shows: Show[];
   title?: string;
@@ -63,12 +73,13 @@ export default function RecommendedRow({
         {shows.map((show) => {
           const poster = (show.posterImage || show.bannerImage || "").trim();
           const href = getWatchUrl(show);
+          const displayTitle = cleanDisplayTitle(show.title);
 
           return (
             <Link className="show-card recommendation-card" href={href} key={show.id || show.slug}>
               {poster ? (
                 <img
-                  alt={show.title}
+                  alt={displayTitle}
                   className="show-poster"
                   loading="lazy"
                   src={poster}
@@ -77,7 +88,7 @@ export default function RecommendedRow({
                 <div className="show-poster is-placeholder" />
               )}
               <div className="show-meta">
-                <strong>{show.title}</strong>
+                <strong>{displayTitle}</strong>
                 <span>
                   {show.language}
                   {show.year ? ` · ${show.year}` : ""}
