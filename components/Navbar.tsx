@@ -36,6 +36,7 @@ export default function Navbar({
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
   const searchContainerRef = useRef<HTMLDivElement>(null);
+  const trackedMissingQueries = useRef<Set<string>>(new Set());
 
   useEffect(() => {
     const updateScroll = () => setScrolled(window.scrollY > 24);
@@ -68,7 +69,29 @@ export default function Navbar({
   }, []);
 
   const trimmedQuery = search.trim();
+  const normalizedQuery = trimmedQuery.toLowerCase().replace(/\s+/g, " ");
   const dropdownItems = results.slice(0, MAX_DROPDOWN_ITEMS);
+
+  useEffect(() => {
+    if (!dropdownOpen || normalizedQuery.length < 2 || dropdownItems.length > 0) {
+      return;
+    }
+    if (trackedMissingQueries.current.has(normalizedQuery)) {
+      return;
+    }
+
+    const timer = window.setTimeout(() => {
+      trackedMissingQueries.current.add(normalizedQuery);
+      void fetch("/api/analytics/search", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: normalizedQuery }),
+        keepalive: true,
+      }).catch(() => undefined);
+    }, 700);
+
+    return () => window.clearTimeout(timer);
+  }, [dropdownOpen, normalizedQuery, dropdownItems.length]);
 
   return (
     <header className={`site-nav ${scrolled ? "site-nav--solid" : ""}`}>
@@ -84,6 +107,9 @@ export default function Navbar({
             {label}
           </a>
         ))}
+        <a className="nav-link" href="/analytics">
+          Analytics
+        </a>
         <a className="my-list-link" href="/admin">
           Upload
         </a>

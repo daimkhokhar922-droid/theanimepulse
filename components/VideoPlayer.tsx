@@ -34,6 +34,19 @@ function formatTime(seconds: number) {
   return hours > 0 ? `${hours}:${time}` : time;
 }
 
+function getOrCreateSessionId(): string {
+  try {
+    let sessionId = localStorage.getItem("streamo:viewer-id");
+    if (!sessionId) {
+      sessionId = crypto.randomUUID();
+      localStorage.setItem("streamo:viewer-id", sessionId);
+    }
+    return sessionId;
+  } catch {
+    return `anon-${Date.now()}`;
+  }
+}
+
 interface VideoPlayerProps {
   show: Show;
   initialSeason: number;
@@ -66,6 +79,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
   const lastProgressSave = useRef(0);
   const episodeStarted = useRef(false);
   const episodeCompleted = useRef(false);
+  const viewCountedForEpisode = useRef(false);
   const watchedSeconds = useRef(0);
   const previousPlaybackTime = useRef<number | null>(null);
   const controlsHideTimer = useRef<number | null>(null);
@@ -100,6 +114,57 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
         ? [{ ...track, sourceIndex }]
         : [],
     ) ?? [];
+
+  const sendAnalyticsPing = (countView: boolean) => {
+    try {
+      const sessionId = getOrCreateSessionId();
+      void fetch("/api/analytics/view", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          slug: show.slug,
+          title: show.title,
+          type: show.type,
+          sessionId,
+          countView,
+        }),
+        keepalive: true,
+      }).catch(() => undefined);
+    } catch {
+      return;
+    }
+  };
+
+  useEffect(() => {
+    viewCountedForEpisode.current = false;
+  }, [show.slug, seasonNumber, currentEpNum]);
+
+  useEffect(() => {
+    if (!isIframe || !stream?.url?.trim()) return;
+
+    if (!viewCountedForEpisode.current) {
+      viewCountedForEpisode.current = true;
+      sendAnalyticsPing(true);
+    } else {
+      sendAnalyticsPing(false);
+    }
+
+    const heartbeat = window.setInterval(() => {
+      sendAnalyticsPing(false);
+    }, 30000);
+
+    return () => window.clearInterval(heartbeat);
+  }, [isIframe, stream?.url, show.slug, show.title, show.type, seasonNumber, currentEpNum]);
+
+  useEffect(() => {
+    if (isIframe || !isPlaying) return;
+
+    const heartbeat = window.setInterval(() => {
+      sendAnalyticsPing(false);
+    }, 30000);
+
+    return () => window.clearInterval(heartbeat);
+  }, [isIframe, isPlaying, show.slug, show.title, show.type]);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -281,11 +346,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
 
   const sendEngagementEvent = (event: "started" | "completed") => {
     try {
-      let viewerId = localStorage.getItem("streamo:viewer-id");
-      if (!viewerId) {
-        viewerId = crypto.randomUUID();
-        localStorage.setItem("streamo:viewer-id", viewerId);
-      }
+      const viewerId = getOrCreateSessionId();
 
       void fetch("/api/engagement", {
         method: "POST",
@@ -315,6 +376,12 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     if (!episodeStarted.current) {
       episodeStarted.current = true;
       sendEngagementEvent("started");
+    }
+    if (!viewCountedForEpisode.current) {
+      viewCountedForEpisode.current = true;
+      sendAnalyticsPing(true);
+    } else {
+      sendAnalyticsPing(false);
     }
   };
 
