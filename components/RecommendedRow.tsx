@@ -7,12 +7,28 @@ import { getWatchUrl } from "@/lib/catalog";
 import type { Show } from "@/types/show";
 
 function cleanDisplayTitle(rawTitle: string): string {
-  const title = rawTitle.trim().replace(/\s+/g, " ");
-  return title
+  const normalized = rawTitle.trim().replace(/\s+/g, " ");
+  const hasHindiDubbed =
+    /(\(\s*hindi(?:\s*dubbed)?\s*\)|\[\s*hindi(?:\s*dubbed)?\s*\]|\bhindi\s+dubbed\b)/i.test(
+      normalized,
+    );
+
+  if (!hasHindiDubbed) return normalized;
+
+  let seenFirst = false;
+  return normalized
     .replace(
-      /(\(\s*hindi(?:\s*dubbed)?\s*\)|\bhindi\s+dubbed\b|\bhindi\b)\s*([(\[]?\s*hindi(?:\s*dubbed)?\s*[)\]]?)$/i,
-      "$1",
+      /(\(\s*hindi(?:\s*dubbed)?\s*\)|\[\s*hindi(?:\s*dubbed)?\s*\]|\bhindi\s+dubbed\b|\bhindi\b)/gi,
+      (match) => {
+        if (!seenFirst) {
+          seenFirst = true;
+          return match;
+        }
+        return "";
+      },
     )
+    .replace(/\s*-\s*$/g, "")
+    .replace(/\s{2,}/g, " ")
     .trim();
 }
 
@@ -74,6 +90,12 @@ export default function RecommendedRow({
           const poster = (show.posterImage || show.bannerImage || "").trim();
           const href = getWatchUrl(show);
           const displayTitle = cleanDisplayTitle(show.title);
+          const titleHasLanguage = /hindi/i.test(displayTitle);
+          const metaLanguage =
+            show.language && !titleHasLanguage ? String(show.language).trim() : "";
+          const metaLine = [metaLanguage, show.year ? String(show.year) : ""]
+            .filter(Boolean)
+            .join(" · ");
 
           return (
             <Link className="show-card recommendation-card" href={href} key={show.id || show.slug}>
@@ -89,10 +111,7 @@ export default function RecommendedRow({
               )}
               <div className="show-meta">
                 <strong>{displayTitle}</strong>
-                <span>
-                  {show.language}
-                  {show.year ? ` · ${show.year}` : ""}
-                </span>
+                <span>{metaLine}</span>
               </div>
             </Link>
           );
