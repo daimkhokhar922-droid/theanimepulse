@@ -1,13 +1,14 @@
+// app/layout.tsx
 import type { Metadata } from "next";
 import PwaServiceWorker from "@/components/PwaServiceWorker";
 import "./globals.css";
 import "./hero-responsive.css";
 
-const siteUrl = "https://theanimepulse.vercel.app";
-const siteName = "The Anime Pulse";
-const defaultTitle = "The Anime Pulse | Anime, K-Dramas, Cartoons & Movies";
+const siteUrl = "https://themoviesclub.vercel.app";
+const siteName = "The Movies Club";
+const defaultTitle = "The Movies Club | Movies, Anime, K-Dramas & Cartoons";
 const defaultDescription =
-  "Watch anime, K-dramas, cartoons, and movies online on The Anime Pulse. Discover trending series, Hindi Dubbed releases, and unforgettable stories.";
+  "Watch movies, anime, K-dramas, and cartoons online on The Movies Club. Discover trending series, Hindi Dubbed releases, and unforgettable stories.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -18,12 +19,12 @@ export const metadata: Metadata = {
   description: defaultDescription,
   applicationName: siteName,
   keywords: [
-    "The Anime Pulse",
-    "watch anime online",
-    "anime Hindi Dubbed",
+    "The Movies Club",
+    "watch movies online",
+    "movies Hindi Dubbed",
+    "anime online",
     "K-dramas online",
     "cartoons online",
-    "movies streaming",
     "streaming website",
   ],
   alternates: {
@@ -55,7 +56,7 @@ export const metadata: Metadata = {
   },
   appleWebApp: {
     capable: true,
-    title: "Anime Pulse",
+    title: "Movies Club",
     statusBarStyle: "black-translucent",
   },
 };
