@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import NativeBannerAd from "@/components/NativeBannerAd";
 import RecommendedRow from "@/components/RecommendedRow";
 import VideoPlayer from "@/components/VideoPlayer";
 import {
@@ -9,8 +10,8 @@ import {
   getWatchUrl,
 } from "@/lib/catalog";
 
-const siteUrl = "https://theanimepulse.vercel.app";
-const siteName = "The Anime Pulse";
+const siteUrl = "https://themoviesclub.vercel.app";
+const siteName = "The Movies Club";
 
 interface WatchPageProps {
   params: Promise<{ slug: string }>;
@@ -134,6 +135,7 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <VideoPlayer initialEpisode={episodeNumber} initialSeason={seasonNumber} show={show} />
+      <NativeBannerAd />
       <RecommendedRow shows={recommendations} title="Recommended for You" />
     </>
   );
