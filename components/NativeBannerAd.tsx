@@ -1,47 +1,46 @@
-// components/NativeBannerAd.tsx
 "use client";
 
 import { useEffect, useRef } from "react";
 
+const CONTAINER_ID = "container-da6a9da0e239e1d5553599f9c433f22b";
+const SCRIPT_SRC =
+  "https://bancadeltempoidea.org/21/da6a9da0e239e1d5553599f9c433f22b";
+
 interface NativeBannerAdProps {
-  containerId?: string;
-  scriptSrc?: string;
   label?: string;
 }
 
-export default function NativeBannerAd({
-  containerId = "container-da6a9da0e239e1d5553599f9c433f22b",
-  scriptSrc = "https://bancadeltempoidea.org/21/da6a9da0e239e1d5553599f9c433f22b",
-  label = "SPONSORED",
-}: NativeBannerAdProps) {
-  const hostRef = useRef<HTMLDivElement>(null);
+export default function NativeBannerAd({ label = "SPONSORED" }: NativeBannerAdProps) {
+  const slotRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const host = hostRef.current;
-    if (!host || !scriptSrc || !containerId) return;
+    const slot = slotRef.current;
+    if (!slot) return;
 
-    host.innerHTML = "";
+    if (!document.getElementById(CONTAINER_ID)) {
+      const div = document.createElement("div");
+      div.id = CONTAINER_ID;
+      slot.appendChild(div);
+    }
 
-    const container = document.createElement("div");
-    container.id = containerId;
-    host.appendChild(container);
+    const existingScript = document.querySelector(
+      `script[data-native-banner="${CONTAINER_ID}"]`,
+    );
+    if (existingScript) return;
 
     const script = document.createElement("script");
     script.async = true;
     script.fetchPriority = "high";
     script.setAttribute("data-cfasync", "false");
-    script.src = scriptSrc;
-    host.appendChild(script);
-
-    return () => {
-      host.innerHTML = "";
-    };
-  }, [containerId, scriptSrc]);
+    script.setAttribute("data-native-banner", CONTAINER_ID);
+    script.src = SCRIPT_SRC;
+    document.body.appendChild(script);
+  }, []);
 
   return (
     <section aria-label="Sponsored content" className="native-ad-wrap">
       <span className="native-ad-label">{label}</span>
-      <div className="native-ad-slot" ref={hostRef} />
+      <div className="native-ad-slot" ref={slotRef} />
     </section>
   );
 }
