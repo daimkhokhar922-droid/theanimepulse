@@ -14850,5 +14850,185 @@
       ]
     }
   ]
+},
+{
+  "id": "octopus-season-1-hindi-dubbed",
+  "title": "Octopus (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": ["Action", "Crime", "Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDMyMDc4MmUtZjM3Mi00MGZiLWJhMTEtM2ViMzEwYzFmZDQ4XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbGdxd0a0bAIqciCuVutM3SAHNvS1AnrQUxWZu4l5lAIWdXXm9H3s2nV7r&s=10",
+  "description": "A gripping thriller that dives into a tangled web of secrets, deception, and high-stakes conflict where every move counts.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbGdxd0a0bAIqciCuVutM3SAHNvS1AnrQUxWZu4l5lAIWdXXm9H3s2nV7r&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Yg9I9Kt40"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "avengers-doomsday-2026-hindi-dubbed",
+  "title": "Avengers: Doomsday (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Sci-Fi"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCKJ4jTjbZzXm1maI6J71JuloMA61yg-yjbUKPAk_NVg&s=10",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO0wHK6p05KrlkvIP1WGwMY_enIod7MilwE47uoSrAtdsGXaYZDiviCgQ&s=10",
+  "description": "The Avengers assemble once again to face their greatest threat yet as Doctor Doom unleashes a catastrophic crisis that puts the entire multiverse at stake.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Avengers: Doomsday (Hindi Dubbed)",
+          "duration": "2h 35m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO0wHK6p05KrlkvIP1WGwMY_enIod7MilwE47uoSrAtdsGXaYZDiviCgQ&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/iARvovHcz"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "70-syaal-2026-hindi",
+  "title": "70 Syaal (Hindi)",
+  "kind": "Movie",
+  "genres": ["Drama", "Family"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhvdqCIPgk9XxwWeUoUMoJDLno0jsg-5EAWL3UMwZb2r8khETvhS9GykU&s=10",
+  "Backdrop": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/70-syaal-et00522086-1791817357.jpg",
+  "description": "A heartfelt drama exploring family bonds, enduring memories, and the passage of time across generations.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "70 Syaal (Hindi)",
+          "duration": "2h 05m",
+          "thumbnail": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/70-syaal-et00522086-1791817357.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/lqPlV2Gv5"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "mutiny-2026-hindi-dubbed",
+  "title": "Mutiny (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Thriller"],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5wberxqvN7IKIJnyFNqrwjWAQa9v3Fp5P4djpjrf45QFGG6FVCpm8xP2L&s=10",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAxSLy-CCp-hLlA4Oyw5JKPrnVKmUsEotNm4xtidSrpJ-hbirJsW9RoY&s=10",
+  "description": "When Cole Reed is framed for his billionaire industrialist boss's murder right in front of him, he goes on the run to uncover an international conspiracy and clear his name.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Mutiny (Hindi Dubbed)",
+          "duration": "1h 45m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAxSLy-CCp-hLlA4Oyw5JKPrnVKmUsEotNm4xtidSrpJ-hbirJsW9RoY&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/8xpZ_4AnxH"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
