@@ -14889,5 +14889,275 @@
       ]
     }
   ]
+},
+{
+  "id": "study-group-season-1-hindi-dubbed",
+  "title": "Study Group (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": ["Action", "Comedy", "Drama"],
+  "year": 2025,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTULLEtlfTLfwS6SdRVpE8Q_Lm_0rm-JN9A-6dOGOxy6g&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+  "description": "Youn Ga-min wants to do well academically, yet he is much better at fighting. At a school notorious for being the worst of the worst, he recruits classmates for a study group—and defends it with his fists.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/nWplJ7XT0"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/nOoyOGbcK"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/96B_tIUGN"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/UVjziE5l_O"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/xx98yFIxu"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Ht5sYmtjC"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/G_bJUHwW2"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/aclIH0iII"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 9,
+          "title": "Episode 9 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/dB1Tv0sbn"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 10,
+          "title": "Episode 10 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/01c61f19d7ae9cdf9a7bd0c184df74816c3a17e9ad207e92b96e50fe0628a80e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/nnBRlFxuV"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
