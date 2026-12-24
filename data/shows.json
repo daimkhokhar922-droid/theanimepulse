@@ -15030,5 +15030,144 @@
       ]
     }
   ]
+},
+{
+  "id": "iron-man-2-2010-hindi-dubbed",
+  "title": "Iron Man 2 (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+  ],
+  "year": 2010,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWYyOGQzOGYtMGQ1My00ZWYxLTgzZjktZWYzN2IwYjkxYzM0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAAq1BRP2AaVlO_lnPD5yIwLnC291VgRe6yF5XSL853ldL5NbLcVhlTdlm&s=10",
+  "description": "With the world now aware of his identity as Iron Man, Tony Stark faces pressure from the government to share his technology while battling a declining health crisis and a vengeful new adversary, Ivan Vanko.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Iron Man 2 (Hindi Dubbed)",
+          "duration": "2h 04m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images/M/MV5BYWYyOGQzOGYtMGQ1My00ZWYxLTgzZjktZWYzN2IwYjkxYzM0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/_H4hT44qh"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "thor-2011-hindi-dubbed",
+  "title": "Thor (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Fantasy"],
+  "year": 2011,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjRhNGZjZjEtYTQzYS00OWUxLThjNGEtMTIwMTE2ZDFlZTZkXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/33b0ee45-0080-4921-b7bd-3213ec35c88f/compose?aspectRatio=1.78&format=webp&width=1200",
+  "description": "The arrogant crown prince of Asgard is banished to Earth after reigniting an ancient war, where he must prove himself worthy of Mjolnir while his brother Loki plots to claim the throne.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Thor (Hindi Dubbed)",
+          "duration": "1h 55m",
+          "thumbnail": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/33b0ee45-0080-4921-b7bd-3213ec35c88f/compose?aspectRatio=1.78&format=webp&width=1200",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/0euKtZhRm"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "the-incredible-hulk-2008-hindi-dubbed",
+  "title": "The Incredible Hulk (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Sci-Fi"],
+  "year": 2008,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p176337_p_v10_ag.jpg",
+  "Backdrop": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p176337_p_v10_ag.jpg",
+  "description": "Bruce Banner, a scientist on the run from the U.S. military, seeks a cure for the gamma radiation that turns him into the Hulk, only to face an even deadlier foe in the Abomination.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Incredible Hulk (Hindi Dubbed)",
+          "duration": "1h 52m",
+          "thumbnail": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p176337_p_v10_ag.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/z1c1bBesJ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
