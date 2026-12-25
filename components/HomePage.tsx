@@ -452,7 +452,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
           </>
         )}
         <a className="collection-link" href="#trending">
-          <span>THE ANIME PULSE</span>
+          <span>The Movies Club</span>
           <b>Find your next favorite.</b>
           <ArrowUpRight size={21} />
         </a>
@@ -460,7 +460,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
       <footer className="site-footer">
         <div className="footer-brand">
           <span className="brand-name">
-            <b>THE</b> ANIME <strong>PULSE</strong>
+            <b>THE</b> MOVIES <strong>CLUB</strong>
           </span>
           <p>Your next favorite anime, K-drama and movie starts here.</p>
         </div>
@@ -477,7 +477,7 @@ export default function HomePage({ catalog, backdrops }: HomePageProps) {
           <a href="#trending">Search</a>
         </div>
         <div className="footer-meta">
-          <span>© 2026 THE ANIME PULSE</span>
+          <span>© 2026 The Movies Club</span>
           <a href="mailto:hello@theanimepulse.vercel.app">CONTACT</a>
           <span>This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
         </div>

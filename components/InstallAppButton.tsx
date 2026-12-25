@@ -73,13 +73,13 @@ export default function InstallAppButton() {
   };
 
   return <>
-    {!isInstalled && <button aria-label="Install The Anime Pulse" className="install-app-button" onClick={() => void handleInstall()} title="Install app" type="button"><Download aria-hidden="true" size={16} /><span>Install</span></button>}
+    {!isInstalled && <button aria-label="Install The Movies Club" className="install-app-button" onClick={() => void handleInstall()} title="Install app" type="button"><Download aria-hidden="true" size={16} /><span>Install</span></button>}
     {showInstructions && createPortal(
       <div className="install-help-backdrop" onMouseDown={(event) => event.target === event.currentTarget && setShowInstructions(false)}>
         <section aria-labelledby="install-help-title" aria-modal="true" className="install-help-dialog" role="dialog">
           <button aria-label="Close install instructions" className="install-help-close" onClick={() => setShowInstructions(false)} type="button"><X size={18} /></button>
           <span className="install-help-kicker">INSTALL APP</span>
-          <h2 id="install-help-title">The Anime Pulse</h2>
+          <h2 id="install-help-title">The Movies Club</h2>
           <p>Keep the site on your home screen and open it in its own app window.</p>
           <ol>
             {isIOS ? <>

@@ -8,7 +8,7 @@ export function generateImageMetadata() {
     id: String(dimension),
     size: { width: dimension, height: dimension },
     contentType: "image/png",
-    alt: "The Anime Pulse",
+    alt: "The Movies Club",
   }));
 }
 

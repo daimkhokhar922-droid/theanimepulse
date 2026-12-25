@@ -48,7 +48,7 @@ function prepareHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
     result.push({
       ...item,
       title: item.title?.trim() || "Untitled Show",
-      description: item.description?.trim() || "Watch now on The Anime Pulse.",
+      description: item.description?.trim() || "Watch now on The Movies Club.",
       rating: item.rating?.trim() || "NR",
       year: typeof item.year === "number" ? item.year : Number(item.year) || 0,
       language: item.language?.trim() || "Multi",

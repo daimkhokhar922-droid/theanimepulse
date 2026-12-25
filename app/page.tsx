@@ -6,7 +6,7 @@ import type { HomeCatalog } from "@/types/show";
 const siteUrl = "https://theanimepulse.vercel.app";
 const pageTitle = "Watch Anime, K-Dramas, Cartoons & Movies Online For Free";
 const pageDescription =
-  "Stream anime, K-dramas, cartoons, and movies on The Anime Pulse. Browse trending titles, Hindi Dubbed releases, and series episodes in one place.";
+  "Stream anime, K-dramas, cartoons, and movies on The Movies Club. Browse trending titles, Hindi Dubbed releases, and series episodes in one place.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    siteName: "The Anime Pulse",
-    title: `${pageTitle} | The Anime Pulse`,
+    siteName: "The Movies Club",
+    title: `${pageTitle} | The Movies Club`,
     description: pageDescription,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${pageTitle} | The Anime Pulse`,
+    title: `${pageTitle} | The Movies Club`,
     description: pageDescription,
   },
 };
@@ -49,14 +49,14 @@ export default async function Home() {
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         url: siteUrl,
-        name: "The Anime Pulse",
+        name: "The Movies Club",
         description: pageDescription,
         inLanguage: "en",
       },
       {
         "@type": "ItemList",
         "@id": `${siteUrl}/#catalog`,
-        name: "Featured Titles on The Anime Pulse",
+        name: "Featured Titles on The Movies Club",
         numberOfItems: shows.length,
         itemListElement: shows.slice(0, 20).map((show, index) => ({
           "@type": "ListItem",

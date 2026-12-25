@@ -163,7 +163,7 @@ export default function ShowModal({ show, saved, onClose, onToggleSaved }: ShowM
           <div className="modal-art-shade" />
           {likeStats && <div aria-label={likeStats.percentage === null ? "No viewer ratings yet" : `${likeStats.percentage}% of viewers liked this title`} className="backdrop-like-badge"><ThumbsUp fill="currentColor" size={14} />{likeStats.percentage === null ? <span>No viewer ratings yet</span> : <><strong>{likeStats.percentage}%</strong><span>of viewers liked</span></>}</div>}
           <button aria-label="Close details" className="modal-close" onClick={onClose} type="button"><X size={20} /></button>
-          <div className="modal-art-title"><span>THE ANIME PULSE ORIGINALS</span><h2>{show.title}</h2></div>
+          <div className="modal-art-title"><span>The Movies Club ORIGINALS</span><h2>{show.title}</h2></div>
         </div>
         <div className="modal-body">
           <div className="modal-summary">

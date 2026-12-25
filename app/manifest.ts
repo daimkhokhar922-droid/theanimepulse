@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "The Anime Pulse",
-    short_name: "Anime Pulse",
+    name: "The Movies Club",
+    short_name: "Movies Club",
     description: "Your next anime, K-drama, or movie obsession starts here.",
     start_url: "/?source=installed-app",
     scope: "/",

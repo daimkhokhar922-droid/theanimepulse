@@ -95,7 +95,7 @@ export default function Navbar({
 
   return (
     <header className={`site-nav ${scrolled ? "site-nav--solid" : ""}`}>
-      <a aria-label="The Anime Pulse home" className="brand" href="#home">
+      <a aria-label="The Movies Club home" className="brand" href="#home">
         <AudioLines aria-hidden="true" className="brand-mark" size={27} strokeWidth={2.5} />
         <span className="brand-name">
           <b>THE</b> ANIME <strong>PULSE</strong>

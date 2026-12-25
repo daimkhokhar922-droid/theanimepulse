@@ -46,7 +46,7 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
         <div className="details-hero-inner">
           <div className="details-poster" style={{ backgroundImage: `url("${show.posterImage}")` }} />
           <div className="details-main">
-            <span className="details-kicker">THE ANIME PULSE ORIGINAL</span>
+            <span className="details-kicker">The Movies Club ORIGINAL</span>
             <h1>{show.title}</h1>
             <div className="modal-meta">
               <span className="match-score">98% Match</span>
@@ -117,7 +117,7 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
         </section>
       </section>
 
-      <footer className="watch-footer"><span>© 2026 THE ANIME PULSE</span><span>Enjoy the story.</span></footer>
+      <footer className="watch-footer"><span>© 2026 The Movies Club</span><span>Enjoy the story.</span></footer>
     </main>
   );
 }

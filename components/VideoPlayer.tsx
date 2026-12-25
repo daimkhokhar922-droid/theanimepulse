@@ -954,7 +954,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
         </aside>
       </div>
       <footer className="watch-footer">
-        <span>© 2026 THE ANIME PULSE</span>
+        <span>© 2026 The Movies Club</span>
         <span>Enjoy the story.</span>
       </footer>
     </main>

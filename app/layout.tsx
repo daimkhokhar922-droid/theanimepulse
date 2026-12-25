@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   appleWebApp: {
     capable: true,
-    title: "Movies Club",
+    title: "The Movies Club",
     statusBarStyle: "black-translucent",
   },
 };
