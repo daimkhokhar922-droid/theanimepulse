@@ -532,7 +532,7 @@ export default function LiveAnalyticsDashboard() {
           <span>Back to browse</span>
         </Link>
         <div className="ap-brand">
-          THE ANIME <b>PULSE</b>
+          THE MOVIES<b>CLUB</b>
         </div>
         <div className="ap-live-pill">
           <span className="ap-pulse-dot" />

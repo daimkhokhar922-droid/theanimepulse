@@ -37,7 +37,7 @@ export default function AdminPage() {
   return (
     <main className="admin-page">
       <header className="admin-header">
-        <Link className="admin-brand" href="/"><span>THE ANIME</span><b>PULSE</b></Link>
+        <Link className="admin-brand" href="/"><span>THE MOVIES</span><b>CLUB</b></Link>
         <Link className="admin-back" href="/">← Back to browse</Link>
       </header>
 

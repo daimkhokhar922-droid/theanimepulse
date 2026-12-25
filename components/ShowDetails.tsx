@@ -38,7 +38,7 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
     <main className="details-page">
       <header className="details-nav">
         <Link className="watch-back" href="/"><ArrowLeft size={18} /><span>Back to browse</span></Link>
-        <Link className="watch-brand" href="/"><span>THE ANIME</span><b>PULSE</b></Link>
+        <Link className="watch-brand" href="/"><span>THE MOVIES</span><b>CLUB</b></Link>
       </header>
 
       <section className="details-hero" style={{ backgroundImage: `url("${show.bannerImage}")` }}>

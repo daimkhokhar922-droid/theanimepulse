@@ -98,7 +98,7 @@ export default function Navbar({
       <a aria-label="The Movies Club home" className="brand" href="#home">
         <AudioLines aria-hidden="true" className="brand-mark" size={27} strokeWidth={2.5} />
         <span className="brand-name">
-          <b>THE</b> ANIME <strong>PULSE</strong>
+          <b>THE</b> MOVIES <strong>CLUB</strong>
         </span>
       </a>
       <nav aria-label="Main navigation" className="main-nav">

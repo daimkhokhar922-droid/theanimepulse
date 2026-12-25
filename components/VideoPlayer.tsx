@@ -544,8 +544,8 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
           <span>Back to browse</span>
         </Link>
         <div className="watch-brand">
-          <span>THE ANIME</span>
-          <b>PULSE</b>
+          <span>THE MOVIES</span>
+          <b>CLUB</b>
         </div>
         <div className="watch-now">
           <span className="pulse-dot" /> NOW PLAYING
