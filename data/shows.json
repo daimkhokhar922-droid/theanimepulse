@@ -11411,6 +11411,106 @@
               "url": ""
             }
           ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7",
+          "duration": "50m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/zE4KOSFbg"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8",
+          "duration": "50m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kUQ61ZlXS"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 9,
+          "title": "Episode 9",
+          "duration": "50m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/yeoHvQsW-"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 10,
+          "title": "Episode 10",
+          "duration": "50m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/BaLNjPrSV"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
         }
       ]
     }
