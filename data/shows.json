@@ -15159,5 +15159,75 @@
       ]
     }
   ]
+},
+{
+  "id": "harry-potter-and-the-philosophers-stone-season-1-hindi-dubbed",
+  "title": "Harry Potter and the Philosopher's Stone (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": ["Adventure", "Fantasy", "Family"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://resizing.flixster.com/wvvlWyOE7EWSvFKh93Tbwdj_aBc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vN2Y3Y2I0OGMtYjMxOC00ZThhLWJhMjEtMmU1MmJhNmU3NjY2LmpwZw==",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKr0ekqL-dPwJ-cwOuGhfDSmFu_-VErtEsrzm0V8Cjc7Iaq0x-C_vgGzM&s=10",
+  "description": "An orphaned boy discovers on his eleventh birthday that he is a wizard and enrolls at Hogwarts School of Witchcraft and Wizardry, where he uncovers the truth about his past and a dark power lurking within the castle.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1 (Hindi Dubbed)",
+          "duration": "55m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKr0ekqL-dPwJ-cwOuGhfDSmFu_-VErtEsrzm0V8Cjc7Iaq0x-C_vgGzM&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/I81NBZzku"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2 (Hindi Dubbed)",
+          "duration": "55m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKr0ekqL-dPwJ-cwOuGhfDSmFu_-VErtEsrzm0V8Cjc7Iaq0x-C_vgGzM&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/0URv9vVSEB"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
