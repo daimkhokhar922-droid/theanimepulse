@@ -90,7 +90,10 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     season?.episodes[0]
   ) as EpisodeWithNumber | undefined;
   const currentEpNum = getEpisodeNum(episode, episodeNumber);
-  const stream = episode?.streams[serverIndex] ?? episode?.streams[0];
+
+  const streamCount = episode?.streams?.length ?? 0;
+  const safeServerIndex = streamCount > 0 ? Math.min(serverIndex, streamCount - 1) : 0;
+  const stream = episode?.streams?.[safeServerIndex];
   const streamType = stream?.type as string | undefined;
   const isIframe = streamType === "iframe" || streamType === "embed";
 
@@ -215,6 +218,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     const handleKeyDown = (event: KeyboardEvent) => {
       const target = event.target;
       if (target instanceof HTMLElement && (target.isContentEditable || /^(INPUT|SELECT|TEXTAREA)$/.test(target.tagName))) return;
+      if (isIframe) return;
       const video = videoRef.current;
       if (!video) return;
       setControlsVisible(true);
@@ -241,7 +245,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
 
     document.addEventListener("keydown", handleKeyDown);
     return () => document.removeEventListener("keydown", handleKeyDown);
-  }, []);
+  }, [isIframe]);
 
   useEffect(() => () => {
     if (controlsHideTimer.current !== null) window.clearTimeout(controlsHideTimer.current);
@@ -325,6 +329,13 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     setCurrentTime(0);
     setResumeAt(null);
     router.replace(`/watch/${show.slug}?season=${nextSeason}&episode=${nextEpNum}`, { scroll: false });
+  };
+
+  const switchServer = (nextIndex: number) => {
+    setStreamError(null);
+    setResumeAt(null);
+    setCurrentTime(0);
+    setServerIndex(nextIndex);
   };
 
   const handleMediaError = (event: SyntheticEvent<HTMLVideoElement>) => {
@@ -566,7 +577,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
         </Link>
       </div>
 
-      <div className={`watch-layout ${isMovieMode ? "is-movie-layout" : "has-episode-grid"}`}>
+      <div className={`watch-layout ${isMovieMode ? "is-single-view" : "has-episode-grid"}`}>
         <section className="watch-main">
           <div
             className={`theater ${isPlaying ? "is-playing" : "is-paused"} ${controlsVisible ? "controls-visible" : ""}`}
@@ -598,14 +609,9 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
                       <span className="visually-hidden">Stream source</span>
                       <select
                         aria-label="Stream source"
-                        onChange={(event) => {
-                          setStreamError(null);
-                          setResumeAt(null);
-                          setCurrentTime(0);
-                          setServerIndex(Number(event.target.value));
-                        }}
+                        onChange={(event) => switchServer(Number(event.target.value))}
                         title="Stream source"
-                        value={serverIndex}
+                        value={safeServerIndex}
                       >
                         {episode.streams.map((item, index) => (
                           <option key={`${item.serverName}-${index}`} value={index}>
@@ -808,14 +814,9 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
                           <span className="visually-hidden">Stream source</span>
                           <select
                             aria-label="Stream source"
-                            onChange={(event) => {
-                              setStreamError(null);
-                              setResumeAt(null);
-                              setCurrentTime(0);
-                              setServerIndex(Number(event.target.value));
-                            }}
+                            onChange={(event) => switchServer(Number(event.target.value))}
                             title="Stream source"
-                            value={serverIndex}
+                            value={safeServerIndex}
                           >
                             {episode.streams.map((item, index) => (
                               <option key={`${item.serverName}-${index}`} value={index}>
@@ -943,18 +944,13 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
             <div className="movie-resources-list">
               {episode?.streams && episode.streams.length > 0 ? (
                 episode.streams.map((item, index) => {
-                  const isSelected = index === serverIndex;
+                  const isSelected = index === safeServerIndex;
                   return (
                     <button
                       aria-current={isSelected ? "true" : undefined}
                       className={`movie-resource-item ${isSelected ? "is-active" : ""}`}
                       key={`${item.serverName}-${index}`}
-                      onClick={() => {
-                        setStreamError(null);
-                        setResumeAt(null);
-                        setCurrentTime(0);
-                        setServerIndex(index);
-                      }}
+                      onClick={() => switchServer(index)}
                       type="button"
                     >
                       <span className="movie-resource-title">
