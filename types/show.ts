@@ -1,18 +1,10 @@
-export type ShowType =
-  | "anime"
-  | "animation"
-  | "kdrama"
-  | "cartoon"
-  | "movie"
-  | "series";
+export type ShowType = "movie" | "series" | "anime" | "kdrama" | "cartoon";
 
 export type ShowStatus = "Completed" | "Ongoing" | "Released" | "Upcoming";
 
-export type StreamType = "mp4" | "hls" | "iframe" | "embed";
-
 export interface StreamSource {
   serverName: string;
-  type: StreamType;
+  type: "mp4" | "hls" | "iframe" | "embed";
   url: string;
 }
 
@@ -24,17 +16,20 @@ export interface SubtitleTrack {
 
 export interface Episode {
   episodeNumber: number;
+  number?: number;
   title: string;
-  duration: string;
-  thumbnail: string;
-  streams: StreamSource[];
+  description?: string;
+  duration?: string;
+  thumbnail?: string;
   introStart?: number;
   introEnd?: number;
   subtitles?: SubtitleTrack[];
+  streams: StreamSource[];
 }
 
 export interface Season {
   seasonNumber: number;
+  number?: number;
   title: string;
   episodes: Episode[];
 }
@@ -47,6 +42,7 @@ export interface Show {
   language: string;
   year: number;
   rating: string;
+  score?: string;
   genres: string[];
   bannerImage: string;
   posterImage: string;
@@ -56,13 +52,4 @@ export interface Show {
   status?: ShowStatus;
   featured?: boolean;
   subtitles?: string[];
-}
-
-export interface HomeCatalog {
-  trending: Show[];
-  anime: Show[];
-  animation?: Show[];
-  kdramas: Show[];
-  cartoons: Show[];
-  movies: Show[];
 }

@@ -38,6 +38,7 @@ interface UploadedShow {
   language?: string;
   year: number | string;
   rating: string;
+  score?: string | number;
   description: string;
   backdrop?: string;
   poster?: string;
@@ -150,6 +151,12 @@ function normalizeStatus(rawStatus?: string): ShowStatus | undefined {
     : undefined;
 }
 
+function normalizeScore(rawScore?: string | number): string | undefined {
+  if (rawScore === undefined || rawScore === null) return undefined;
+  const trimmed = String(rawScore).trim();
+  return trimmed.length > 0 ? trimmed : undefined;
+}
+
 function normalizeSubtitleLabels(
   uploadSubtitles?: string[],
   episodeSubtitles?: UploadedEpisode["subtitles"],
@@ -236,6 +243,7 @@ function toShow(upload: UploadedShow): Show {
       upload.language ?? (/hindi dubbed/i.test(upload.title) ? "Hindi Dubbed" : "Original audio"),
     year,
     rating: upload.rating,
+    score: normalizeScore(upload.score),
     genres: upload.genres ?? (upload.genre ? [upload.genre] : []),
     bannerImage: upload.bannerImage ?? upload.backdrop ?? upload.Backdrop ?? posterImage,
     posterImage,
@@ -435,14 +443,12 @@ export function getRecommendedShows(currentShow: Show, limit = MAX_RECOMMENDATIO
     }
   };
 
-  // 0. Franchise / baaki parts (Avengers, Black Panther, Iron Man waghera sabse upar)
   pushUnique(
     sortByPriority(
       shows.filter((candidate) => getFranchiseScore(currentShow, candidate) > 0),
     ),
   );
 
-  // 1. Same category group + matching genre
   pushUnique(
     sortByPriority(
       shows.filter(
@@ -453,14 +459,12 @@ export function getRecommendedShows(currentShow: Show, limit = MAX_RECOMMENDATIO
     ),
   );
 
-  // 2. Baaki same category group (cartoon -> cartoon, movie -> movie, series <-> kdrama)
   pushUnique(
     sortByPriority(
       shows.filter((candidate) => isSameCategoryGroup(currentShow.type, candidate.type)),
     ),
   );
 
-  // 3. Baaki catalog se fill (max 50)
   pushUnique(sortByPriority(shows));
 
   return results;
