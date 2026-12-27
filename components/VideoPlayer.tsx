@@ -4,7 +4,6 @@ import Hls from "hls.js";
 import {
   ArrowLeft,
   Captions,
-  Check,
   Maximize,
   Pause,
   Play,
@@ -94,6 +93,12 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
   const stream = episode?.streams[serverIndex] ?? episode?.streams[0];
   const streamType = stream?.type as string | undefined;
   const isIframe = streamType === "iframe" || streamType === "embed";
+
+  const totalEpisodesInShow = show.seasons.reduce(
+    (sum, s) => sum + (s.episodes?.length ?? 0),
+    0,
+  );
+  const isMovieMode = show.type === "movie" || totalEpisodesInShow <= 1;
 
   const episodes: Array<{ seasonNumber: number; episode: EpisodeWithNumber }> = show.seasons.flatMap((item) =>
     item.episodes.map((itemEpisode) => ({
@@ -551,7 +556,17 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
           <span className="pulse-dot" /> NOW PLAYING
         </div>
       </header>
-      <div className="watch-layout">
+
+      <div className="watch-subbar">
+        <Link className="watch-inline-back" href="/">
+          <ArrowLeft size={16} />
+          <span>
+            {show.title} [{show.language}]
+          </span>
+        </Link>
+      </div>
+
+      <div className={`watch-layout ${isMovieMode ? "is-movie-layout" : "has-episode-grid"}`}>
         <section className="watch-main">
           <div
             className={`theater ${isPlaying ? "is-playing" : "is-paused"} ${controlsVisible ? "controls-visible" : ""}`}
@@ -705,7 +720,9 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
                   <div className="player-context">
                     <strong>{show.title}</strong>
                     <span>
-                      {season?.title} <i /> Episode {String(currentEpNum).padStart(2, "0")}: {episode?.title}
+                      {isMovieMode
+                        ? `${show.language} · ${show.year}`
+                        : `${season?.title} · Episode ${String(currentEpNum).padStart(2, "0")}: ${episode?.title}`}
                     </span>
                   </div>
                 </div>
@@ -872,81 +889,154 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
               </>
             )}
           </div>
-          <div className="watch-title-block">
-            <div>
-              <span className="row-eyebrow">
-                {show.language} <i /> {show.rating} <i /> HD
-              </span>
-              <h1>{show.title}</h1>
-              <p>
-                {season?.title} <i /> Episode {currentEpNum}: {episode?.title}
-              </p>
-            </div>
-            <span className="watch-duration">{episode?.duration}</span>
-          </div>
-          <p className="watch-description">{show.description}</p>
+
+          {!isMovieMode && (
+            <>
+              <div className="watch-title-block">
+                <div>
+                  <span className="row-eyebrow">
+                    {show.language} <i /> {show.rating}
+                    {show.score ? (
+                      <>
+                        {" "}
+                        <i /> <span style={{ color: "#fbbf24", fontWeight: 700 }}>★ {show.score}</span>
+                      </>
+                    ) : null}{" "}
+                    <i /> HD
+                  </span>
+                  <h1>{show.title}</h1>
+                  <p>
+                    {season?.title} <i /> Episode {currentEpNum}: {episode?.title}
+                  </p>
+                </div>
+                <span className="watch-duration">{episode?.duration}</span>
+              </div>
+              <p className="watch-description">{show.description}</p>
+            </>
+          )}
         </section>
-        <aside className="episode-drawer">
-          <div className="drawer-heading">
-            <div>
-              <span className="row-eyebrow">UP NEXT</span>
-              <h2>Episodes</h2>
+
+        <aside className="episode-drawer episode-panel-box">
+          <div className="panel-format-box">
+            <div className="panel-format-head">
+              <b>Format</b>
+              <span>Switch</span>
             </div>
-            <label className="season-select-label">
-              <span className="visually-hidden">Choose season</span>
-              <select
-                onChange={(event) => {
-                  const next = Number(event.target.value);
-                  setSeasonNumber(next);
-                  const first = show.seasons.find((item) => item.seasonNumber === next)?.episodes[0] as
-                    | EpisodeWithNumber
-                    | undefined;
-                  if (first) selectEpisode(next, getEpisodeNum(first));
-                }}
-                value={seasonNumber}
-              >
-                {show.seasons.map((item) => (
-                  <option key={item.seasonNumber} value={item.seasonNumber}>
-                    {item.title}
-                  </option>
-                ))}
-              </select>
-            </label>
+            <p>
+              {stream?.type ? `${stream.type.toUpperCase()} Stream` : "Standard Stream"} · {show.rating}
+              {show.score ? ` · ★ ${show.score}` : ""}
+            </p>
           </div>
-          <div className="drawer-list">
-            {season?.episodes.map((rawItem) => {
-              const item = rawItem as EpisodeWithNumber;
-              const itemEpNum = getEpisodeNum(item);
-              const isCurrent = itemEpNum === currentEpNum;
-              return (
-                <button
-                  className={`drawer-episode ${isCurrent ? "is-current" : ""}`}
-                  key={itemEpNum}
-                  onClick={() => selectEpisode(season.seasonNumber, itemEpNum)}
-                  type="button"
-                >
-                  <span className="drawer-thumb" style={{ backgroundImage: `url("${show.bannerImage}")` }}>
-                    {isCurrent ? (
-                      <span className="playing-bars">
-                        <i />
-                        <i />
-                        <i />
+
+          <div className="episode-panel-meta">
+            <div className="episode-panel-row">
+              <span className="episode-panel-label">Resources</span>
+              <span className="episode-panel-value">{stream?.serverName || "Server"}</span>
+            </div>
+            <div className="episode-panel-row">
+              <span className="episode-panel-label">Audio</span>
+              <span className="episode-panel-value">{show.language}</span>
+            </div>
+          </div>
+
+          {isMovieMode ? (
+            <div className="movie-resources-list">
+              {episode?.streams && episode.streams.length > 0 ? (
+                episode.streams.map((item, index) => {
+                  const isSelected = index === serverIndex;
+                  return (
+                    <button
+                      aria-current={isSelected ? "true" : undefined}
+                      className={`movie-resource-item ${isSelected ? "is-active" : ""}`}
+                      key={`${item.serverName}-${index}`}
+                      onClick={() => {
+                        setStreamError(null);
+                        setResumeAt(null);
+                        setCurrentTime(0);
+                        setServerIndex(index);
+                      }}
+                      type="button"
+                    >
+                      <span className="movie-resource-title">
+                        {show.title} [{show.language}]
                       </span>
-                    ) : (
-                      <span>{String(itemEpNum).padStart(2, "0")}</span>
-                    )}
+                      <span className="movie-resource-badge">
+                        {isSelected ? "Playing" : item.serverName}
+                      </span>
+                    </button>
+                  );
+                })
+              ) : (
+                <div className="movie-resource-item is-active">
+                  <span className="movie-resource-title">
+                    {show.title} [{show.language}]
                   </span>
-                  <span className="drawer-episode-copy">
-                    <b>{item.title}</b>
-                    <small>
-                      Episode {itemEpNum} <i /> {item.duration}
-                    </small>
-                  </span>
-                  {isCurrent && <Check className="current-check" size={15} />}
-                </button>
-              );
-            })}
-          </div>
+                  <span className="movie-resource-badge">HD</span>
+                </div>
+              )}
+
+              <p className="panel-movie-desc">{show.description}</p>
+            </div>
+          ) : (
+            <>
+              <div className="drawer-heading">
+                <div>
+                  <span className="row-eyebrow">EPISODES</span>
+                  <h2>S{String(season?.seasonNumber ?? 1).padStart(2, "0")}</h2>
+                </div>
+                <label className="season-select-label">
+                  <span className="visually-hidden">Choose season</span>
+                  <select
+                    onChange={(event) => {
+                      const next = Number(event.target.value);
+                      setSeasonNumber(next);
+                      const first = show.seasons.find((item) => item.seasonNumber === next)?.episodes[0] as
+                        | EpisodeWithNumber
+                        | undefined;
+                      if (first) selectEpisode(next, getEpisodeNum(first));
+                    }}
+                    value={seasonNumber}
+                  >
+                    {show.seasons.map((item) => (
+                      <option key={item.seasonNumber} value={item.seasonNumber}>
+                        {item.title}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              </div>
+
+              <div className="episode-number-grid" role="list" aria-label="Episodes">
+                {season?.episodes.map((rawItem) => {
+                  const item = rawItem as EpisodeWithNumber;
+                  const itemEpNum = getEpisodeNum(item);
+                  const isCurrent = itemEpNum === currentEpNum;
+                  return (
+                    <button
+                      aria-current={isCurrent ? "true" : undefined}
+                      aria-label={`Episode ${itemEpNum}: ${item.title}`}
+                      className={`episode-num-btn ${isCurrent ? "is-current" : ""}`}
+                      key={itemEpNum}
+                      onClick={() => selectEpisode(season.seasonNumber, itemEpNum)}
+                      title={`Ep ${itemEpNum}: ${item.title}`}
+                      type="button"
+                    >
+                      {isCurrent ? (
+                        <span className="playing-bars">
+                          <i />
+                          <i />
+                          <i />
+                        </span>
+                      ) : (
+                        <span>{String(itemEpNum).padStart(2, "0")}</span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </>
+          )}
+
           <div className="drawer-note">
             <span>STREAMING IN</span>
             <b>{show.language}</b>
