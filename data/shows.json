@@ -2216,42 +2216,6 @@
       }
     ]
   },
- {
-  "id": "classroom-of-the-elite-season-04",
-  "title": "Classroom of the Elite (Hindi Dubbed)-Season 04",
-  "kind": "ANIME",
-  "genres": ["Thriller"],
-  "year": 2026,
-  "rating": "PG-13",
-  "language": "Hindi Dubbed",
-  "poster": "https://ia600803.us.archive.org/3/items/thumb-1920-1412149/classroom-of-the-elite-season-4-key-visual-april-2026-v0-i11i8nvlgj1g1.webp",
-  "Backdrop": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmmfOf0aXPfsoX2QwPu_LPN3OiAWL3_TvWqZVP28GmqDu-0gdYE6UMkrmVNQTcXgXpr1KFN-4qiHNl3Sxr3LzjBnw946Hh0HSxenXWdnOUAgNieJJ7b7K33FLw4EoPS4ATUPV_NkHszWLhnCQHBTTW2omqOYEsi7d4NbOdFRRjN0C0aXEVjZUZ0eq6uQE/s1280/1000293808.jpg",
-  "description": "Advancing to his second year at Tokyo Metropolitan Advanced Nurturing High School, Kiyotaka Ayanokoji faces fierce new first-year opponents, a ruthless student council president, and a hidden White Room enforcer.",
-  "seasons": [
-    {
-      "number": 4,
-      "title": "Season 4",
-      "episodes": [
-        {
-          "number": 1,
-          "title": "Episode 1",
-          "duration": "24m",
-          "streams": [
-            {
-              "serverName": "Fast",
-              "type": "iframe",
-              "url": "https://player.abyssplayer.com/vrZDZ5deg"
-            }
-          ],
-          "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
-          ]
-        }
-      ]
-    }
-  ]
-},
   {
   "id": "firefly-wedding-season-01",
   "title": "Firefly Wedding (Hindi Dubbed)-Season 01",
