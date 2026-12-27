@@ -2217,646 +2217,542 @@
     ]
   },
   {
-    "id": "classroom-of-the-elite-season-04",
-    "title": "Classroom of the Elite (Hindi Dubbed)-Season 04",
-    "kind": "ANIME",
-    "genres": ["Thriller"],
-    "year": 2026,
-    "rating": "PG-13",
-    "language": "Hindi Dubbed",
-    "poster": "https://ia600803.us.archive.org/3/items/thumb-1920-1412149/classroom-of-the-elite-season-4-key-visual-april-2026-v0-i11i8nvlgj1g1.webp",
-    "Backdrop": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmmfOf0aXPfsoX2QwPu_LPN3OiAWL3_TvWqZVP28GmqDu-0gdYE6UMkrmVNQTcXgXpr1KFN-4qiHNl3Sxr3LzjBnw946Hh0HSxenXWdnOUAgNieJJ7b7K33FLw4EoPS4ATUPV_NkHszWLhnCQHBTTW2omqOYEsi7d4NbOdFRRjN0C0aXEVjZUZ0eq6uQE/s1280/1000293808.jpg",
-    "description": "Advancing to his second year at Tokyo Metropolitan Advanced Nurturing High School, Kiyotaka Ayanokoji faces fierce new first-year opponents, a ruthless student council president, and a hidden White Room enforcer.",
-    "seasons": [
-      {
-        "number": 4,
-        "title": "Season 4",
-        "episodes": [
-          {
-            "number": 1,
-            "title": "Episode 1",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 2,
-            "title": "Episode 2",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 3,
-            "title": "Episode 3",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 4,
-            "title": "Episode 4",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 5,
-            "title": "Episode 5",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 6,
-            "title": "Episode 6",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 7,
-            "title": "Episode 7",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 8,
-            "title": "Episode 8",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 9,
-            "title": "Episode 9",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 10,
-            "title": "Episode 10",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 11,
-            "title": "Episode 11",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 12,
-            "title": "Episode 12",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 13,
-            "title": "Episode 13",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
+  "id": "classroom-of-the-elite-season-04",
+  "title": "Classroom of the Elite (Hindi Dubbed)-Season 04",
+  "kind": "ANIME",
+  "genres": ["Thriller"],
+  "year": 2026,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://ia600803.us.archive.org/3/items/thumb-1920-1412149/classroom-of-the-elite-season-4-key-visual-april-2026-v0-i11i8nvlgj1g1.webp",
+  "Backdrop": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmmfOf0aXPfsoX2QwPu_LPN3OiAWL3_TvWqZVP28GmqDu-0gdYE6UMkrmVNQTcXgXpr1KFN-4qiHNl3Sxr3LzjBnw946Hh0HSxenXWdnOUAgNieJJ7b7K33FLw4EoPS4ATUPV_NkHszWLhnCQHBTTW2omqOYEsi7d4NbOdFRRjN0C0aXEVjZUZ0eq6uQE/s1280/1000293808.jpg",
+  "description": "Advancing to his second year at Tokyo Metropolitan Advanced Nurturing High School, Kiyotaka Ayanokoji faces fierce new first-year opponents, a ruthless student council president, and a hidden White Room enforcer.",
+  "seasons": [
+    {
+      "number": 4,
+      "title": "Season 4",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 1",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/vrZDZ5deg"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Episode 2",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/uk2c026lC"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Episode 3",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/pL-BMCRTH"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Episode 4",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/lTafqTRmv"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Episode 5",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/y1_3drRPL"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Episode 6",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/qE9TQAu3a"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Episode 7",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/5e-qobmJq"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Episode 8",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/TL8FDYCDx"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Episode 9",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/3M3xgroyu"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/OtXJMN7CO"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/l_ooaJFlo"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/gLEJ6EAB6"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/IHvEUwbZd"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/OhPKFW4zs"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/1u-pCRbu4h"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Qyl6Y93m8"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        }
+      ]
+    }
+  ]
+},
   {
-    "id": "firefly-wedding-season-01",
-    "title": "Firefly Wedding (Hindi Dubbed)-Season 01",
-    "kind": "ANIME",
-    "genres": ["Romance"],
-    "year": 2026,
-    "rating": "PG-13",
-    "language": "Hindi Dubbed",
-    "poster": "https://dn710502.ca.archive.org/0/items/whRrGYThCiGOvSu2AkaI5HBad2C/whRrGYThCiGOvSu2AkaI5HBad2C.webp",
-    "Backdrop": "https://ia801906.us.archive.org/19/items/whRrGYThCiGOvSu2AkaI5HBad2C/FireflyWedding_S1_BaseAsset_TeaserVisual2_16x9_3840x2160_LogoRight_Copyright_en-US.webp",
-    "description": "In the Meiji era, Satoko Kirigaya, a noblewoman with a short life expectancy, is kidnapped by a ruthless assassin. To survive and escape her captors, she strikes a desperate bargain by proposing marriage to her deadly abducter.",
-    "seasons": [
-      {
-        "number": 1,
-        "title": "Season 1",
-        "episodes": [
-          {
-            "number": 1,
-            "title": " An Unwanted Repayment",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/96cd6HrUh"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 2,
-            "title": " Tennyo Island",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/55Yn_1PSH"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 3,
-            "title": " A Watchful Rat",
-            "duration": "24m",
-            "streams": [
-              {
-               "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/CmT6EKAap"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 4,
-            "title": "I'll Set You Free",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/rWV2D6US4"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 5,
-            "title": " Hurt / Pain",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/UPfzc6kFE"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 6,
-            "title": "Honest Feelings",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/mdFcXGZ0X"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 7,
-            "title": " The Demon and the Heart",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/OIvmwKWc2D"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 8,
-            "title": "Whispers in the Dark",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 9,
-            "title": "Beyond the Island",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 10,
-            "title": "The Kirigaya Heirloom",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 11,
-            "title": "Obsession and Grace",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "number": 12,
-            "title": "Until the Last Spark Fades",
-            "duration": "24m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": ""
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
+  "id": "firefly-wedding-season-01",
+  "title": "Firefly Wedding (Hindi Dubbed)-Season 01",
+  "kind": "ANIME",
+  "genres": ["Romance"],
+  "year": 2026,
+  "rating": "PG-13",
+  "language": "Hindi Dubbed",
+  "poster": "https://dn710502.ca.archive.org/0/items/whRrGYThCiGOvSu2AkaI5HBad2C/whRrGYThCiGOvSu2AkaI5HBad2C.webp",
+  "Backdrop": "https://ia801906.us.archive.org/19/items/whRrGYThCiGOvSu2AkaI5HBad2C/FireflyWedding_S1_BaseAsset_TeaserVisual2_16x9_3840x2160_LogoRight_Copyright_en-US.webp",
+  "description": "In the Meiji era, Satoko Kirigaya, a noblewoman with a short life expectancy, is kidnapped by a ruthless assassin. To survive and escape her captors, she strikes a desperate bargain by proposing marriage to her deadly abducter.",
+  "seasons": [
+    {
+      "number": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "An Unwanted Repayment",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/96cd6HrUh"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Tennyo Island",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/55Yn_1PSH"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "A Watchful Rat",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/CmT6EKAap"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "I'll Set You Free",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/rWV2D6US4"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Hurt / Pain",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/UPfzc6kFE"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Honest Feelings",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/mdFcXGZ0X"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "The Demon and the Heart",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/OIvmwKWc2D"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "The Bodyguard",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/2TWt3qBgY"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "How to Kill a Third Wheel",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/mbTD8LHc1"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "The Kirigaya Heirloom",
+          "duration": "24m",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": ""
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
     "id": "the-apothecary-diaries-season-03",
     "title": "The Apothecary Diaries (Hindi Dubbed)-Season 03",
     "kind": "ANIME",
