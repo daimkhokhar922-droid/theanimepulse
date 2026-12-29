@@ -14694,5 +14694,95 @@
       ]
     }
   ]
+},
+{
+  "id": "monkey-king-reborn-2021-hindi-dubbed",
+  "title": "Monkey King Reborn (Hindi Dubbed)",
+  "kind": "Cartoon",
+  "genres": ["Animation", "Action", "Adventure", "Fantasy"],
+  "year": 2021,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrwg7sM5SR6zLGO5uf81Ny6QGb7RPXPE_mCN5a72rLNTjiYbF88Mxc42c&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/6b4cd41a69f5e63c7b2557d1786f0d668e9eb617982a81ccdb2ca26163d06ab1.png",
+  "description": "Sun Wukong, the Monkey King, must confront the ancient demon lord Yuan Di and protect his master, the monk Tang Sanzang, as a terrifying threat endangers the entire mortal realm.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Monkey King Reborn (Cartoon)",
+          "duration": "1h 35m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/6b4cd41a69f5e63c7b2557d1786f0d668e9eb617982a81ccdb2ca26163d06ab1.png",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/-pK8GuY4o"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "bully-bad-guys-2020-hindi-dubbed",
+  "title": "Bully Bad Guys (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Comedy", "Crime"],
+  "year": 2020,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWQ1N2RkYWEtNTlhMC00OTcwLTgzNGItMWFjNGU3MzBkZjQ0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/745beab877adccd73ca17d891be9d5dbdf0188e003d217b73b485dd382d7295f.jpg",
+  "description": "When a group of outcasts decides to take matters into their own hands, they turn the tables on the neighborhood's toughest bullies and criminals, sparking a chaotic showdown.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Bully Bad Guys (Hindi Dubbed)",
+          "duration": "1h 35m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/745beab877adccd73ca17d891be9d5dbdf0188e003d217b73b485dd382d7295f.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/IUs5LWCm3"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
