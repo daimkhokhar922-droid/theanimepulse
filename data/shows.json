@@ -14646,14 +14646,14 @@
 {
   "id": "my-name-season-1-hindi-dubbed",
   "title": "My Name (Hindi Dubbed)",
-  "kind": "K-Drama",
-  "genres": ["Action", "Crime", "Thriller"],
+  "kind": "K-Drama, Series",
+  "genres": ["Action", "Crime", "Drama", "Thriller"],
   "year": 2021,
   "rating": "U/A 16+",
   "language": "Hindi Dubbed",
   "poster": "https://m.media-amazon.com/images/M/MV5BN2ZiZWU3MzMtNGM5OC00ZWVkLTkxNjUtMTYwZGU4MzgxYzk0XkEyXkFqcGc@._V1_.jpg",
   "Backdrop": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-  "description": "Following her father's murder, a fierce woman puts her trust in a powerful crime boss and enters the police force under an assumed name to uncover the truth.",
+  "description": "Following her father's murder, a fierce young woman puts her trust in a powerful crime boss—and enters the police force under his direction—to seek vengeance.",
   "seasons": [
     {
       "seasonNumber": 1,
@@ -14667,13 +14667,21 @@
           "streams": [
             {
               "serverName": "Fast",
-              "type": "mp4",
-              "url": "https://drive.usercontent.google.com/download?id=1K0zHWyURVZR7Vkj2pu7qWHAiraBJeeLg&export=download&authuser=0&confirm=t&uuid=dc9e196c-c544-4643-bcd8-01f960868e5d&at=AHZVoINUxVgKdZRwthgdrQj2Rglw%3A1798554945677"
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/F_IxanaIZ"
             }
           ],
           "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
           ]
         },
         {
@@ -14684,13 +14692,21 @@
           "streams": [
             {
               "serverName": "Fast",
-              "type": "mp4",
-              "url": "https://drive.usercontent.google.com/download?id=11fJDo-I83KwYbWPtYn_SjP__1RmkzXb4&export=download&authuser=0&confirm=t&uuid=4557312e-8627-4a49-a765-df061b90d831&at=AHZVoIN2vu9D_HAcR571-8wabTM6%3A1798554977525"
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/d41OlAGTM"
             }
           ],
           "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
           ]
         },
         {
@@ -14701,13 +14717,21 @@
           "streams": [
             {
               "serverName": "Fast",
-              "type": "mp4",
-              "url": "https://drive.usercontent.google.com/download?id=1pIwZzr2Y6UEyGhd4FBTja4DSYzMGyd9g&export=download&authuser=0&confirm=t&uuid=86d8e5c6-b18c-4504-8070-0a1aef67b7c1&at=AHZVoIM99kyUSgnHssAB4kBtMBKy%3A1798555013484"
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/J3qGFq4jk"
             }
           ],
           "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
           ]
         },
         {
@@ -14718,13 +14742,21 @@
           "streams": [
             {
               "serverName": "Fast",
-              "type": "mp4",
-              "url": "https://drive.usercontent.google.com/download?id=1dt9zlrBeffeZOc4FVpV8WfORgd5HR_Yq&export=download&authuser=0&confirm=t&uuid=068109d8-a677-4045-98ab-e4800281aebd&at=AHZVoIMec0mjGlyTsiDisLra8Gpl%3A1798555047539"
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/52Ka06BlI"
             }
           ],
           "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
           ]
         },
         {
@@ -14735,13 +14767,21 @@
           "streams": [
             {
               "serverName": "Fast",
-              "type": "mp4",
-              "url": "https://drive.usercontent.google.com/download?id=1b-R1C-m6aSGP6kkOi02cW-QUhvetFGyG&export=download&authuser=0&confirm=t&uuid=dc5ec240-ad58-4f8d-a331-63c02ebf3f3d&at=AHZVoIPi4pRESVCr2Te0ZM36GH_L%3A1798555072661"
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/rOZlRa3zP"
             }
           ],
           "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
           ]
         },
         {
@@ -14752,13 +14792,21 @@
           "streams": [
             {
               "serverName": "Fast",
-              "type": "mp4",
-              "url": "https://drive.usercontent.google.com/download?id=1SmjyoOBczljve47TWu5T9-AdSze3LYXZ&export=download&authuser=0&confirm=t&uuid=31d4701d-793d-4e44-bacb-3f8fc2021af9&at=AHZVoIOmVcJO3FLv4V1g5vYyCon3%3A1798555099045"
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/IxOXovvAm"
             }
           ],
           "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
           ]
         },
         {
@@ -14769,13 +14817,21 @@
           "streams": [
             {
               "serverName": "Fast",
-              "type": "mp4",
-              "url": "https://drive.usercontent.google.com/download?id=1IW1r3YA4vMVyvFdjqwNx28e3SR7fY93H&export=download&authuser=0&confirm=t&uuid=701c6359-14d1-4310-9e61-ba0a1c8d01bd&at=AHZVoIPgQtzOPLBog18OKzvHzVp-%3A1798555144017"
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/YLlIhWEUT"
             }
           ],
           "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
           ]
         },
         {
@@ -14786,13 +14842,21 @@
           "streams": [
             {
               "serverName": "Fast",
-              "type": "mp4",
-              "url": "https://drive.usercontent.google.com/download?id=1FTUwEgmkIKitBVxS8NacnslLEVGcScOw&export=download&authuser=0&confirm=t&uuid=3cf71030-0072-452b-a823-ef9684875d31&at=AHZVoIP7JptcQTvDyuSCddFmEhaC%3A1798555169949"
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/xmR3YEYSLh"
             }
           ],
           "subtitles": [
-            { "label": "English", "language": "en", "url": "" },
-            { "label": "Hindi", "language": "hi", "url": "" }
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
           ]
         }
       ]
