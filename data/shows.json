@@ -14784,5 +14784,95 @@
       ]
     }
   ]
+},
+{
+  "id": "avatar-the-way-of-water-2022-hindi-dubbed",
+  "title": "Avatar: The Way of Water (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Fantasy", "Sci-Fi"],
+  "year": 2022,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWI0Y2NkOWEtMmM2OC00MjQ3LWI1YzItZGQxYzQ3NzI4NWZmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://image.tmdb.org/t/p/original/stUmkkHkGBBTydooU6OHP6EWunk.jpg",
+  "description": "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na'vi race to protect their home.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Avatar: The Way of Water (Hindi Dubbed)",
+          "duration": "3h 12m",
+          "thumbnail": "https://image.tmdb.org/t/p/original/stUmkkHkGBBTydooU6OHP6EWunk.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/T8xdaXIy4"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "fast-x-2023-hindi-dubbed",
+  "title": "Fast X (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Crime", "Thriller"],
+  "year": 2023,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzEwZjczOTktYzU1OS00YjJlLTgyY2UtNWEzODBlN2RjZDEwXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/4a7ff89aafdf1b5ac045a52a8b5fa80d4de87814d2e7f5658a41e4a285d7bbc3._UR1920,1080_SX624_FMjpg_.jpg",
+  "description": "Dom Toretto and his family become the targets of Dante Reyes, the vengeful son of a crime lord they defeated years ago. As old enemies return and alliances are tested across the globe, Dom faces his most dangerous mission yet to protect his 8-year-old son and everyone he loves.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Fast X (Hindi Dubbed)",
+          "duration": "2h 21m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a7ff89aafdf1b5ac045a52a8b5fa80d4de87814d2e7f5658a41e4a285d7bbc3._UR1920,1080_SX624_FMjpg_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/fg0CS45be"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
