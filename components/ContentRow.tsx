@@ -15,6 +15,7 @@ interface ContentRowProps {
   onMoreInfo: (show: Show) => void;
   autoSlide?: boolean;
   slideIntervalMs?: number;
+  resumeTargets?: Record<string, { seasonNumber: number; episodeNumber: number }>;
 }
 
 export default function ContentRow({
@@ -27,6 +28,7 @@ export default function ContentRow({
   onMoreInfo,
   autoSlide,
   slideIntervalMs = 5500,
+  resumeTargets,
 }: ContentRowProps) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [paused, setPaused] = useState(false);
@@ -129,6 +131,7 @@ export default function ContentRow({
             onMoreInfo={onMoreInfo}
             onToggleSaved={onToggleSaved}
             saved={savedIds.includes(show.id)}
+            resumeTarget={resumeTargets?.[String(show.slug || show.id)]}
             show={show}
           />
         ))}

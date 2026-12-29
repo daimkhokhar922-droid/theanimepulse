@@ -9,6 +9,7 @@ interface ShowCardProps {
   saved: boolean;
   onToggleSaved: (show: Show) => void;
   onMoreInfo: (show: Show) => void;
+  resumeTarget?: { seasonNumber: number; episodeNumber: number };
 }
 
 export default function ShowCard({
@@ -16,6 +17,7 @@ export default function ShowCard({
   saved,
   onToggleSaved,
   onMoreInfo,
+  resumeTarget,
 }: ShowCardProps) {
   const episodeCount = show.seasons.reduce(
     (total, season) => total + season.episodes.length,
@@ -35,6 +37,8 @@ export default function ShowCard({
 
   const posterUrl = show.posterImage || "";
   const hrefSlug = show.slug || show.id;
+  const playbackSeason = resumeTarget?.seasonNumber ?? 1;
+  const playbackEpisode = resumeTarget?.episodeNumber ?? 1;
   const subtitleText =
     Array.isArray(show.subtitles) && show.subtitles.length > 0
       ? `Sub: ${show.subtitles.join(", ")}`
@@ -72,17 +76,19 @@ export default function ShowCard({
           </div>
           <h3>{show.title}</h3>
           <p>
-            {episodeCount
-              ? `${episodeCount} ${episodeCount === 1 ? "feature" : "episodes"}`
-              : show.rating}
-            {subtitleText ? ` · ${subtitleText}` : ""}
+            {resumeTarget
+              ? `S${playbackSeason} · E${playbackEpisode} · Continue`
+              : episodeCount
+                ? `${episodeCount} ${episodeCount === 1 ? "feature" : "episodes"}`
+                : show.rating}
+            {!resumeTarget && subtitleText ? ` · ${subtitleText}` : ""}
           </p>
           <div className="card-actions">
             {playable && (
               <Link
-                aria-label={`Play ${show.title}`}
-                className="card-play"
-                href={`/watch/${hrefSlug}?season=1&episode=1`}
+                aria-label={`${resumeTarget ? "Resume" : "Play"} ${show.title}`}
+                className={`card-play ${resumeTarget ? "card-play--resume" : ""}`}
+                href={`/watch/${hrefSlug}?season=${playbackSeason}&episode=${playbackEpisode}`}
               >
                 <Play fill="currentColor" size={16} />
               </Link>

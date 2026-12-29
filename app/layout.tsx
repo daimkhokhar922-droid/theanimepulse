@@ -4,7 +4,7 @@ import PwaServiceWorker from "@/components/PwaServiceWorker";
 import "./globals.css";
 import "./hero-responsive.css";
 
-const siteUrl = "https://themoviesclub.vercel.app";
+const siteUrl = "https://theanimepulse.vercel.app";
 const siteName = "The Movies Club";
 const defaultTitle = "The Movies Club | Movies, Anime, K-Dramas & Cartoons";
 const defaultDescription =

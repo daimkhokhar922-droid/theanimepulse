@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState, type SyntheticEvent } from "react";
+import { useCallback, useEffect, useRef, useState, type SyntheticEvent } from "react";
 import type { Episode, Show } from "@/types/show";
 
 type EpisodeWithNumber = Episode & { number?: number };
@@ -123,7 +123,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
         : [],
     ) ?? [];
 
-  const sendAnalyticsPing = (countView: boolean) => {
+  const sendAnalyticsPing = useCallback((countView: boolean) => {
     try {
       const sessionId = getOrCreateSessionId();
       void fetch("/api/analytics/view", {
@@ -141,7 +141,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     } catch {
       return;
     }
-  };
+  }, [show.slug, show.title, show.type]);
 
   useEffect(() => {
     viewCountedForEpisode.current = false;
@@ -162,7 +162,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     }, 30000);
 
     return () => window.clearInterval(heartbeat);
-  }, [isIframe, stream?.url, show.slug, show.title, show.type, seasonNumber, currentEpNum]);
+  }, [isIframe, stream?.url, seasonNumber, currentEpNum, sendAnalyticsPing]);
 
   useEffect(() => {
     if (isIframe || !isPlaying) return;
@@ -172,7 +172,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     }, 30000);
 
     return () => window.clearInterval(heartbeat);
-  }, [isIframe, isPlaying, show.slug, show.title, show.type]);
+  }, [isIframe, isPlaying, sendAnalyticsPing]);
 
   useEffect(() => {
     const video = videoRef.current;
