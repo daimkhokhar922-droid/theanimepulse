@@ -53,3 +53,21 @@ export interface Show {
   featured?: boolean;
   subtitles?: string[];
 }
+
+export interface HomeCatalogRow {
+  id?: string;
+  title: string;
+  items: Show[];
+}
+
+export interface HomeCatalog {
+  featured?: Show[];
+  trending?: Show[];
+  movies?: Show[];
+  series?: Show[];
+  anime?: Show[];
+  kdramas?: Show[];
+  cartoons?: Show[];
+  rows?: HomeCatalogRow[];
+  [key: string]: unknown;
+}
