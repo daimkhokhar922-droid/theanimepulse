@@ -14964,5 +14964,50 @@
       ]
     }
   ]
+},
+{
+  "id": "spider-man-brand-new-day-extended-cut-2026-hi",
+  "title": "Spider-Man: Brand New Day - Extended Cut (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Sci-Fi"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://myimg.click/images/2026/10/06/Spider-Man-Brand-New-Day-2026.jpg",
+  "Backdrop": "https://zamanturkmenistan.com.tm/wp-content/uploads/2026/07/spiderman.jpg",
+  "description": "In this extended cut, Peter Parker navigates a fresh start as a grounded neighborhood hero while facing dangerous new threats in New York City, testing his resolve as both Spider-Man and an ordinary young adult.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Spider-Man: Brand New Day - Extended Cut (Hindi Dubbed)",
+          "duration": "2h 30m",
+          "thumbnail": "https://zamanturkmenistan.com.tm/wp-content/uploads/2026/07/spiderman.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/HCfSZ5RS1"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
