@@ -14966,8 +14966,8 @@
   ]
 },
 {
-  "id": "spider-man-brand-new-day-extended-cut-2026-hi",
-  "title": "Spider-Man: Brand New Day - Extended Cut (Hindi Dubbed)",
+  "id": "spider-man-brand-new-day-extended-cut-2026-hindi-dubbed",
+  "title": "Spider-Man: Brand New Day - Extended Cut (2026) (Hindi Dubbed)",
   "kind": "Movie",
   "genres": ["Action", "Adventure", "Sci-Fi"],
   "year": 2026,
@@ -14983,7 +14983,7 @@
       "episodes": [
         {
           "episodeNumber": 1,
-          "title": "Spider-Man: Brand New Day - Extended Cut (Hindi Dubbed)",
+          "title": "Spider-Man: Brand New Day - Extended Cut (2026) (Hindi Dubbed)",
           "duration": "2h 30m",
           "thumbnail": "https://zamanturkmenistan.com.tm/wp-content/uploads/2026/07/spiderman.jpg",
           "streams": [
@@ -14991,6 +14991,51 @@
               "serverName": "Fast",
               "type": "iframe",
               "url": "https://player.abyssplayer.com/HCfSZ5RS1"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "godzilla-x-kong-the-new-empire-2024-hindi-dubbed",
+  "title": "Godzilla x Kong: The New Empire (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Sci-Fi"],
+  "year": 2024,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/821d889bc57746a738aebf496d79ad41a260ab2450a7aea4f39d2ce863099249.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zkDl2UQvBLN8WOCjRsaeXfrchN9h7cZuMZEOKUe5LtNCKJenb1Dw5YYa&s=10",
+  "description": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within the Hollow Earth, challenging their very existence—and our own.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Godzilla x Kong: The New Empire (Hindi Dubbed)",
+          "duration": "1h 55m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zkDl2UQvBLN8WOCjRsaeXfrchN9h7cZuMZEOKUe5LtNCKJenb1Dw5YYa&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/dARsaipsd"
             }
           ],
           "subtitles": [
