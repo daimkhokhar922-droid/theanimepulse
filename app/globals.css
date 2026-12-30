@@ -4316,7 +4316,7 @@ body.modal-open {
   color: #f3d57e;
 }
 
-.home-shell .hero-content>p {
+.home-shell .hero-content > p {
   max-width: 480px;
   margin: 12px 0 19px;
   color: #c3c0b9;
@@ -4324,12 +4324,12 @@ body.modal-open {
   line-height: 1.7;
 }
 
-.home-shell .hero-content>.hero-genres {
+.home-shell .hero-content > .hero-genres {
   color: #e3d9b9;
   font-size: 11px;
 }
 
-.home-shell .hero-content>.hero-genres i {
+.home-shell .hero-content > .hero-genres i {
   width: 4px;
   height: 4px;
   border-radius: 50%;
@@ -4794,13 +4794,13 @@ body.modal-open {
     font-size: 10px;
   }
 
-  .home-shell .hero-content>p {
+  .home-shell .hero-content > p {
     margin: 9px 0 14px;
     font-size: 10px;
     line-height: 1.55;
   }
 
-  .home-shell .hero-content>.hero-genres {
+  .home-shell .hero-content > .hero-genres {
     font-size: 9px;
   }
 
@@ -4887,7 +4887,6 @@ body.modal-open {
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   .club-sidebar-link,
   .club-sidebar-link span,
   .home-shell .card-art,
@@ -4947,4 +4946,55 @@ body.modal-open {
 
 .drawer-episode.is-current::before {
   background: #d6ad45;
+}
+
+
+/* Static catalog score */
+.show-score {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  color: #f5c518;
+  font-size: 12px;
+  font-weight: 750;
+  line-height: 1.2;
+  white-space: nowrap;
+  vertical-align: middle;
+  font-variant-numeric: tabular-nums;
+}
+
+.show-score--compact {
+  font-size: 11px;
+}
+
+.show-score--unavailable {
+  color: #a9a9a9;
+}
+
+.show-card-rating-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.show-card-rating-row p {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.show-card-rating-row .show-score {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 520px) {
+  .show-card-rating-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
 }

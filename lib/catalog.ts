@@ -50,7 +50,6 @@ interface UploadedShow {
   status?: ShowStatus | string;
   featured?: boolean;
   subtitles?: string[];
-  tmdbUrl?: string;
 }
 
 export interface WatchRouteEntry {
@@ -243,13 +242,12 @@ function toShow(upload: UploadedShow): Show {
       upload.language ?? (/hindi dubbed/i.test(upload.title) ? "Hindi Dubbed" : "Original audio"),
     year,
     rating: upload.rating,
-    score: normalizeScore(upload.score),
+    score: normalizeScore(upload.score) ?? "N/A",
     genres: upload.genres ?? (upload.genre ? [upload.genre] : []),
     bannerImage: upload.bannerImage ?? upload.backdrop ?? upload.Backdrop ?? posterImage,
     posterImage,
     description: upload.description,
     seasons: normalizedSeasons,
-    tmdbUrl: upload.tmdbUrl,
     status: normalizeStatus(upload.status),
     featured: Boolean(upload.featured),
     subtitles: resolvedSubtitles,

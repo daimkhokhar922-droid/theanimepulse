@@ -24,7 +24,7 @@
     line-height: 1.06;
   }
 
-  .hero-banner.is-long-title .hero-content>p:not(.hero-genres) {
+  .hero-banner.is-long-title .hero-content > p:not(.hero-genres) {
     margin: 8px 0 12px;
     font-size: 10px;
     line-height: 1.45;

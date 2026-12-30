@@ -13,8 +13,9 @@ import {
   VolumeX,
 } from "lucide-react";
 import Link from "next/link";
+import ShowScore from "@/components/ShowScore";
 import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useRef, useState, type SyntheticEvent } from "react";
+import { useEffect, useRef, useState, type SyntheticEvent } from "react";
 import type { Episode, Show } from "@/types/show";
 
 type EpisodeWithNumber = Episode & { number?: number };
@@ -123,7 +124,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
         : [],
     ) ?? [];
 
-  const sendAnalyticsPing = useCallback((countView: boolean) => {
+  const sendAnalyticsPing = (countView: boolean) => {
     try {
       const sessionId = getOrCreateSessionId();
       void fetch("/api/analytics/view", {
@@ -141,7 +142,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     } catch {
       return;
     }
-  }, [show.slug, show.title, show.type]);
+  };
 
   useEffect(() => {
     viewCountedForEpisode.current = false;
@@ -162,7 +163,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     }, 30000);
 
     return () => window.clearInterval(heartbeat);
-  }, [isIframe, stream?.url, seasonNumber, currentEpNum, sendAnalyticsPing]);
+  }, [isIframe, stream?.url, show.slug, show.title, show.type, seasonNumber, currentEpNum]);
 
   useEffect(() => {
     if (isIframe || !isPlaying) return;
@@ -172,7 +173,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
     }, 30000);
 
     return () => window.clearInterval(heartbeat);
-  }, [isIframe, isPlaying, sendAnalyticsPing]);
+  }, [isIframe, isPlaying, show.slug, show.title, show.type]);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -892,12 +893,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
             <div>
               <span className="row-eyebrow">
                 {show.language} <i /> {show.rating}
-                {show.score ? (
-                  <>
-                    {" "}
-                    <i /> <span style={{ color: "#fbbf24", fontWeight: 700 }}>★ {show.score}</span>
-                  </>
-                ) : null}{" "}
+                <i /> <ShowScore compact score={show.score} />{" "}
                 <i /> HD
               </span>
               <h1>{show.title}</h1>
@@ -919,8 +915,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
               <span>Switch</span>
             </div>
             <p>
-              {stream?.type ? `${stream.type.toUpperCase()} Stream` : "Standard Stream"} · {show.rating}
-              {show.score ? ` · ★ ${show.score}` : ""}
+              {stream?.type ? `${stream.type.toUpperCase()} Stream` : "Standard Stream"} · {show.rating} · <ShowScore compact score={show.score} />
             </p>
           </div>
 

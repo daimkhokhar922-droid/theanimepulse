@@ -2,7 +2,7 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-The catalog starts empty and does not load sample titles or discover content from TMDB. There is currently no upload interface; content must be connected to the catalog source before it can appear in the app.
+The catalog is stored locally in `data/shows.json`. Add and manage titles from the `/admin` upload page.
 
 First, run the development server:
 
@@ -32,9 +32,9 @@ Title details include anonymous 1-5 star ratings and reviews. Each browser ID ca
 
 The reviews table and RPC functions are included in [`supabase/schema.sql`](supabase/schema.sql). Apply the updated schema to the Supabase project and configure `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` before reviews can be loaded or submitted. Review text is limited to 500 characters.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Title Scores
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Each title has a static `score` string in `data/shows.json`, for example `"score": "8.9/10"`. Scores are displayed from the local catalog; the site does not request ratings from an external ratings API. Use `N/A` when a score is unavailable.
 
 ## Learn More
 
@@ -53,7 +53,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Content Upload
 
-Open `/admin` to add Movies, Series, Anime, or K-Dramas to `data/shows.json`. Movies are stored as a one-episode title and appear in the Movies row automatically.
+Open `/admin` to add Movies, Series, Anime, or K-Dramas to `data/shows.json`. Enter a score such as `8.9/10` or leave it blank to store `N/A`. Movies are stored as a one-episode title and appear in the Movies row automatically.
 
 Set `ADMIN_UPLOAD_TOKEN` in `.env.local` to protect uploads, then enter the same token in the admin form:
 

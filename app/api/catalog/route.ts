@@ -9,6 +9,7 @@ interface CatalogUpload {
   kind: "Movie" | "Series" | "Anime" | "K-Drama" | "Cartoons";
   year: number;
   rating: string;
+  score?: string;
   language: string;
   genre: string;
   description: string;
@@ -51,6 +52,7 @@ export async function POST(request: Request) {
       kind: getValue("kind") as CatalogUpload["kind"],
       year: Number(getValue("year")),
       rating: getValue("rating"),
+      score: getValue("score"),
       language: getValue("language"),
       genre: getValue("genre"),
       description: getValue("description"),
@@ -84,6 +86,7 @@ export async function POST(request: Request) {
   if (required.some((value) => value === undefined || value === null || String(value).trim() === "")) {
     return NextResponse.json({ error: "Title, year, poster, and stream URL are required." }, { status: 400 });
   }
+
 
   if (body.streamType !== "mp4" && body.streamType !== "hls") {
     return NextResponse.json({ error: "Invalid stream type." }, { status: 400 });
@@ -149,6 +152,7 @@ export async function POST(request: Request) {
     genres: body.genre?.split(",").map((item) => item.trim()).filter(Boolean) ?? [],
     year: Number(body.year),
     rating: body.rating?.trim() || "NR",
+    score: body.score?.trim() || "N/A",
     language: body.language?.trim() || "Original audio",
     description: body.description?.trim() || "No description is available yet.",
     seasons: isMovie

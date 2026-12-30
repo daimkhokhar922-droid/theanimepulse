@@ -42,13 +42,12 @@ export interface Show {
   language: string;
   year: number;
   rating: string;
-  score?: string;
+  score: string;
   genres: string[];
   bannerImage: string;
   posterImage: string;
   description: string;
   seasons: Season[];
-  tmdbUrl?: string;
   status?: ShowStatus;
   featured?: boolean;
   subtitles?: string[];

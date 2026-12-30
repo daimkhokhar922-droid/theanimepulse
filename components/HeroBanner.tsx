@@ -2,6 +2,7 @@
 
 import { Info, Play } from "lucide-react";
 import Link from "next/link";
+import ShowScore from "@/components/ShowScore";
 import { useEffect, useMemo, useState } from "react";
 import type { Show } from "@/types/show";
 
@@ -142,6 +143,7 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
         <h1>{show.title}</h1>
         <div className="hero-meta">
           <span className="meta-rating">{show.rating}</span>
+          <ShowScore score={show.score} />
           {show.year > 0 ? <span>{show.year}</span> : null}
           <span>{show.language}</span>
         </div>

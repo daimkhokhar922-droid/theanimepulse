@@ -2,6 +2,7 @@
 
 import { ArrowLeft, Bookmark, Check, Play } from "lucide-react";
 import Link from "next/link";
+import ShowScore from "@/components/ShowScore";
 import { useState } from "react";
 import type { Show } from "@/types/show";
 
@@ -52,6 +53,7 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
               <span className="match-score">98% Match</span>
               <span>{show.year}</span>
               <span className="meta-rating">{show.rating}</span>
+              <ShowScore score={show.score} />
               <span>{show.language}</span>
               <span>{episodeCount} episodes</span>
             </div>
@@ -81,6 +83,7 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
             <div><dt>Released</dt><dd>{show.year}</dd></div>
             <div><dt>Audio</dt><dd>{show.language}</dd></div>
             <div><dt>Episodes</dt><dd>{episodeCount}</dd></div>
+            <div><dt>Score</dt><dd><ShowScore score={show.score} /></dd></div>
           </dl>
         </aside>
 

@@ -2,6 +2,7 @@
 
 import { Check, Info, Play, Plus } from "lucide-react";
 import Link from "next/link";
+import ShowScore from "@/components/ShowScore";
 import type { Show } from "@/types/show";
 
 interface ShowCardProps {
@@ -116,7 +117,10 @@ export default function ShowCard({
         >
           {show.title}
         </button>
-        <p>{show.genres.join(" · ") || stampLabel}</p>
+        <div className="show-card-rating-row">
+          <p>{show.genres.join(" · ") || stampLabel}</p>
+          <ShowScore compact score={show.score} />
+        </div>
       </div>
     </article>
   );

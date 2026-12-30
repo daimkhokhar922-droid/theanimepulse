@@ -58,6 +58,8 @@ export default function AdminPage() {
             <label><span>Rating</span><input name="rating" placeholder="PG-13" /></label>
             <label><span>Duration</span><input name="duration" placeholder="2h 10m / 45m" /></label>
           </div>
+          <label><span>Score</span><input name="score" placeholder="8.9/10" /></label>
+          <small className="admin-help-text">Enter the score in the format 8.9/10. Leave blank when unavailable.</small>
           <label><span>Language</span><input name="language" defaultValue="Hindi Dubbed" /></label>
           <label><span>Genres</span><input name="genre" placeholder="Action, Drama, Thriller" /></label>
           <label><span>Description</span><textarea name="description" placeholder="Short synopsis" rows={4} /></label>

@@ -1,7 +1,8 @@
 "use client";
 
-import { Check, ExternalLink, Play, Plus, Send, Star, ThumbsUp, X } from "lucide-react";
+import { Check, Play, Plus, Send, Star, ThumbsUp, X } from "lucide-react";
 import Link from "next/link";
+import ShowScore from "@/components/ShowScore";
 import { useEffect, useState, type FormEvent } from "react";
 import type { Show } from "@/types/show";
 
@@ -169,10 +170,9 @@ export default function ShowModal({ show, saved, onClose, onToggleSaved }: ShowM
           <div className="modal-summary">
             <div className="modal-actions">
               {playable && <Link className="button button-primary" href={`/watch/${show.slug}?season=1&episode=1`} onClick={onClose}><Play fill="currentColor" size={17} /> Play</Link>}
-              {show.tmdbUrl && <a className="button button-glass" href={show.tmdbUrl} rel="noreferrer" target="_blank"><ExternalLink size={17} /> TMDB details</a>}
               <button aria-label={saved ? "Remove from My List" : "Add to My List"} className={`round-action ${saved ? "is-saved" : ""}`} onClick={() => onToggleSaved(show)} type="button">{saved ? <Check size={19} /> : <Plus size={19} />}</button>
             </div>
-            <div className="modal-meta"><span>{show.year}</span><span className="meta-rating">{show.rating}</span><span>HD</span></div>
+            <div className="modal-meta"><span>{show.year}</span><span className="meta-rating">{show.rating}</span><ShowScore score={show.score} /><span>HD</span></div>
             <p>{show.description}</p>
             <div className="genre-line"><span>Genres:</span> {show.genres.join(", ")}</div>
             <div className="genre-line"><span>Audio:</span> {show.language} <i /> English Original</div>
