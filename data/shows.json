@@ -14874,5 +14874,95 @@
       ]
     }
   ]
+},
+{
+  "id": "the-hunger-games-sunrise-on-the-reaping-2026-english",
+  "title": "The Hunger Games: Sunrise on the Reaping (English)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Sci-Fi", "Thriller"],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "English",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/e2e86fecf4be95b11b817baf43ee9500bc1014544ed9279663039f9689c71061.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/5e8afa9b517fc4a86c613b9d1185649f4fd35c7f687d53d0fd8554055bad96f2.jpg",
+  "description": "Set twenty-four years before the events of The Hunger Games, this prequel begins on the morning of the reaping for the 50th Hunger Games—the Second Quarter Quell—where a young Haymitch Abernathy must fight to survive an arena twice as deadly.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Hunger Games: Sunrise on the Reaping (English)",
+          "duration": "2h 20m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/5e8afa9b517fc4a86c613b9d1185649f4fd35c7f687d53d0fd8554055bad96f2.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/joex9XEnF"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "captain-america-the-first-avenger-2011-hindi-dubbed",
+  "title": "Captain America: The First Avenger (Hindi Dubbed)",
+  "kind": "Movie",
+  "genres": ["Action", "Adventure", "Sci-Fi"],
+  "year": 2011,
+  "rating": "U/A 13+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzUyM2YyY2MtNzNlMS00MWU5LTgxNjAtNzZlNmI2NjU2NDZlXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://spoilertown.com/wp-content/uploads/2025/06/captain-america-the-first-avenger-2011.webp",
+  "description": "During World War II, frail Steve Rogers volunteers for a top-secret military experiment that transforms him into Captain America, the super-soldier tasked with stopping the villainous Red Skull and the Hydra organization.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Captain America: The First Avenger (Hindi Dubbed)",
+          "duration": "2h 04m",
+          "thumbnail": "https://spoilertown.com/wp-content/uploads/2025/06/captain-america-the-first-avenger-2011.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/m_OK6eWst"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ]
