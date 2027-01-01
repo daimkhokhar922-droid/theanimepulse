@@ -17077,6 +17077,552 @@
   "score": "4.9/10"
 },
 {
+  "id": "the-lorax-2012",
+  "slug": "the-lorax-2012",
+  "title": "The Lorax",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+  ],
+  "year": 2012,
+  "rating": "PG",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTU1MTAwMjk1NF5BMl5BanBnXkFtZTcwMDI5NDc4Ng@@._V1_.jpg",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZS-V8Embo02AKEkUJJ_x-MaIbo8ezOPi7oSNOk95ELAhaBAXTfkTDb8mM&s=10",
+  "description": "A 12-year-old boy searches for the one thing that will enable him to win the affection of the girl of his dreams, leading him to discover the story of the Lorax, a grumpy yet charming creature who fights to protect a world in crisis.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Lorax (2012)",
+          "duration": "1h 26m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZS-V8Embo02AKEkUJJ_x-MaIbo8ezOPi7oSNOk95ELAhaBAXTfkTDb8mM&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/FksUaaks5"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.4/10"
+},
+{
+  "id": "coco-2017",
+  "slug": "coco-2017",
+  "title": "Coco",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy",
+    "Music"
+  ],
+  "year": 2017,
+  "rating": "PG",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtX1aQBvchlF79yE9YhqI4RuToORu7zZmXAjr6D3CN73K1SIgkce8R_j4&s=10",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe2O8EZLgcfkRSalWh16CLyELEvhZLKZ5FXYDs53eaKbMbwhswh91gwcKU&s=10",
+  "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer, and uncover the real story behind his family's history.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Coco (2017)",
+          "duration": "1h 45m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe2O8EZLgcfkRSalWh16CLyELEvhZLKZ5FXYDs53eaKbMbwhswh91gwcKU&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/46keDObcL"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "8.4/10"
+},
+{
+  "id": "hotel-transylvania-2-2015",
+  "slug": "hotel-transylvania-2-2015",
+  "title": "Hotel Transylvania 2",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+  ],
+  "year": 2015,
+  "rating": "PG",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhRZHvvz4wgBcQYiX_2T2-1Si-HqtdQhFmeCx28Qnuow&s=10",
+  "Backdrop": "https://i.ytimg.com/vi/IyUMqwhb-WQ/maxresdefault.jpg",
+  "description": "Dracula and his friends try to bring out the monster in his half-human, half-vampire grandson Dennis in order to keep him from leaving the hotel.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Hotel Transylvania 2 (2015)",
+          "duration": "1h 29m",
+          "thumbnail": "https://i.ytimg.com/vi/IyUMqwhb-WQ/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/fD3F9caPjK"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.6/10"
+},
+{
+  "id": "hercules-2014",
+  "slug": "hercules-2014",
+  "title": "Hercules",
+  "kind": "Movie",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+  ],
+  "year": 2014,
+  "rating": "PG-13",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/b14fd360de13358408c8a3bde8b27032670115762cdc192293e44bd36bb5953d.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/9a4aed6d66922c870c01f184e31e65af6821548a339e0892bf37ff58c4e1e02e.jpg",
+  "description": "Having endured his legendary twelve labors, Hercules, the Greek demigod, has his fame as a sword-for-hire tested when the King of Thrace and his daughter seek his aid in defeating a tyrannical warlord.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Hercules (2014)",
+          "duration": "1h 38m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/9a4aed6d66922c870c01f184e31e65af6821548a339e0892bf37ff58c4e1e02e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/2Es7rIPZS"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.0/10"
+},
+{
+  "id": "astro-boy-2009",
+  "slug": "astro-boy-2009",
+  "title": "Astro Boy",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Sci-Fi",
+    "Family"
+  ],
+  "year": 2009,
+  "rating": "PG",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTI5NTEwNTcxMl5BMl5BanBnXkFtZTcwMDEyMTE4Mg@@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKhUZXLCoa10Y-b8lDGOq4RtYOVrzPoIT0si2Gs0KDDqoDwsDH_ZLbEfpnx2UhvY-MQI1XFM-puP92P6lr9HHOjtzdUrXmvH3EXbr0n4k1lFd4CL93v6Dir2vlBhXAg8dT0zh5xmNscTiv/s1600/astro_boy_the_movie_characters_by_truehero10-d491r3e.jpg",
+  "description": "In futuristic Metro City, a grieving scientist builds a powerful robot replica of his late son. Equipped with extraordinary abilities, the young android embarks on a journey of self-discovery to find acceptance and save the city from a dangerous threat.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Astro Boy (2009)",
+          "duration": "1h 34m",
+          "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKhUZXLCoa10Y-b8lDGOq4RtYOVrzPoIT0si2Gs0KDDqoDwsDH_ZLbEfpnx2UhvY-MQI1XFM-puP92P6lr9HHOjtzdUrXmvH3EXbr0n4k1lFd4CL93v6Dir2vlBhXAg8dT0zh5xmNscTiv/s1600/astro_boy_the_movie_characters_by_truehero10-d491r3e.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/OFe01RPld"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.3/10"
+},
+{
+  "id": "tom-and-jerry-spy-quest-2015",
+  "slug": "tom-and-jerry-spy-quest-2015",
+  "title": "Tom and Jerry: Spy Quest",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Family"
+  ],
+  "year": 2015,
+  "rating": "TV-Y7",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREXk6atLiH0kjROZ9UtVzr_1L5aHEIBdk5CPjSO6O3Tw&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/2161b20cc73a521292417fdeff063fe8d17efc1091b6fe923df652c641df7cbd.jpg",
+  "description": "Tom and Jerry team up with Jonny Quest, Hadji, and Bandit when Dr. Zin sends an army of evil robot cats to steal Dr. Benton Quest's latest invention, forcing the unlikely allies into a globe-trotting spy adventure.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Tom and Jerry: Spy Quest (2015)",
+          "duration": "1h 13m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2161b20cc73a521292417fdeff063fe8d17efc1091b6fe923df652c641df7cbd.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/3DEOw5eQD"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.2/10"
+},
+{
+  "id": "tom-and-jerry-meet-sherlock-holmes-2010",
+  "slug": "tom-and-jerry-meet-sherlock-holmes-2010",
+  "title": "Tom and Jerry Meet Sherlock Holmes",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Mystery"
+  ],
+  "year": 2010,
+  "rating": "TV-Y7",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBJOGdhau5tEpWIW1op9Vq3aXNyZA39HYDA9rQ-_0P1A&s=10",
+  "Backdrop": "https://pic.bstarstatic.com/ugc/a05e3b099f482c446cd82294bf804ef9.jpg",
+  "description": "In Victorian London, when a series of jewel heists frame a young singer named Red, Tom and Jerry must put their rivalry aside to help the legendary detective Sherlock Holmes and Dr. Watson catch the true mastermind.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Tom and Jerry Meet Sherlock Holmes (2010)",
+          "duration": "50m",
+          "thumbnail": "https://pic.bstarstatic.com/ugc/a05e3b099f482c446cd82294bf804ef9.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/zgDpAL1mC"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.5/10"
+},
+{
+  "id": "incredibles-2-2018",
+  "slug": "incredibles-2-2018",
+  "title": "Incredibles 2",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Sci-Fi"
+  ],
+  "year": 2018,
+  "rating": "PG",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images/R8nS5a1m6axp06RSoesfNwJzdr101Sy62azEVNQMh-eBvtfhewg_l95Go_&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/3f5eca651a45e244767731d78878503c8a54b45bf33953b415cb2c32b334d132.jpg",
+  "description": "While Helen is called on to lead a campaign to bring Supers back, Bob navigates the day-to-day heroics of normal life at home with Violet, Dash, and baby Jack-Jack—whose superpowers are about to be discovered. When a new villain hatches a brilliant and dangerous plot, the family and Frozone must find a way to work together again.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Incredibles 2 (2018)",
+          "duration": "1h 58m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/3f5eca651a45e244767731d78878503c8a54b45bf33953b415cb2c32b334d132.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/OehMik_x-"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.5/10"
+},
+{
+  "id": "tarzan-ii-2005",
+  "slug": "tarzan-ii-2005",
+  "title": "Tarzan II",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+  ],
+  "year": 2005,
+  "rating": "G",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYmM0MzQzY2ItM2UxOC00ZmMwLWIwNTYtNDc5MGEzYmNjYWU4XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/06fa4ae216542c5f47d9d27deabf44c1cd303d6d6b844f55b21e4db96a4d91e3.jpg",
+  "description": "Before he became King of the Jungle, a young Tarzan struggles to find his place among his gorilla family and runs away, leading to an adventure where he meets the legendary Zugor and discovers who he truly is.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Tarzan II (2005)",
+          "duration": "1h 12m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/06fa4ae216542c5f47d9d27deabf44c1cd303d6d6b844f55b21e4db96a4d91e3.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/862nctYjdj"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "5.7/10"
+},
+{
+  "id": "the-lion-king-1994",
+  "slug": "the-lion-king-1994",
+  "title": "The Lion King",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Drama",
+    "Family",
+    "Musical"
+  ],
+  "year": 1994,
+  "rating": "G",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/d576056a0406c25718f089dab79068f67347f429b998a5386e99d4df3eb41dc3._UR2000,3000_.png",
+  "Backdrop": "https://static.wixstatic.com/media/0f90a7_e262ce3c6c704aecb2c84387ee17e189~mv2.webp",
+  "description": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself. Years later, Simba must return to the Pride Lands to confront his past and reclaim his rightful place as king.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Lion King (1994)",
+          "duration": "1h 28m",
+          "thumbnail": "https://static.wixstatic.com/media/0f90a7_e262ce3c6c704aecb2c84387ee17e189~mv2.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/75eRog0YY"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "8.5/10"
+},
+{
   "id": "kill-me-heal-me-s01",
   "slug": "kill-me-heal-me-s01",
   "title": "Kill Me, Heal Me S01",
