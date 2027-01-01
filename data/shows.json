@@ -16502,5 +16502,578 @@
   "imdbRating": null,
   "imdbId": null,
   "score": "7.6/10"
+},
+{
+  "id": "kaal-chakra-paap-ka-bandhan-season-1",
+  "slug": "kaal-chakra-paap-ka-bandhan-season-1",
+  "title": "Kaal Chakra: Paap Ka Bandhan S01",
+  "kind": "Series",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdjh0FQX8Nt-gZqAfsAnszTn4DMxrvU8yfbUlYG0Lh1q5P1Gwlyck8HGRp&s=10",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3Jw2NypR_JP-qpv9jAYkxjxuFzl3OxGQtkN_r91_4XqXlqCwx9z4AUBU&s=10",
+  "description": "Series description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "40m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3Jw2NypR_JP-qpv9jAYkxjxuFzl3OxGQtkN_r91_4XqXlqCwx9z4AUBU&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/mStlxCD0q"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "42m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3Jw2NypR_JP-qpv9jAYkxjxuFzl3OxGQtkN_r91_4XqXlqCwx9z4AUBU&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/T3XCOL5TfW"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "41m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3Jw2NypR_JP-qpv9jAYkxjxuFzl3OxGQtkN_r91_4XqXlqCwx9z4AUBU&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/zb-iVJlNj"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "43m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3Jw2NypR_JP-qpv9jAYkxjxuFzl3OxGQtkN_r91_4XqXlqCwx9z4AUBU&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/uR88d44cD"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "44m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL3Jw2NypR_JP-qpv9jAYkxjxuFzl3OxGQtkN_r91_4XqXlqCwx9z4AUBU&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/weP-e460P"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.3/10"
+},
+{
+  "id": "police-complaint-2026",
+  "slug": "police-complaint-2026",
+  "title": "Police Complaint",
+  "kind": "Movie",
+  "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+  ],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzIxZTY4OTUtOGNjMi00NGI5LTllMjItYWEyMjI5MTQxNTk0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://cdn.district.in/movies-assets/images/cinema/Police-Complaint.-cover-19d1ea90-6000-11f1-ab00-3f318d2b89a4.jpg",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Police Complaint (2026)",
+          "duration": "2h 00m",
+          "thumbnail": "https://cdn.district.in/movies-assets/images/cinema/Police-Complaint.-cover-19d1ea90-6000-11f1-ab00-3f318d2b89a4.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/_56W-4p2X"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.8/10"
+},
+{
+  "id": "modern-missamma-2026",
+  "slug": "modern-missamma-2026",
+  "title": "Modern Missamma",
+  "kind": "Movie",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "year": 2026,
+  "rating": "U/A 13+",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/S/pv-target-images/10af31a92f8a7a21c380ccbaba0bdbe7b7b055709c8839e98a638472c5875145.jpg",
+  "Backdrop": "https://cdn.district.in/movies-assets/images/cinema/modern-f6603320-e80b-11f1-8330-bd48ed4a1076.jpg",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Modern Missamma (2026)",
+          "duration": "2h 00m",
+          "thumbnail": "https://cdn.district.in/movies-assets/images/cinema/modern-f6603320-e80b-11f1-8330-bd48ed4a1076.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/OLHokXFLb"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.6/10"
+},
+{
+  "id": "holy-father-2026",
+  "slug": "holy-father-2026",
+  "title": "Holy Father",
+  "kind": "Movie",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTAzZjgxNzUtZGUwYi00MGRjLWJjNGItODAyNDdmYWExNDE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://holyfathermovie.com/wp-content/themes/holy-father-theme/assets/img/og-holy-father.jpg",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Holy Father (2026)",
+          "duration": "2h 00m",
+          "thumbnail": "https://holyfathermovie.com/wp-content/themes/holy-father-theme/assets/img/og-holy-father.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/bTcpk4F49B"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.4/10"
+},
+{
+  "id": "phule-2025",
+  "slug": "phule-2025",
+  "title": "Phule",
+  "kind": "Movie",
+  "genres": [
+    "Biography",
+    "Drama",
+    "History"
+  ],
+  "year": 2025,
+  "rating": "U/A 13+",
+  "language": "Hindi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BY2YyMDI4ZTQtMThjNi00MTEzLWI5NWYtMDZiMTBkOGQ5MjczXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://img.nowrunning.com/content/movie/2025/phule-30776/bg_phule.jpg",
+  "description": "A biographical drama chronicling the inspiring lives and groundbreaking social reforms of Mahatma Jyotirao Phule and Savitribai Phule in 19th-century India as they fought for education and equality.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Phule (2025)",
+          "duration": "2h 15m",
+          "thumbnail": "https://img.nowrunning.com/content/movie/2025/phule-30776/bg_phule.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/lhAsvOyoT"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.8/10"
+},
+{
+  "id": "ramam-raghavam-2025",
+  "slug": "ramam-raghavam-2025",
+  "title": "Ramam Raghavam",
+  "kind": "Movie",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "year": 2025,
+  "rating": "U/A 13+",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzIxYTE1MzctNTgxZS00MDg0LThlYjAtNGQ2NWZjYWU4YWMwXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BYzIxYTE1MzctNTgxZS00MDg0LThlYjAtNGQ2NWZjYWU4YWMwXkEyXkFqcGc@._V1_.jpg",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Ramam Raghavam (2025)",
+          "duration": "2h 00m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BYzIxYTE1MzctNTgxZS00MDg0LThlYjAtNGQ2NWZjYWU4YWMwXkEyXkFqcGc@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/JWLZLLJr-"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.1/10"
+},
+{
+  "id": "ebenezer-a-christmas-carol-2026",
+  "slug": "ebenezer-a-christmas-carol-2026",
+  "title": "Ebenezer: A Christmas Carol",
+  "kind": "Movie",
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Family"
+  ],
+  "year": 2026,
+  "rating": "PG",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/62140664-d667-4ace-9527-97773a9926bd.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+  "description": "A retelling of Charles Dickens' classic tale following the bitter and miserly Ebenezer Scrooge as he is visited on Christmas Eve by the ghosts of Christmas Past, Present, and Yet to Come, forcing him to confront his ways.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Ebenezer: A Christmas Carol (2026)",
+          "duration": "1h 45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/62140664-d667-4ace-9527-97773a9926bd.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/mxOuavuHg"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.2/10"
+},
+{
+  "id": "the-are-murders-s02",
+  "slug": "the-are-murders-s02",
+  "title": "The Åre Murders S02",
+  "kind": "Series",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjhiMTRkMGMtNzQ0NS00N2MxLWI1MzMtNTJjNjM1YjZhYTYxXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://resizing.flixster.com/BMqz1TCcFUrnD8JVfn0a-reAwDY=/375x210/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34897240_i_h10_aa.jpg",
+  "description": "In the snowy Swedish ski resort town of Åre, detectives Hanna Ahlander and Daniel Lindskog face a new chilling mystery that tests their resolve and uncovers dark secrets beneath the frozen surface.",
+  "seasons": [
+    {
+      "seasonNumber": 2,
+      "title": "Season 2",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "The Åre Murders S02 (Full)",
+          "duration": "3h 00m",
+          "thumbnail": "https://resizing.flixster.com/BMqz1TCcFUrnD8JVfn0a-reAwDY=/375x210/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34897240_i_h10_aa.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/cer8Mjt7Z"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.3/10"
+},
+{
+  "id": "sweatshop-2009",
+  "slug": "sweatshop-2009",
+  "title": "Sweatshop",
+  "kind": "Movie",
+  "genres": [
+    "Horror",
+    "Slasher"
+  ],
+  "year": 2009,
+  "rating": "R",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTk3NDk2OTk0Ml5BMl5BanBnXkFtZTcwNTY4OTY4MQ@@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/9890694184f150a959ce0f2f08e8796d81d193f29be311d61a298c3c35e7c0eb.jpg",
+  "description": "A group of partygoers break into an abandoned warehouse to throw an underground rave, only to realize they are trapped inside with a masked killer wielding a massive anvil-like hammer.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Sweatshop (2009)",
+          "duration": "1h 25m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/9890694184f150a959ce0f2f08e8796d81d193f29be311d61a298c3c35e7c0eb.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/HErYg8ll5"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "4.9/10"
 }
 ]
