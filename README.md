@@ -40,6 +40,31 @@ Account creation and sign-in use Supabase Auth. Enable the Email provider in the
 
 Each title has a static `score` string in `data/shows.json`, for example `"score": "8.9/10"`. Scores are displayed from the local catalog; the site does not request ratings from an external ratings API. Use `N/A` when a score is unavailable.
 
+## Google SEO and Search Console
+
+The project includes page-specific title metadata, catalog detail-page metadata, canonical URLs, structured data (including title breadcrumbs), an Open Graph image, `robots.txt`, and a sitemap containing public title pages and watch pages with valid HTTP/HTTPS stream URLs.
+
+Run the static SEO/catalog checks with:
+
+```bash
+npm run seo:check
+```
+
+For the deployment, verification, and sitemap-submission steps, follow [`SEO-SEARCH-CONSOLE-SETUP.md`](SEO-SEARCH-CONSOLE-SETUP.md).
+
+Before deploying, set `NEXT_PUBLIC_SITE_URL` in Vercel to the one exact production hostname you want Google to index (for example, your verified custom domain). The fallback is `https://theanimepulse.vercel.app`. Keep this value consistent with the domain configured in Vercel; do not use a Preview deployment URL.
+
+To connect Google Search Console:
+
+1. Add the production domain/property in [Google Search Console](https://search.google.com/search-console). A Domain property verified by DNS is generally suitable for the whole domain.
+2. If using URL-prefix HTML meta verification, add the token from Google as `GOOGLE_SITE_VERIFICATION` in Vercel Environment Variables. DNS verification does not need this variable.
+3. Deploy the site, open `https://YOUR-PRODUCTION-DOMAIN/sitemap.xml`, and confirm it loads.
+4. In Search Console, open **Sitemaps** and submit `sitemap.xml`.
+5. Use **URL Inspection** for the homepage and several `/title/...` pages to check crawlability and request indexing where appropriate.
+6. Monitor **Page indexing**, **Core Web Vitals**, and **Search results / Performance** reports. Fix any reported errors and improve pages with impressions but low click-through rates.
+
+Submitting a sitemap or requesting indexing does not guarantee indexing or a particular ranking. Search visibility also depends on useful, original, accurate page content, a good user experience, and whether the site complies with Google's policies. Add genuinely helpful, title-specific information and publish only content you have the right to make available.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

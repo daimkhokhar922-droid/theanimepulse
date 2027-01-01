@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import SiteFrame from "@/components/SiteFrame";
 
-export const metadata: Metadata = { title: "Terms of Service" };
+export const metadata: Metadata = {
+  title: "Terms of Service",
+  description: "Review the terms for browsing The Movies Club catalog and using its available playback features.",
+  alternates: { canonical: "/terms" },
+};
 
 export default function TermsPage() {
   return (

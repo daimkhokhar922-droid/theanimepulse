@@ -182,7 +182,17 @@ function normalizeStreams(rawStreams: UploadedStream[] = []): StreamSource[] {
     const normalizedType =
       typeof stream.type === "string" ? stream.type.trim().toLowerCase() : "";
 
-    if (!trimmedUrl || !ALLOWED_STREAM_TYPES.has(normalizedType)) {
+    // Reject placeholders and malformed/non-web URLs so unavailable episodes are
+    // not treated as playable or included in the public watch-page sitemap.
+    let isHttpUrl = false;
+    try {
+      const parsedUrl = new URL(trimmedUrl);
+      isHttpUrl = parsedUrl.protocol === "http:" || parsedUrl.protocol === "https:";
+    } catch {
+      isHttpUrl = false;
+    }
+
+    if (!isHttpUrl || !ALLOWED_STREAM_TYPES.has(normalizedType)) {
       return [];
     }
 

@@ -75,13 +75,9 @@ export default function ShowCard({
         ))}
       </div>
       <div className="show-card-copy">
-        <button
-          className="card-title"
-          onClick={() => onMoreInfo(show)}
-          type="button"
-        >
+        <Link className="card-title" href={`/title/${encodeURIComponent(show.slug)}`}>
           {show.title}
-        </button>
+        </Link>
         <div className="show-card-rating-row">
           <p>{stampLabel}{show.year ? ` · ${show.year}` : ""}</p>
           <ShowScore compact score={show.score} />

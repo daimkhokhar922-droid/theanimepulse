@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import HomePage from "@/components/HomePage";
-import { getHeroBackdrops, getWatchUrl, shows } from "@/lib/catalog";
+import { getHeroBackdrops, shows } from "@/lib/catalog";
+import { absoluteUrl, safeJsonLd, siteName, siteUrl } from "@/lib/site";
 import type { HomeCatalog } from "@/types/show";
 
-const siteUrl = "https://theanimepulse.vercel.app";
-const pageTitle = "Watch Anime, K-Dramas, Cartoons & Movies Online For Free";
+const pageTitle = "Movies, Anime, K-Dramas & Cartoons";
 const pageDescription =
-  "Stream anime, K-dramas, cartoons, and movies on The Movies Club. Browse trending titles, Hindi Dubbed releases, and series episodes in one place.";
+  "Explore movies, anime, K-dramas, and cartoons on The Movies Club. Discover trending titles, Hindi-dubbed collections, genres, and new releases.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -16,15 +16,17 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "/",
-    siteName: "The Movies Club",
+    url: siteUrl,
+    siteName,
     title: `${pageTitle} | The Movies Club`,
     description: pageDescription,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "The Movies Club" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${pageTitle} | The Movies Club`,
+    title: `${pageTitle} | ${siteName}`,
     description: pageDescription,
+    images: ["/opengraph-image"],
   },
 };
 
@@ -46,23 +48,30 @@ export default async function Home() {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": `${siteUrl}/#organization`,
+        name: siteName,
+        url: siteUrl,
+      },
+      {
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         url: siteUrl,
-        name: "The Movies Club",
+        name: siteName,
         description: pageDescription,
+        publisher: { "@id": `${siteUrl}/#organization` },
         inLanguage: "en",
       },
       {
         "@type": "ItemList",
         "@id": `${siteUrl}/#catalog`,
         name: "Featured Titles on The Movies Club",
-        numberOfItems: shows.length,
+        numberOfItems: Math.min(shows.length, 20),
         itemListElement: shows.slice(0, 20).map((show, index) => ({
           "@type": "ListItem",
           position: index + 1,
           name: show.title,
-          url: `${siteUrl}${getWatchUrl(show)}`,
+          url: absoluteUrl(`/title/${encodeURIComponent(show.slug)}`),
         })),
       },
     ],
@@ -72,7 +81,7 @@ export default async function Home() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(structuredData) }}
       />
       <HomePage catalog={catalog} backdrops={heroBackdrops} />
     </>

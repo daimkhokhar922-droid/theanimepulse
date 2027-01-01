@@ -5,6 +5,7 @@ import SiteFrame from "@/components/SiteFrame";
 export const metadata: Metadata = {
   title: "Help Center",
   description: "Help with browsing, saved titles, and playback on The Movies Club.",
+  alternates: { canonical: "/help" },
 };
 
 export default function HelpPage() {

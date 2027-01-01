@@ -1,18 +1,22 @@
 // app/layout.tsx
 import type { Metadata, Viewport } from "next";
 import PwaServiceWorker from "@/components/PwaServiceWorker";
+import { siteName, siteUrl } from "@/lib/site";
 import "./globals.css";
 import "./hero-responsive.css";
 import "./cinematic-theme.css";
 
-const siteUrl = "https://theanimepulse.vercel.app";
-const siteName = "The Movies Club";
 const defaultTitle = "The Movies Club | Movies, Anime, K-Dramas & Cartoons";
 const defaultDescription =
-  "Watch movies, anime, K-dramas, and cartoons online on The Movies Club. Discover trending series, Hindi Dubbed releases, and unforgettable stories.";
+  "Explore movies, anime, K-dramas, and cartoons on The Movies Club. Discover titles by genre, language, release year, and more.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  creator: siteName,
+  publisher: siteName,
+  verification: process.env.GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+    : undefined,
   title: {
     default: defaultTitle,
     template: `%s | ${siteName}`,
@@ -35,21 +39,20 @@ export const metadata: Metadata = {
     "cartoons online",
     "streaming website",
   ],
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     type: "website",
-    url: "/",
+    url: siteUrl,
     siteName,
     title: defaultTitle,
     description: defaultDescription,
     locale: "en_US",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "The Movies Club" }],
   },
   twitter: {
     card: "summary_large_image",
     title: defaultTitle,
     description: defaultDescription,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "The Movies Club" }],
   },
   robots: {
     index: true,

@@ -4,10 +4,15 @@ import { CalendarDays } from "lucide-react";
 import SiteFrame from "@/components/SiteFrame";
 import { shows } from "@/lib/catalog";
 
-export const metadata: Metadata = {
-  title: "Release Calendar",
-  description: "Upcoming titles and release years from the catalog.",
-};
+export function generateMetadata(): Metadata {
+  const hasUpcomingTitles = shows.some((show) => show.status === "Upcoming");
+  return {
+    title: "Release Calendar",
+    description: "Upcoming titles and release years from the catalog.",
+    alternates: { canonical: "/calendar" },
+    robots: { index: hasUpcomingTitles, follow: true, googleBot: { index: hasUpcomingTitles, follow: true } },
+  };
+}
 
 export default function CalendarPage() {
   const upcoming = shows

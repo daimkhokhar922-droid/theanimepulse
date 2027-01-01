@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seo:check": "node scripts/seo-audit.mjs"
   },
   "dependencies": {
     "@upstash/redis": "^1.41.1",

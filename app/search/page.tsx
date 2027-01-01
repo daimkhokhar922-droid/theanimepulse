@@ -6,6 +6,8 @@ import { shows } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Search",
   description: "Search and filter titles in The Movies Club catalog.",
+  alternates: { canonical: "/search" },
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
 };
 
 interface SearchPageProps {

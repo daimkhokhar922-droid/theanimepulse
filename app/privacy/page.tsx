@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import SiteFrame from "@/components/SiteFrame";
 
-export const metadata: Metadata = { title: "Privacy Policy" };
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description: "Read how The Movies Club handles browser-stored preferences, playback progress, analytics, and reviews.",
+  alternates: { canonical: "/privacy" },
+};
 
 export default function PrivacyPage() {
   return (

@@ -48,7 +48,7 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
       <section className="details-hero" style={{ backgroundImage: `url("${show.bannerImage}")` }}>
         <div className="details-hero-shade" />
         <div className="details-hero-inner">
-          <div className="details-poster" style={{ backgroundImage: `url("${show.posterImage}")` }} />
+          <div aria-label={`${show.title} poster`} className="details-poster" role="img" style={{ backgroundImage: `url("${show.posterImage}")` }} />
           <div className="details-main">
             <span className="details-kicker">{show.type === "kdrama" ? "K-DRAMA" : show.type.toUpperCase()} · {show.year || "RELEASE YEAR UNKNOWN"}</span>
             <h1>{show.title}</h1>

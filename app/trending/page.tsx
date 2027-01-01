@@ -6,6 +6,7 @@ import { shows } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Trending",
   description: "Browse titles in the catalog's current ordering.",
+  alternates: { canonical: "/trending" },
 };
 
 export default function TrendingPage() {

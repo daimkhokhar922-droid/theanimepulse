@@ -6,6 +6,8 @@ import { shows } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "My List",
   description: "Your saved titles on The Movies Club.",
+  alternates: { canonical: "/my-list" },
+  robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
 };
 
 export default function MyListPage() {

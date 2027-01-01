@@ -3,15 +3,13 @@ import { notFound } from "next/navigation";
 import RecommendedRow from "@/components/RecommendedRow";
 import SiteFrame from "@/components/SiteFrame";
 import VideoPlayer from "@/components/VideoPlayer";
+import { absoluteUrl, cleanMetaDescription, safeJsonLd, siteName } from "@/lib/site";
 import {
   getEpisode,
   getRecommendedShows,
   getShowBySlug,
   getWatchUrl,
 } from "@/lib/catalog";
-
-const siteUrl = "https://themoviesclub.vercel.app";
-const siteName = "The Movies Club";
 
 interface WatchPageProps {
   params: Promise<{ slug: string }>;
@@ -24,7 +22,7 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
   if (!show) {
     return {
       title: "Title Not Found",
-      robots: { index: false, follow: false },
+      robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
     };
   }
 
@@ -34,7 +32,7 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
   if (!episode) {
     return {
       title: "Episode Not Found",
-      robots: { index: false, follow: false },
+      robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
     };
   }
 
@@ -43,7 +41,7 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
     ? show.title
     : `${show.title} - S${seasonNumber}E${episodeNumber} (${episode.title})`;
   const title = `Watch ${episodeLabel} (${show.year}) ${show.language}`;
-  const description = `${show.description} Watch ${episodeLabel} in ${show.language} online on ${siteName}.`;
+  const description = cleanMetaDescription(`${show.description} Explore ${episodeLabel}, ${show.language}, on ${siteName}.`);
   const canonicalUrl = getWatchUrl(show, seasonNumber, episodeNumber);
   const shareImage = episode.thumbnail || show.bannerImage || show.posterImage;
   const hasStream = episode.streams.length > 0;
@@ -64,7 +62,7 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
     },
     openGraph: {
       type: "video.other",
-      url: canonicalUrl,
+      url: absoluteUrl(canonicalUrl),
       siteName,
       title: `${title} | ${siteName}`,
       description,
@@ -79,6 +77,7 @@ export async function generateMetadata({ params, searchParams }: WatchPageProps)
     robots: {
       index: hasStream,
       follow: true,
+      googleBot: { index: hasStream, follow: true, "max-image-preview": "large" },
     },
   };
 }
@@ -94,45 +93,66 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
   if (!episode) notFound();
 
   const isMovie = show.type === "movie";
-  const pageUrl = `${siteUrl}${getWatchUrl(show, seasonNumber, episodeNumber)}`;
+  const pagePath = getWatchUrl(show, seasonNumber, episodeNumber);
+  const pageUrl = absoluteUrl(pagePath);
   const mediaName = isMovie
     ? show.title
     : `${show.title} Season ${seasonNumber} Episode ${episodeNumber} - ${episode.title}`;
   const thumbnailUrl = episode.thumbnail || show.bannerImage || show.posterImage;
+  const episodeCount = show.seasons.reduce((total, season) => total + season.episodes.length, 0);
+  const isSeriesEpisode = !isMovie && episodeCount > 1;
   const recommendations = getRecommendedShows(show, 50);
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "VideoObject",
-        name: `${mediaName} (${show.language})`,
-        description: show.description,
-        thumbnailUrl: thumbnailUrl ? [thumbnailUrl] : undefined,
-        uploadDate: `${show.year}-01-01`,
-        inLanguage: show.language,
-        genre: show.genres,
-        url: pageUrl,
-        embedUrl: pageUrl,
-      },
-      {
-        "@type": isMovie ? "Movie" : "TVSeries",
-        name: show.title,
-        description: show.description,
-        genre: show.genres,
-        datePublished: String(show.year),
-        inLanguage: show.language,
-        image: show.bannerImage || show.posterImage || undefined,
-        url: `${siteUrl}${getWatchUrl(show)}`,
-      },
-    ],
+    "@type": "WebPage",
+    name: mediaName,
+    description: show.description,
+    url: pageUrl,
+    primaryImageOfPage: thumbnailUrl || undefined,
+    mainEntity: isMovie
+      ? {
+          "@type": "Movie",
+          name: show.title,
+          description: show.description,
+          image: show.bannerImage || show.posterImage || undefined,
+          genre: show.genres,
+          inLanguage: show.language,
+          url: absoluteUrl(`/title/${encodeURIComponent(show.slug)}`),
+        }
+      : isSeriesEpisode
+        ? {
+            "@type": "TVEpisode",
+            name: mediaName,
+            description: episode.description || show.description,
+            episodeNumber,
+            inLanguage: show.language,
+            partOfSeason: {
+              "@type": "TVSeason",
+              seasonNumber,
+              partOfSeries: { "@type": "TVSeries", name: show.title },
+            },
+            partOfSeries: {
+              "@type": "TVSeries",
+              name: show.title,
+              url: absoluteUrl(`/title/${encodeURIComponent(show.slug)}`),
+            },
+            thumbnailUrl: thumbnailUrl || undefined,
+          }
+        : {
+            "@type": "CreativeWork",
+            name: mediaName,
+            description: episode.description || show.description,
+            image: thumbnailUrl || undefined,
+            inLanguage: show.language,
+          },
   };
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(structuredData) }}
       />
       <SiteFrame className="watch-shell">
         <VideoPlayer initialEpisode={episodeNumber} initialSeason={seasonNumber} show={show} />
