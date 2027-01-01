@@ -48,7 +48,7 @@ export default async function Icon({
             height: "25%",
             display: "flex",
             alignItems: "center",
-            justifyContent: "space-evenly",
+            justifyContent: "space-around",
             overflow: "hidden",
             background: "#f5c518",
           }}
