@@ -17,16 +17,13 @@ export default function NativeBannerAd({ label = "SPONSORED" }: NativeBannerAdPr
     const slot = slotRef.current;
     if (!slot) return;
 
-    if (!document.getElementById(CONTAINER_ID)) {
-      const div = document.createElement("div");
-      div.id = CONTAINER_ID;
-      slot.appendChild(div);
-    }
+    const container = document.createElement("div");
+    container.id = CONTAINER_ID;
+    slot.replaceChildren(container);
 
-    const existingScript = document.querySelector(
-      `script[data-native-banner="${CONTAINER_ID}"]`,
-    );
-    if (existingScript) return;
+    document
+      .querySelectorAll(`script[data-native-banner="${CONTAINER_ID}"]`)
+      .forEach((existingScript) => existingScript.remove());
 
     const script = document.createElement("script");
     script.async = true;
@@ -35,6 +32,8 @@ export default function NativeBannerAd({ label = "SPONSORED" }: NativeBannerAdPr
     script.setAttribute("data-native-banner", CONTAINER_ID);
     script.src = SCRIPT_SRC;
     document.body.appendChild(script);
+
+    return () => script.remove();
   }, []);
 
   return (
