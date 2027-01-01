@@ -11,10 +11,11 @@ import {
   Sun,
   TrendingUp,
   CircleHelp,
+  MoreHorizontal,
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 const primaryLinks = [
   { label: "Home", href: "/", icon: Home },
@@ -28,6 +29,7 @@ const primaryLinks = [
 
 export default function ClubSidebar() {
   const pathname = usePathname();
+  const [moreOpen, setMoreOpen] = useState(false);
 
   useEffect(() => {
     try {
@@ -38,6 +40,15 @@ export default function ClubSidebar() {
       return;
     }
   }, []);
+
+  useEffect(() => {
+    if (!moreOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMoreOpen(false);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [moreOpen]);
 
   const setDisplayMode = (key: "data-low-light" | "data-high-contrast") => {
     const root = document.documentElement;
@@ -57,7 +68,7 @@ export default function ClubSidebar() {
           <Link
             aria-label={label}
             aria-current={pathname === href ? "page" : undefined}
-            className={`club-sidebar-link ${pathname === href ? "is-current" : ""}`}
+            className={`club-sidebar-link ${pathname === href ? "is-current" : ""} ${["Calendar", "Analytics", "Settings"].includes(label) ? "club-sidebar-more-item" : ""}`}
             href={href}
             key={label}
             title={label}
@@ -66,7 +77,29 @@ export default function ClubSidebar() {
             <span>{label}</span>
           </Link>
         ))}
+        <button
+          aria-expanded={moreOpen}
+          aria-haspopup="menu"
+          aria-label="More navigation options"
+          className={`club-sidebar-link club-sidebar-more-trigger ${moreOpen || ["/calendar", "/analytics", "/settings", "/help"].includes(pathname) ? "is-current" : ""}`}
+          onClick={() => setMoreOpen((open) => !open)}
+          type="button"
+        >
+          <MoreHorizontal aria-hidden="true" size={18} strokeWidth={1.9} />
+          <span>More</span>
+        </button>
       </nav>
+
+      {moreOpen && (
+        <div aria-label="More navigation" className="club-sidebar-more-menu" role="menu">
+          <Link href="/calendar" onClick={() => setMoreOpen(false)} role="menuitem">Calendar</Link>
+          <Link href="/analytics" onClick={() => setMoreOpen(false)} role="menuitem">Analytics</Link>
+          <Link href="/settings" onClick={() => setMoreOpen(false)} role="menuitem">Settings</Link>
+          <Link href="/help" onClick={() => setMoreOpen(false)} role="menuitem">Help center</Link>
+          <button onClick={() => { setDisplayMode("data-low-light"); setMoreOpen(false); }} role="menuitem" type="button">Toggle brightness</button>
+          <button onClick={() => { setDisplayMode("data-high-contrast"); setMoreOpen(false); }} role="menuitem" type="button">Toggle contrast</button>
+        </div>
+      )}
 
       <div className="club-sidebar-bottom">
         <button aria-label="Toggle reduced brightness" className="club-sidebar-link" onClick={() => setDisplayMode("data-low-light")} title="Toggle reduced brightness" type="button">

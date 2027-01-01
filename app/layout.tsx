@@ -1,5 +1,5 @@
 // app/layout.tsx
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import PwaServiceWorker from "@/components/PwaServiceWorker";
 import "./globals.css";
 import "./hero-responsive.css";
@@ -67,6 +67,11 @@ export const metadata: Metadata = {
     title: "The Movies Club",
     statusBarStyle: "black-translucent",
   },
+};
+
+export const viewport: Viewport = {
+  viewportFit: "cover",
+  themeColor: "#08090b",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
