@@ -22,7 +22,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 The “liked by viewers” percentage uses anonymous, per-browser viewer IDs. A viewer is counted as liking a title after actually playing at least 90% of an episode; the percentage is completed viewers divided by unique viewers who started an episode for that title. These IDs are not verified accounts: clearing browser storage or using another device creates another viewer, so the percentage is an estimate rather than a unique-person count.
 
-To enable persistent stats, create a Supabase project and run [`supabase/schema.sql`](supabase/schema.sql) in its SQL Editor. Copy `.env.example` to `.env.local`, then set `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` from the project settings. Keep the service-role key server-only; never expose it with a `NEXT_PUBLIC_` prefix. Set the same variables in the deployment environment.
+To enable persistent stats, create a Supabase project and run [`supabase/schema.sql`](supabase/schema.sql) in its SQL Editor. Copy `.env.example` to `.env.local`, then set `SUPABASE_URL`, `SUPABASE_ANON_KEY`, and `SUPABASE_SERVICE_ROLE_KEY` from the project settings. Keep both keys server-only; never expose them with a `NEXT_PUBLIC_` prefix. Set the same variables in the deployment environment.
 
 Stats remain unavailable until Supabase is configured. The app does not show a fabricated percentage when there is no rating data.
 
@@ -31,6 +31,10 @@ Stats remain unavailable until Supabase is configured. The app does not show a f
 Title details include anonymous 1-5 star ratings and reviews. Each browser ID can publish or update one review per title; the ten most recently updated reviews and the title-wide average are shown. Browser IDs are not verified accounts, so reviews should not be treated as verified-person feedback.
 
 The reviews table and RPC functions are included in [`supabase/schema.sql`](supabase/schema.sql). Apply the updated schema to the Supabase project and configure `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` before reviews can be loaded or submitted. Review text is limited to 500 characters.
+
+## User Accounts
+
+Account creation and sign-in use Supabase Auth. Enable the Email provider in the Supabase dashboard, set the project's Site URL and allowed redirect URLs for the deployed app, then configure `SUPABASE_URL` and `SUPABASE_ANON_KEY` in `.env.local` and the deployment environment. The app keeps Supabase access and refresh tokens in server-set, HttpOnly cookies. When email confirmation is enabled, users must confirm their address before signing in. The account feature manages identity; My List and watch progress remain stored in the current browser.
 
 ## Title Scores
 

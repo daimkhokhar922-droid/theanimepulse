@@ -1,0 +1,1 @@
+export const SMART_MOVIE_LINK = "https://asiafilm.org/4/d007a926df11f561b8c0191e626f9290";

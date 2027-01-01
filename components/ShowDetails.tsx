@@ -1,9 +1,10 @@
 "use client";
 
-import { ArrowLeft, Bookmark, Check, Play } from "lucide-react";
+import { Bookmark, Check, Play } from "lucide-react";
 import Link from "next/link";
 import ShowScore from "@/components/ShowScore";
-import { useState } from "react";
+import SiteFrame from "@/components/SiteFrame";
+import { useEffect, useState } from "react";
 import type { Show } from "@/types/show";
 
 interface ShowDetailsProps {
@@ -11,21 +12,27 @@ interface ShowDetailsProps {
 }
 
 export default function ShowDetails({ show }: ShowDetailsProps) {
-  const [savedIds, setSavedIds] = useState<string[]>(() => {
-    if (typeof window === "undefined") return [];
+  const [savedIds, setSavedIds] = useState<string[]>([]);
+
+  useEffect(() => {
     try {
       const saved = window.localStorage.getItem("tap-my-list");
-      return saved ? JSON.parse(saved) as string[] : [];
+      const parsed: unknown = saved ? JSON.parse(saved) : [];
+      setSavedIds(Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === "string") : []);
     } catch {
-      window.localStorage.removeItem("tap-my-list");
-      return [];
+      setSavedIds([]);
     }
-  });
+  }, []);
 
   const toggleSaved = () => {
     setSavedIds((current) => {
       const next = current.includes(show.id) ? current.filter((id) => id !== show.id) : [...current, show.id];
-      window.localStorage.setItem("tap-my-list", JSON.stringify(next));
+      try {
+        window.localStorage.setItem("tap-my-list", JSON.stringify(next));
+      } catch {
+        return current;
+      }
+      window.dispatchEvent(new Event("tap-my-list-change"));
       return next;
     });
   };
@@ -36,21 +43,16 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
   const episodeCount = show.seasons.reduce((total, season) => total + season.episodes.length, 0);
 
   return (
+    <SiteFrame className="details-shell">
     <main className="details-page">
-      <header className="details-nav">
-        <Link className="watch-back" href="/"><ArrowLeft size={18} /><span>Back to browse</span></Link>
-        <Link className="watch-brand" href="/"><span>THE MOVIES</span><b>CLUB</b></Link>
-      </header>
-
       <section className="details-hero" style={{ backgroundImage: `url("${show.bannerImage}")` }}>
         <div className="details-hero-shade" />
         <div className="details-hero-inner">
           <div className="details-poster" style={{ backgroundImage: `url("${show.posterImage}")` }} />
           <div className="details-main">
-            <span className="details-kicker">The Movies Club ORIGINAL</span>
+            <span className="details-kicker">{show.type === "kdrama" ? "K-DRAMA" : show.type.toUpperCase()} · {show.year || "RELEASE YEAR UNKNOWN"}</span>
             <h1>{show.title}</h1>
             <div className="modal-meta">
-              <span className="match-score">98% Match</span>
               <span>{show.year}</span>
               <span className="meta-rating">{show.rating}</span>
               <ShowScore score={show.score} />
@@ -120,7 +122,7 @@ export default function ShowDetails({ show }: ShowDetailsProps) {
         </section>
       </section>
 
-      <footer className="watch-footer"><span>© 2026 The Movies Club</span><span>Enjoy the story.</span></footer>
     </main>
+    </SiteFrame>
   );
 }

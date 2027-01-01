@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import LiveAnalyticsDashboard from "@/components/LiveAnalyticsDashboard";
+import SiteFrame from "@/components/SiteFrame";
 
 export const metadata: Metadata = {
   title: "Live Analytics",
@@ -7,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function AnalyticsPage() {
-  return <LiveAnalyticsDashboard />;
+  return <SiteFrame className="utility-shell"><main><LiveAnalyticsDashboard /></main></SiteFrame>;
 }

@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { FormEvent, useState } from "react";
+import SiteFrame from "@/components/SiteFrame";
 
 export default function AdminPage() {
   const [status, setStatus] = useState<{ type: "success" | "error"; message: string } | null>(null);
@@ -35,12 +35,8 @@ export default function AdminPage() {
   }
 
   return (
+    <SiteFrame className="utility-shell">
     <main className="admin-page">
-      <header className="admin-header">
-        <Link className="admin-brand" href="/"><span>THE MOVIES</span><b>CLUB</b></Link>
-        <Link className="admin-back" href="/">← Back to browse</Link>
-      </header>
-
       <section className="admin-card">
         <div className="admin-heading">
           <span>CONTENT UPLOAD</span>
@@ -81,5 +77,6 @@ export default function AdminPage() {
         </form>
       </section>
     </main>
+    </SiteFrame>
   );
 }

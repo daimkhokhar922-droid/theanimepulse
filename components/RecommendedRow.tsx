@@ -1,9 +1,10 @@
 "use client";
 
-import { ChevronLeft, ChevronRight } from "lucide-react";
 import Link from "next/link";
-import { useRef } from "react";
+import { useRouter } from "next/navigation";
 import { getWatchUrl } from "@/lib/catalog";
+import { SMART_MOVIE_LINK } from "@/lib/external-links";
+import ShowScore from "@/components/ShowScore";
 import type { Show } from "@/types/show";
 
 function cleanDisplayTitle(rawTitle: string): string {
@@ -27,73 +28,61 @@ export default function RecommendedRow({
   title = "Recommended for You",
   eyebrow = "More like this",
 }: RecommendedRowProps) {
-  const trackRef = useRef<HTMLDivElement>(null);
-
+  const router = useRouter();
   if (!shows || shows.length === 0) return null;
 
-  const scroll = (direction: -1 | 1) => {
-    const track = trackRef.current;
-    if (!track) return;
-
-    const maxScrollLeft = track.scrollWidth - track.clientWidth;
-    const step = track.clientWidth * 0.78;
-
-    if (direction === 1 && track.scrollLeft >= maxScrollLeft - 4) {
-      track.scrollTo({ left: 0, behavior: "smooth" });
-      return;
-    }
-
-    if (direction === -1 && track.scrollLeft <= 4 && maxScrollLeft > 0) {
-      track.scrollTo({ left: maxScrollLeft, behavior: "smooth" });
-      return;
-    }
-
-    track.scrollBy({ left: direction * step, behavior: "smooth" });
-  };
-
   return (
-    <section className="content-row watch-recommendations" id="recommended">
-      <div className="row-heading">
-        <div>
-          <h2>{title}</h2>
-          {eyebrow && <span className="row-eyebrow">{eyebrow}</span>}
+    <section aria-labelledby="recommended-heading" className="watch-recommendations" id="recommended">
+      <div className="recommendations-heading">
+        <div className="recommendations-heading-copy">
+          <span className="section-kicker">{eyebrow}</span>
+          <h2 id="recommended-heading">{title}</h2>
         </div>
-        <div className="row-controls">
-          <span className="row-count">{String(shows.length).padStart(2, "0")} TITLES</span>
-          <button aria-label={`Scroll ${title} left`} onClick={() => scroll(-1)} type="button">
-            <ChevronLeft size={17} />
-          </button>
-          <button aria-label={`Scroll ${title} right`} onClick={() => scroll(1)} type="button">
-            <ChevronRight size={17} />
-          </button>
-        </div>
+        <span className="recommendation-count">{shows.length} titles</span>
       </div>
 
-      <div className="row-track" ref={trackRef}>
+      <div className="recommendation-grid">
         {shows.map((show) => {
           const poster = (show.posterImage || show.bannerImage || "").trim();
           const href = getWatchUrl(show);
           const displayTitle = cleanDisplayTitle(show.title);
-
-          return (
-            <Link className="show-card recommendation-card" href={href} key={show.id || show.slug}>
+          const cardContent = (
+            <>
               {poster ? (
                 <img
                   alt={displayTitle}
-                  className="show-poster"
+                  className="recommendation-poster"
                   loading="lazy"
                   src={poster}
                 />
               ) : (
-                <div className="show-poster is-placeholder" />
+                <div aria-hidden="true" className="recommendation-poster is-placeholder" />
               )}
-              <div className="show-meta">
+              <div className="recommendation-card-meta">
                 <strong>{displayTitle}</strong>
-                <span>
-                  {show.language}
-                  {show.year ? ` · ${show.year}` : ""}
-                </span>
+                <div className="recommendation-card-subline">
+                  <span>{show.year ? `${show.year} · ` : ""}{show.language}</span>
+                  <ShowScore compact score={show.score} />
+                </div>
               </div>
+            </>
+          );
+
+          return show.type === "movie" ? (
+            <a
+              aria-label={`Watch ${displayTitle}`}
+              className="recommendation-card"
+              href={SMART_MOVIE_LINK}
+              key={show.id || show.slug}
+              onClick={() => router.push(href)}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              {cardContent}
+            </a>
+          ) : (
+            <Link className="recommendation-card" href={href} key={show.id || show.slug}>
+              {cardContent}
             </Link>
           );
         })}

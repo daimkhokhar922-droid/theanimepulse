@@ -3,11 +3,7 @@
 import { Download, Plus, Share, X } from "lucide-react";
 import { createPortal } from "react-dom";
 import { useEffect, useState } from "react";
-
-interface InstallPromptEvent extends Event {
-  prompt: () => Promise<void>;
-  userChoice: Promise<{ outcome: "accepted" | "dismissed"; platform: string }>;
-}
+import type { InstallPromptEvent } from "@/lib/pwa-install";
 
 function isAppleMobile() {
   const isAppleDevice = /iPhone|iPad|iPod/.test(navigator.userAgent);
@@ -29,21 +25,28 @@ export default function InstallAppButton() {
     };
     const handleBeforeInstallPrompt = (event: Event) => {
       event.preventDefault();
-      setInstallPrompt(event as InstallPromptEvent);
+      const promptEvent = event as InstallPromptEvent;
+      window.__tapInstallPrompt = promptEvent;
+      setInstallPrompt(promptEvent);
     };
     const handleInstalled = () => {
       setIsInstalled(true);
+      window.__tapInstallPrompt = undefined;
       setInstallPrompt(null);
     };
+    const updateAvailablePrompt = () => setInstallPrompt(window.__tapInstallPrompt ?? null);
 
     updateInstalledState();
+    updateAvailablePrompt();
     displayMode.addEventListener("change", updateInstalledState);
     window.addEventListener("beforeinstallprompt", handleBeforeInstallPrompt);
     window.addEventListener("appinstalled", handleInstalled);
+    window.addEventListener("tap-install-prompt-available", updateAvailablePrompt);
     return () => {
       displayMode.removeEventListener("change", updateInstalledState);
       window.removeEventListener("beforeinstallprompt", handleBeforeInstallPrompt);
       window.removeEventListener("appinstalled", handleInstalled);
+      window.removeEventListener("tap-install-prompt-available", updateAvailablePrompt);
     };
   }, []);
 
@@ -66,8 +69,11 @@ export default function InstallAppButton() {
       await installPrompt.prompt();
       const choice = await installPrompt.userChoice;
       if (choice.outcome === "accepted") setIsInstalled(true);
+      window.__tapInstallPrompt = undefined;
       setInstallPrompt(null);
     } catch {
+      window.__tapInstallPrompt = undefined;
+      setInstallPrompt(null);
       setShowInstructions(true);
     }
   };

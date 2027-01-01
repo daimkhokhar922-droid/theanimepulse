@@ -164,7 +164,7 @@ export default function ShowModal({ show, saved, onClose, onToggleSaved }: ShowM
           <div className="modal-art-shade" />
           {likeStats && <div aria-label={likeStats.percentage === null ? "No viewer ratings yet" : `${likeStats.percentage}% of viewers liked this title`} className="backdrop-like-badge"><ThumbsUp fill="currentColor" size={14} />{likeStats.percentage === null ? <span>No viewer ratings yet</span> : <><strong>{likeStats.percentage}%</strong><span>of viewers liked</span></>}</div>}
           <button aria-label="Close details" className="modal-close" onClick={onClose} type="button"><X size={20} /></button>
-          <div className="modal-art-title"><span>The Movies Club ORIGINALS</span><h2>{show.title}</h2></div>
+          <div className="modal-art-title"><span>{show.type === "kdrama" ? "K-DRAMA" : show.type.toUpperCase()} · {show.year}</span><h2>{show.title}</h2></div>
         </div>
         <div className="modal-body">
           <div className="modal-summary">
@@ -172,10 +172,10 @@ export default function ShowModal({ show, saved, onClose, onToggleSaved }: ShowM
               {playable && <Link className="button button-primary" href={`/watch/${show.slug}?season=1&episode=1`} onClick={onClose}><Play fill="currentColor" size={17} /> Play</Link>}
               <button aria-label={saved ? "Remove from My List" : "Add to My List"} className={`round-action ${saved ? "is-saved" : ""}`} onClick={() => onToggleSaved(show)} type="button">{saved ? <Check size={19} /> : <Plus size={19} />}</button>
             </div>
-            <div className="modal-meta"><span>{show.year}</span><span className="meta-rating">{show.rating}</span><ShowScore score={show.score} /><span>HD</span></div>
+            <div className="modal-meta"><span>{show.year}</span><span className="meta-rating">{show.rating}</span><ShowScore score={show.score} /><span>{show.language}</span></div>
             <p>{show.description}</p>
             <div className="genre-line"><span>Genres:</span> {show.genres.join(", ")}</div>
-            <div className="genre-line"><span>Audio:</span> {show.language} <i /> English Original</div>
+            <div className="genre-line"><span>Audio:</span> {show.language}</div>
           </div>
           <section aria-labelledby="review-heading" className="review-section">
             <div className="review-section-heading">

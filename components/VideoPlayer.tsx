@@ -70,10 +70,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
   const [volume, setVolume] = useState(1);
   const [isMuted, setIsMuted] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
-  const [autoPlayNext, setAutoPlayNext] = useState(() => {
-    if (typeof window === "undefined") return true;
-    return localStorage.getItem("streamo:auto-next") !== "off";
-  });
+  const [autoPlayNext, setAutoPlayNext] = useState(true);
   const [nextCountdown, setNextCountdown] = useState<number | null>(null);
   const [resumeAt, setResumeAt] = useState<number | null>(null);
   const lastProgressSave = useRef(0);
@@ -486,6 +483,14 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
   };
 
   useEffect(() => {
+    try {
+      setAutoPlayNext(localStorage.getItem("streamo:auto-next") !== "off");
+    } catch {
+      setAutoPlayNext(true);
+    }
+  }, []);
+
+  useEffect(() => {
     const fullscreenDocument = document as Document & { webkitFullscreenElement?: Element | null };
     const updateFullscreen = () =>
       setIsFullscreen(Boolean(document.fullscreenElement || fullscreenDocument.webkitFullscreenElement));
@@ -576,20 +581,6 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
 
   return (
     <main className="watch-page">
-      <header className="watch-header">
-        <Link className="watch-back" href="/">
-          <ArrowLeft size={18} />
-          <span>Back to browse</span>
-        </Link>
-        <div className="watch-brand">
-          <span>THE MOVIES</span>
-          <b>CLUB</b>
-        </div>
-        <div className="watch-now">
-          <span className="pulse-dot" /> NOW PLAYING
-        </div>
-      </header>
-
       <div className="watch-subbar">
         <Link className="watch-inline-back" href="/">
           <ArrowLeft size={16} />
@@ -893,8 +884,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
             <div>
               <span className="row-eyebrow">
                 {show.language} <i /> {show.rating}
-                <i /> <ShowScore compact score={show.score} />{" "}
-                <i /> HD
+                <i /> <ShowScore compact score={show.score} />
               </span>
               <h1>{show.title}</h1>
               {!isMovieMode && (
@@ -957,7 +947,7 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
                   <span className="movie-resource-title">
                     {show.title} [{show.language}]
                   </span>
-                  <span className="movie-resource-badge">HD</span>
+                  <span className="movie-resource-badge">No stream</span>
                 </div>
               )}
 
@@ -1029,10 +1019,6 @@ export default function VideoPlayer({ show, initialSeason, initialEpisode }: Vid
           </div>
         </aside>
       </div>
-      <footer className="watch-footer">
-        <span>© 2026 The Movies Club</span>
-        <span>Enjoy the story.</span>
-      </footer>
     </main>
   );
 }

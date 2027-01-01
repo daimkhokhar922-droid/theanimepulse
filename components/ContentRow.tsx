@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Show } from "@/types/show";
 import ShowCard from "@/components/ShowCard";
@@ -16,6 +17,8 @@ interface ContentRowProps {
   autoSlide?: boolean;
   slideIntervalMs?: number;
   resumeTargets?: Record<string, { seasonNumber: number; episodeNumber: number }>;
+  ranked?: boolean;
+  viewAllHref?: string;
 }
 
 export default function ContentRow({
@@ -29,6 +32,8 @@ export default function ContentRow({
   autoSlide,
   slideIntervalMs = 5500,
   resumeTargets,
+  ranked = false,
+  viewAllHref,
 }: ContentRowProps) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [paused, setPaused] = useState(false);
@@ -115,7 +120,7 @@ export default function ContentRow({
           {eyebrow && <span className="row-eyebrow">{eyebrow}</span>}
         </div>
         <div className="row-controls">
-          <span className="row-count">{String(shows.length).padStart(2, "0")} TITLES</span>
+          {viewAllHref && <Link className="row-view-all" href={viewAllHref}>View All <ChevronRight size={14} /></Link>}
           <button aria-label={`Scroll ${title} left`} onClick={() => scroll(-1)} type="button">
             <ChevronLeft size={17} />
           </button>
@@ -125,11 +130,12 @@ export default function ContentRow({
         </div>
       </div>
       <div className="row-track" ref={trackRef}>
-        {shows.map((show) => (
+        {shows.map((show, index) => (
           <ShowCard
             key={show.id}
             onMoreInfo={onMoreInfo}
             onToggleSaved={onToggleSaved}
+            rank={ranked ? index + 1 : undefined}
             saved={savedIds.includes(show.id)}
             resumeTarget={resumeTargets?.[String(show.slug || show.id)]}
             show={show}

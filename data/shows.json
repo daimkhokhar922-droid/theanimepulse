@@ -15988,5 +15988,57 @@
   "imdbRating": null,
   "imdbId": null,
   "score": "7.0/10"
+},
+{
+  "id": "one-last-shot-2026",
+  "slug": "one-last-shot-2026",
+  "title": "One Last Shot",
+  "kind": "Movie",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "year": 2026,
+  "rating": "PG-13",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE2aecSzWCOTs0y-Szcvd3gAHgjG2lNhM_2N2rNsavqw&s=10",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTwEgguWjrwpgEOSS_WzerrJLRNQxkQaIn391G1KF80pArCiw0nrOgtUzG&s=10",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "One Last Shot (2026)",
+          "duration": "2h 00m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTwEgguWjrwpgEOSS_WzerrJLRNQxkQaIn391G1KF80pArCiw0nrOgtUzG&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/APba-mAjM"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.0/10"
 }
 ]

@@ -256,7 +256,25 @@ function toShow(upload: UploadedShow): Show {
 
 const uploadedShows = (Array.isArray(showsData) ? showsData : [showsData]) as UploadedShow[];
 
-export const shows: Show[] = uploadedShows.map(toShow);
+const usedShowIds = new Set<string>();
+const usedShowSlugs = new Set<string>();
+
+export const shows: Show[] = uploadedShows.map((upload) => {
+  const show = toShow(upload);
+  let id = show.id;
+  let slug = show.slug;
+  let suffix = 2;
+
+  while (usedShowIds.has(id) || usedShowSlugs.has(slug)) {
+    id = `${show.id}-${suffix}`;
+    slug = `${show.slug}-${suffix}`;
+    suffix += 1;
+  }
+
+  usedShowIds.add(id);
+  usedShowSlugs.add(slug);
+  return id === show.id && slug === show.slug ? show : { ...show, id, slug };
+});
 
 export function getShowBySlug(slug: string): Show | undefined {
   const normalizedTarget = toSlugPart(slug);

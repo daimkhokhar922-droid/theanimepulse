@@ -1,7 +1,9 @@
 "use client";
 
-import { Info, Play } from "lucide-react";
+import { BookmarkCheck, ChevronLeft, ChevronRight, Info, Play, Plus } from "lucide-react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { SMART_MOVIE_LINK } from "@/lib/external-links";
 import ShowScore from "@/components/ShowScore";
 import { useEffect, useMemo, useState } from "react";
 import type { Show } from "@/types/show";
@@ -9,6 +11,8 @@ import type { Show } from "@/types/show";
 interface HeroBannerProps {
   shows: Show[];
   onMoreInfo: (show: Show) => void;
+  onToggleSaved: (show: Show) => void;
+  savedIds: string[];
 }
 
 const MAX_HERO_BACKDROPS = 10;
@@ -63,7 +67,8 @@ function prepareHeroShows(items: Show[], limit = MAX_HERO_BACKDROPS): Show[] {
   return result;
 }
 
-export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
+export default function HeroBanner({ shows, onMoreInfo, onToggleSaved, savedIds }: HeroBannerProps) {
+  const router = useRouter();
   const heroShows = useMemo(() => prepareHeroShows(shows, MAX_HERO_BACKDROPS), [shows]);
   const [activeIndex, setActiveIndex] = useState(0);
   const [slideDirection, setSlideDirection] = useState<"next" | "prev">("next");
@@ -99,7 +104,7 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
       setHasSlid(true);
       setSlideDirection("next");
       setActiveIndex((index) => (index + 1) % heroShows.length);
-    }, 3000);
+    }, 7000);
 
     return () => window.clearInterval(intervalId);
   }, [paused, heroShows.length]);
@@ -113,6 +118,14 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
   const slideKey = `${show.id || show.slug || show.title}-${safeActiveIndex}`;
   const animClass = hasSlid ? "hero-slide-enter" : "";
   const dirClass = hasSlid ? `hero-slide-${slideDirection}` : "";
+  const isSaved = savedIds.includes(String(show.id || show.slug));
+  const isMovie = show.type === "movie";
+  const watchHref = `/watch/${show.slug || show.id}?season=1&episode=1`;
+  const watchAction = (
+    <>
+      <Play fill="currentColor" size={16} /> {playable || isMovie ? "Watch now" : "View title"}
+    </>
+  );
 
   return (
     <section
@@ -138,9 +151,10 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
       <div className="hero-vignette" />
       <div key={`content-${slideKey}`} className={`hero-content ${animClass}`.trim()}>
         <div className="hero-kicker">
-          <span className="pulse-dot" /> FEATURED THIS WEEK
+          <span className="pulse-dot" /> TRENDING NOW
         </div>
         <h1>{show.title}</h1>
+        {show.seasons[0]?.title && show.type !== "movie" ? <p className="hero-season">{show.seasons[0].title.toUpperCase()}</p> : null}
         <div className="hero-meta">
           <span className="meta-rating">{show.rating}</span>
           <ShowScore score={show.score} />
@@ -152,21 +166,35 @@ export default function HeroBanner({ shows, onMoreInfo }: HeroBannerProps) {
         </p>
         <p>{show.description}</p>
         <div className="hero-actions">
-          <Link
-            className="button button-primary"
-            href={`/watch/${show.slug || show.id}?season=1&episode=1`}
-          >
-            <Play fill="currentColor" size={16} /> {playable ? "Play now" : "Open watch"}
-          </Link>
+          {isMovie ? (
+            <a
+              className="button button-primary"
+              href={SMART_MOVIE_LINK}
+              onClick={() => router.push(watchHref)}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              {watchAction}
+            </a>
+          ) : (
+            <Link className="button button-primary" href={playable ? watchHref : `/title/${show.slug || show.id}`}>
+              {watchAction}
+            </Link>
+          )}
           <button
-            className="button button-glass"
-            onClick={() => onMoreInfo(show)}
+            className={`button button-glass ${isSaved ? "is-saved" : ""}`}
+            onClick={() => onToggleSaved(show)}
             type="button"
           >
-            <Info size={16} /> More info
+            {isSaved ? <BookmarkCheck size={16} /> : <Plus size={16} />} {isSaved ? "In My List" : "My List"}
           </button>
+          <button className="button hero-info-button" onClick={() => onMoreInfo(show)} type="button"><Info size={16} /> Details</button>
         </div>
       </div>
+      {heroShows.length > 1 && <>
+        <button aria-label="Previous featured title" className="hero-arrow hero-arrow-prev" onClick={() => goToIndex(safeActiveIndex - 1, "prev")} type="button"><ChevronLeft size={20} /></button>
+        <button aria-label="Next featured title" className="hero-arrow hero-arrow-next" onClick={() => goToIndex(safeActiveIndex + 1, "next")} type="button"><ChevronRight size={20} /></button>
+      </>}
       {heroShows.length > 1 && (
         <div aria-label="Featured titles" className="hero-slide-dots">
           {heroShows.map((item, index) => (

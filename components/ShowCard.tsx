@@ -1,7 +1,9 @@
 "use client";
 
-import { Check, Info, Play, Plus } from "lucide-react";
+import { Bookmark, Check, Info, Play } from "lucide-react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { SMART_MOVIE_LINK } from "@/lib/external-links";
 import ShowScore from "@/components/ShowScore";
 import type { Show } from "@/types/show";
 
@@ -11,6 +13,7 @@ interface ShowCardProps {
   onToggleSaved: (show: Show) => void;
   onMoreInfo: (show: Show) => void;
   resumeTarget?: { seasonNumber: number; episodeNumber: number };
+  rank?: number;
 }
 
 export default function ShowCard({
@@ -19,11 +22,9 @@ export default function ShowCard({
   onToggleSaved,
   onMoreInfo,
   resumeTarget,
+  rank,
 }: ShowCardProps) {
-  const episodeCount = show.seasons.reduce(
-    (total, season) => total + season.episodes.length,
-    0,
-  );
+  const router = useRouter();
   const playable = show.seasons.some((season) =>
     season.episodes.some((episode) => episode.streams.length > 0),
   );
@@ -40,74 +41,38 @@ export default function ShowCard({
   const hrefSlug = show.slug || show.id;
   const playbackSeason = resumeTarget?.seasonNumber ?? 1;
   const playbackEpisode = resumeTarget?.episodeNumber ?? 1;
-  const subtitleText =
-    Array.isArray(show.subtitles) && show.subtitles.length > 0
-      ? `Sub: ${show.subtitles.join(", ")}`
-      : null;
+  const playbackHref = `/watch/${hrefSlug}?season=${playbackSeason}&episode=${playbackEpisode}`;
+  const isNew = show.year > 0 && show.year >= new Date().getFullYear() - 1;
+  const isMovie = show.type === "movie";
 
   return (
     <article className="show-card">
-      <div
-        className="card-art"
-        style={{ backgroundImage: `url("${posterUrl}")` }}
-      >
+      <div className="card-art" style={{ backgroundImage: `url("${posterUrl}")` }}>
         <div className="card-shade" />
-        <div className="card-stamp">
-          <span>{stampLabel}</span>
-          <i />
-          {show.year}
-          {show.status ? (
-            <>
-              <i />
-              <span>{show.status}</span>
-            </>
-          ) : null}
+        {rank ? <span className="card-rank">{String(rank).padStart(2, "0")}</span> : null}
+        {isNew ? <span className="card-new">NEW</span> : null}
+        <div className="card-actions">
+          <button aria-label={`More information about ${show.title}`} className="card-info" onClick={() => onMoreInfo(show)} type="button"><Info size={16} /></button>
+          <button aria-label={saved ? `Remove ${show.title} from My List` : `Add ${show.title} to My List`} className={`card-save ${saved ? "is-saved" : ""}`} onClick={() => onToggleSaved(show)} type="button">
+            {saved ? <Check size={16} /> : <Bookmark size={16} />}
+          </button>
         </div>
-        <div className="card-preview">
-          <div className="card-preview-top">
-            <span className="card-type">{show.language}</span>
-            <button
-              aria-label={`More information about ${show.title}`}
-              className="card-info"
-              onClick={() => onMoreInfo(show)}
-              type="button"
-            >
-              <Info size={17} />
-            </button>
-          </div>
-          <h3>{show.title}</h3>
-          <p>
-            {resumeTarget
-              ? `S${playbackSeason} · E${playbackEpisode} · Continue`
-              : episodeCount
-                ? `${episodeCount} ${episodeCount === 1 ? "feature" : "episodes"}`
-                : show.rating}
-            {!resumeTarget && subtitleText ? ` · ${subtitleText}` : ""}
-          </p>
-          <div className="card-actions">
-            {playable && (
-              <Link
-                aria-label={`${resumeTarget ? "Resume" : "Play"} ${show.title}`}
-                className={`card-play ${resumeTarget ? "card-play--resume" : ""}`}
-                href={`/watch/${hrefSlug}?season=${playbackSeason}&episode=${playbackEpisode}`}
-              >
-                <Play fill="currentColor" size={16} />
-              </Link>
-            )}
-            <button
-              aria-label={
-                saved
-                  ? `Remove ${show.title} from My List`
-                  : `Add ${show.title} to My List`
-              }
-              className={`card-save ${saved ? "is-saved" : ""}`}
-              onClick={() => onToggleSaved(show)}
-              type="button"
-            >
-              {saved ? <Check size={17} /> : <Plus size={17} />}
-            </button>
-          </div>
-        </div>
+        {(playable || isMovie) && (isMovie ? (
+          <a
+            aria-label={`Watch ${show.title}`}
+            className="card-play"
+            href={SMART_MOVIE_LINK}
+            onClick={() => router.push(playbackHref)}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <Play fill="currentColor" size={18} />
+          </a>
+        ) : (
+          <Link aria-label={`${resumeTarget ? "Resume" : "Play"} ${show.title}`} className={`card-play ${resumeTarget ? "card-play--resume" : ""}`} href={playbackHref}>
+            <Play fill="currentColor" size={18} />
+          </Link>
+        ))}
       </div>
       <div className="show-card-copy">
         <button
@@ -118,7 +83,7 @@ export default function ShowCard({
           {show.title}
         </button>
         <div className="show-card-rating-row">
-          <p>{show.genres.join(" · ") || stampLabel}</p>
+          <p>{stampLabel}{show.year ? ` · ${show.year}` : ""}</p>
           <ShowScore compact score={show.score} />
         </div>
       </div>

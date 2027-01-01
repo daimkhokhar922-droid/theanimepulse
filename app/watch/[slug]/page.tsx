@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import NativeBannerAd from "@/components/NativeBannerAd";
 import RecommendedRow from "@/components/RecommendedRow";
+import SiteFrame from "@/components/SiteFrame";
 import VideoPlayer from "@/components/VideoPlayer";
 import {
   getEpisode,
@@ -134,9 +134,10 @@ export default async function WatchPage({ params, searchParams }: WatchPageProps
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <VideoPlayer initialEpisode={episodeNumber} initialSeason={seasonNumber} show={show} />
-      <NativeBannerAd />
-      <RecommendedRow shows={recommendations} title="Recommended for You" />
+      <SiteFrame className="watch-shell">
+        <VideoPlayer initialEpisode={episodeNumber} initialSeason={seasonNumber} show={show} />
+        <RecommendedRow shows={recommendations} title="Recommended for You" />
+      </SiteFrame>
     </>
   );
 }

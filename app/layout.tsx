@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import PwaServiceWorker from "@/components/PwaServiceWorker";
 import "./globals.css";
 import "./hero-responsive.css";
+import "./cinematic-theme.css";
 
 const siteUrl = "https://theanimepulse.vercel.app";
 const siteName = "The Movies Club";
@@ -63,7 +64,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    <html data-scroll-behavior="smooth" lang="en">
       <body>
         <PwaServiceWorker />
         {children}
