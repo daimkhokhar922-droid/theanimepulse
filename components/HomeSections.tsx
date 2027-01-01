@@ -114,7 +114,7 @@ export function ContinueWatchingRow({
           const duration = durationInSeconds(episode?.duration);
           const percent = duration ? Math.max(3, Math.min(98, (seconds / duration) * 100)) : 12;
           const remain = duration ? Math.max(0, duration - seconds) : 0;
-          const image = episode?.thumbnail || show.bannerImage || show.posterImage;
+          const image = show.bannerImage || episode?.thumbnail || show.posterImage;
           return (
             <article className="continue-card" key={show.id}>
               <Link aria-label={`Resume ${show.title}`} className="continue-art" href={`/watch/${show.slug}?season=${target.seasonNumber}&episode=${target.episodeNumber}`} style={{ backgroundImage: `url("${image}")` }}>
