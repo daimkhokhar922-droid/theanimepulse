@@ -19,6 +19,13 @@ export const metadata: Metadata = {
   },
   description: defaultDescription,
   applicationName: siteName,
+  icons: {
+    icon: [
+      { url: "/icon/192", type: "image/png", sizes: "192x192" },
+      { url: "/icon/512", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [{ url: "/apple-icon", type: "image/png", sizes: "180x180" }],
+  },
   keywords: [
     "The Movies Club",
     "watch movies online",

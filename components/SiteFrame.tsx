@@ -1,6 +1,7 @@
-import { AudioLines, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import BrandLogo from "@/components/BrandLogo";
 import ClubSidebar from "@/components/ClubSidebar";
 import Navbar, { type NavbarProps } from "@/components/Navbar";
 
@@ -26,8 +27,7 @@ export default function SiteFrame({
         <footer className="site-footer">
           <div className="footer-brand">
             <Link aria-label="The Movies Club home" className="brand" href="/">
-              <AudioLines aria-hidden="true" className="brand-mark" size={26} />
-              <span className="brand-name"><b>THE</b> MOVIES <strong>CLUB</strong></span>
+              <BrandLogo iconSize={26} />
             </Link>
             <p>Your next favorite anime, K-drama, cartoon, or movie starts here.</p>
           </div>

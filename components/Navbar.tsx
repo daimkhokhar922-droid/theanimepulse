@@ -1,9 +1,10 @@
 "use client";
 
-import { ArrowUpRight, AudioLines, Bookmark, ChevronDown, Search, X } from "lucide-react";
+import { ArrowUpRight, Bookmark, ChevronDown, Search, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import BrandLogo from "@/components/BrandLogo";
 import InstallAppButton from "@/components/InstallAppButton";
 import type { Show } from "@/types/show";
 
@@ -184,10 +185,7 @@ export default function Navbar({
   return (
     <header className={`site-nav ${scrolled ? "site-nav--solid" : ""}`} ref={headerRef}>
       <Link aria-label="The Movies Club home" className="brand" href="/">
-        <AudioLines aria-hidden="true" className="brand-mark" size={27} strokeWidth={2.5} />
-        <span className="brand-name">
-          <b>THE</b> MOVIES <strong>CLUB</strong>
-        </span>
+        <BrandLogo />
       </Link>
       <nav aria-label="Main navigation" className="main-nav">
         {links.map(([label, href]) => (

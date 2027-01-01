@@ -1,7 +1,6 @@
 import { ImageResponse } from "next/og";
 
 const ICON_SIZES = [192, 512] as const;
-const PULSE_BARS = [0.27, 0.49, 0.72, 0.43, 0.6] as const;
 
 export function generateImageMetadata() {
   return ICON_SIZES.map((dimension) => ({
@@ -35,26 +34,56 @@ export default async function Icon({
       <div
         style={{
           width: "72%",
-          height: "72%",
+          height: "62%",
           display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          gap: dimension * 0.035,
-          borderRadius: dimension * 0.16,
-          background: "#f12e5b",
+          flexDirection: "column",
+          overflow: "hidden",
+          borderRadius: dimension * 0.1,
+          background: "#f5c518",
         }}
       >
-        {PULSE_BARS.map((heightRatio, index) => (
+        <div
+          style={{
+            width: "100%",
+            height: "25%",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-evenly",
+            overflow: "hidden",
+            background: "#f5c518",
+          }}
+        >
+          {[0, 1, 2].map((index) => (
+            <div
+              key={index}
+              style={{
+                width: "20%",
+                height: "170%",
+                background: "#0b0f13",
+                transform: "rotate(35deg)",
+              }}
+            />
+          ))}
+        </div>
+        <div
+          style={{
+            flex: 1,
+            width: "100%",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
           <div
-            key={index}
             style={{
-              width: dimension * 0.055,
-              height: dimension * heightRatio,
-              borderRadius: dimension * 0.03,
-              background: "#fff",
+              width: 0,
+              height: 0,
+              borderTop: `${dimension * 0.12}px solid transparent`,
+              borderBottom: `${dimension * 0.12}px solid transparent`,
+              borderLeft: `${dimension * 0.2}px solid #0b0f13`,
             }}
           />
-        ))}
+        </div>
       </div>
     </div>,
     {
