@@ -10286,132 +10286,232 @@
     "score": "N/A"
   },
   {
-    "id": "sacred-jewel-2026-hindi-dubbed",
-    "title": "Sacred Jewel (Hindi Dubbed)",
-    "kind": "Series",
-    "genres": [
-      "Historical",
-      "Drama",
-      "Action"
-    ],
-    "year": 2026,
-    "rating": "U/A 16+",
-    "language": "Hindi Dubbed",
-    "poster": "https://m.media-amazon.com/images/M/MV5BZWM5MTU4NTktNmQ4Mi00OTZlLTkzOTEtYTliNWQ4YmQ4NjA2XkEyXkFqcGc@._V1_.jpg",
-    "Backdrop": "https://media.themoviedb.org/t/p/w780/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-    "description": "In 1258, with defeat looming after decades of war against the Mongols, Goryeo's emperor orders an elite Yabyeolcho convoy led by commander Baek Gyeol and veteran warrior Choi Gu to retrieve the Sacred Jewel of Avalokitesvara across ravaged lands.",
-    "seasons": [
-      {
-        "seasonNumber": 1,
-        "title": "Season 1",
-        "episodes": [
-          {
-            "episodeNumber": 1,
-            "title": "Episode 1",
-            "duration": "1h 15m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/O6f24FvOY"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 2,
-            "title": "Episode 2",
-            "duration": "1h 08m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/uqHWloiRH"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 3,
-            "title": "Episode 3",
-            "duration": "1h 07m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/9kGhVYQia"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 4,
-            "title": "Episode 4",
-            "duration": "1h 12m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/l9jwSaA_h"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "imdbRating": null,
-    "imdbId": "tt41939482",
-    "score": "N/A"
-  },
+  "id": "sacred-jewel-2026-hindi-dubbed",
+  "title": "Sacred Jewel (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": [
+    "Historical",
+    "Drama",
+    "Action"
+  ],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZWM5MTU4NTktNmQ4Mi00OTZlLTkzOTEtYTliNWQ4YmQ4NjA2XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://media.themoviedb.org/t/p/w780/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+  "description": "In 1258, with defeat looming after decades of war against the Mongols, Goryeo's emperor orders an elite Yabyeolcho convoy led by commander Baek Gyeol and veteran warrior Choi Gu to retrieve the Sacred Jewel of Avalokitesvara across ravaged lands.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "1h 15m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/O6f24FvOY"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "1h 08m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/uqHWloiRH"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "1h 07m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/9kGhVYQia"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "1h 12m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/l9jwSaA_h"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "1h 10m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/WdmvdFdYc"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6",
+          "duration": "1h 09m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kPK0B77bS"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7",
+          "duration": "1h 11m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/JZxDy_ovs"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8",
+          "duration": "1h 14m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2e99e2a11320558066533cc6606be0f6de672a6dc7a9b1e0233e08b6094bfa6d.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/NL-JLZSks"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": "tt41939482",
+  "score": "7.4/10"
+},
   {
     "id": "kolkata-college-s01-hindi-dubbed",
     "title": "Kolkata College (Hindi Dubbed)",
@@ -16040,5 +16140,167 @@
   "imdbRating": null,
   "imdbId": null,
   "score": "7.0/10"
+},
+{
+  "id": "olafs-frozen-adventure-2017",
+  "slug": "olafs-frozen-adventure-2017",
+  "title": "Olaf's Frozen Adventure",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+  ],
+  "year": 2017,
+  "rating": "PG",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzRlNWU1NjMtMTY3ZC00MmQxLTk0YWEtNzcxNzI3NjFhNDQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://i.ytimg.com/vi/upoXt-TjpDc/maxresdefault.jpg",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Olaf's Frozen Adventure (2017)",
+          "duration": "22m",
+          "thumbnail": "https://i.ytimg.com/vi/upoXt-TjpDc/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Ckm-IePv8"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "8.0/10"
+},
+{
+  "id": "boonie-bears-homeward-journey-2013",
+  "slug": "boonie-bears-homeward-journey-2013",
+  "title": "Boonie Bears: Homeward Journey",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+  ],
+  "year": 2013,
+  "rating": "PG",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTestyxnuWFtu4pkHx5_mhksDDI5xaSXlC7AJrn6LLKgg&s=10",
+  "Backdrop": "https://media.themoviedb.org/t/p/w780/gwEmcOQFNX0QEalCYefiEWsSW5A.jpg",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Boonie Bears: Homeward Journey (2013)",
+          "duration": "1h 35m",
+          "thumbnail": "https://media.themoviedb.org/t/p/w780/gwEmcOQFNX0QEalCYefiEWsSW5A.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/TnC6ZobyfJ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.5/10"
+},
+{
+  "id": "room-on-the-broom-2012",
+  "slug": "room-on-the-broom-2012",
+  "title": "Room on the Broom",
+  "kind": "Movie",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family"
+  ],
+  "year": 2012,
+  "rating": "G",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZXKifADjxU6fG4Zhp4IthBfM2QEGqNCNZjwPDNkyQEDY_4Ai6nhV-U9k&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/M/MV5BNTEzMjQxMjc4NF5BMl5BanBnXkFtZTgwNDY3ODYxMTE@._V1_.jpg",
+  "description": "A kind witch invites a surprising collection of animals to join her on her broom, much to the frustration of her cat. The gang ultimately saves the witch from a fearsome dragon, and she rewards them with a magnificent new broom.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Room on the Broom (2012)",
+          "duration": "26m",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BNTEzMjQxMjc4NF5BMl5BanBnXkFtZTgwNDY3ODYxMTE@._V1_.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/lD6kdq6mm"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.6/10"
 }
 ]
