@@ -17080,7 +17080,7 @@
   "id": "the-lorax-2012",
   "slug": "the-lorax-2012",
   "title": "The Lorax",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Adventure",
@@ -17134,7 +17134,7 @@
   "id": "coco-2017",
   "slug": "coco-2017",
   "title": "Coco",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Adventure",
@@ -17189,7 +17189,7 @@
   "id": "hotel-transylvania-2-2015",
   "slug": "hotel-transylvania-2-2015",
   "title": "Hotel Transylvania 2",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Comedy",
@@ -17243,7 +17243,7 @@
   "id": "hercules-2014",
   "slug": "hercules-2014",
   "title": "Hercules",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Action",
     "Adventure",
@@ -17296,7 +17296,7 @@
   "id": "astro-boy-2009",
   "slug": "astro-boy-2009",
   "title": "Astro Boy",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Action",
@@ -17351,7 +17351,7 @@
   "id": "tom-and-jerry-spy-quest-2015",
   "slug": "tom-and-jerry-spy-quest-2015",
   "title": "Tom and Jerry: Spy Quest",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Action",
@@ -17406,7 +17406,7 @@
   "id": "tom-and-jerry-meet-sherlock-holmes-2010",
   "slug": "tom-and-jerry-meet-sherlock-holmes-2010",
   "title": "Tom and Jerry Meet Sherlock Holmes",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Adventure",
@@ -17461,7 +17461,7 @@
   "id": "incredibles-2-2018",
   "slug": "incredibles-2-2018",
   "title": "Incredibles 2",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Action",
@@ -17517,7 +17517,7 @@
   "id": "tarzan-ii-2005",
   "slug": "tarzan-ii-2005",
   "title": "Tarzan II",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Adventure",
@@ -17571,7 +17571,7 @@
   "id": "the-lion-king-1994",
   "slug": "the-lion-king-1994",
   "title": "The Lion King",
-  "kind": "Movie",
+  "kind": "Cartoon",
   "genres": [
     "Animation",
     "Adventure",
