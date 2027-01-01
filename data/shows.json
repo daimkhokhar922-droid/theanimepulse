@@ -15935,5 +15935,58 @@
       ]
     }
   ]
+},
+{
+  "id": "jumanji-open-world-2026",
+  "slug": "jumanji-open-world-2026",
+  "title": "Jumanji: Open World",
+  "kind": "Movie",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+  ],
+  "year": 2026,
+  "rating": "PG-13",
+  "language": "Original audio",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/Jumanji_Open_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOPHkVLqeHXMnyyank3TJ9E__pPVPArwxHaynlENrd4msXroWGP90S6fdE&s=10",
+  "description": "Movie description yahan likhein.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Full Movie",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Jumanji: Open World (2026)",
+          "duration": "2h 00m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOPHkVLqeHXMnyyank3TJ9E__pPVPArwxHaynlENrd4msXroWGP90S6fdE&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/3YH1DB5dG"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.0/10"
 }
 ]
