@@ -27,7 +27,7 @@ Push the complete project to the connected GitHub branch and let Vercel deploy i
 Open [Google Search Console](https://search.google.com/search-console) and add the exact production site.
 
 - If you own a custom domain and can edit its DNS, add a **Domain property** and publish the TXT record Google gives you at your DNS provider. Keep the record after verification.
-- If you are using the `*.vercel.app` address and cannot edit its DNS, add a **URL-prefix property** for the full HTTPS URL and use a verification method Google offers for that property. For HTML meta-tag verification, copy the token from Google and set it as `GOOGLE_SITE_VERIFICATION` in Vercel Environment Variables, then redeploy. Do not invent a token or use another person's token.
+- If you are using the `*.vercel.app` address and cannot edit its DNS, add a **URL-prefix property** for the full HTTPS URL and use a verification method Google offers for that property. For HTML meta-tag verification, the Google token supplied for this project is prefilled in `.env.example`. Also add the same value as `GOOGLE_SITE_VERIFICATION` in Vercel Environment Variables, then redeploy. The `.env.example` file is a reference template and does not automatically configure Vercel. Do not invent a token or use another person's token.
 
 The app already reads `GOOGLE_SITE_VERIFICATION` and emits the verification meta tag when the variable is set. DNS verification does not require this variable.
 

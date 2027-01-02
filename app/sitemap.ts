@@ -2,13 +2,31 @@ import type { MetadataRoute } from "next";
 import { getAllWatchRoutes, shows } from "@/lib/catalog";
 import { absoluteUrl } from "@/lib/site";
 
+/** Escape text values because Next.js writes sitemap metadata values as supplied. */
+function escapeXml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
 function addEntry(
   entries: Map<string, MetadataRoute.Sitemap[number]>,
   path: string,
   options: Omit<MetadataRoute.Sitemap[number], "url"> = {},
 ) {
-  const url = absoluteUrl(path);
-  if (!entries.has(url)) entries.set(url, { url, ...options });
+  const canonicalUrl = absoluteUrl(path);
+  if (entries.has(canonicalUrl)) return;
+
+  // Sitemap URLs may contain query parameters such as season=1&episode=2.
+  // XML requires ampersands and other reserved characters to be entity-escaped.
+  const safeOptions = {
+    ...options,
+    ...(options.images ? { images: options.images.map(escapeXml) } : {}),
+  };
+  entries.set(canonicalUrl, { url: escapeXml(canonicalUrl), ...safeOptions });
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
