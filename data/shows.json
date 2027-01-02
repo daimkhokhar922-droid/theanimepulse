@@ -350,42 +350,59 @@
     "score": "8.5/10"
   },
   {
-    "id": "chhota-bheem-aur-krishna-pataliputra",
-    "title": "Chhota Bheem aur Krishna: Pataliputra - City of the Dead",
-    "kind": "Cartoon",
-    "genres": [
-      "Animation,Adventure,Comedy,Action"
-    ],
-    "year": 2009,
-    "rating": "TV-Y7",
-    "language": "Hindi",
-    "poster": "https://archive.org/download/61-vtb-cx-has-l.-ac-uf-1000-1000-ql-80/61VtbCxHAsL._AC_UF1000%2C1000_QL80_.jpg",
-    "Backdrop": "https://archive.org/download/61-vtb-cx-has-l.-ac-uf-1000-1000-ql-80/maxresdefault.jpg",
-    "description": "When the ancient city of Pataliputra falls under a dark curse by the evil Kirmada, Krishna seeks Bheem's help to save the cursed town and restore light to its people.",
-    "seasons": [
-      {
-        "number": 1,
-        "title": "Feature",
-        "episodes": [
-          {
-            "number": 1,
-            "title": "Feature",
-            "duration": "1h 5m",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "mp4",
-                "url": "https://ia803102.us.archive.org/7/items/ato-zcartoonist-chhota-bheem-aur-krishna-pataliputra-city-of-the-dead-1080p-hevc-10bit-multi-audio/%5BAtoZCartoonist%5D%20Chhota%20Bheem%20aur%20Krishna%20_%20Pataliputra%20-%20City%20of%20the%20Dead%20%5B1080p%5D%20HEVC%2010bit%20Multi%20Audio.mp4"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "imdbRating": null,
-    "imdbId": "tt6543110",
-    "score": "N/A"
-  },
+  "id": "chhota-bheem-aur-krishna-pataliputra",
+  "slug": "chhota-bheem-aur-krishna-pataliputra",
+  "title": "Chhota Bheem aur Krishna: Pataliputra - City of the Dead",
+  "kind": "Cartoon",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Action"
+  ],
+  "year": 2009,
+  "rating": "TV-Y7",
+  "language": "Hindi",
+  "poster": "https://archive.org/download/61-vtb-cx-has-l.-ac-uf-1000-1000-ql-80/61VtbCxHAsL._AC_UF1000%2C1000_QL80_.jpg",
+  "Backdrop": "https://archive.org/download/61-vtb-cx-has-l.-ac-uf-1000-1000-ql-80/maxresdefault.jpg",
+  "description": "When the ancient city of Pataliputra falls under a dark curse by the evil Kirmada, Krishna seeks Bheem's help to save the cursed town and restore light to its people.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Feature",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Chhota Bheem aur Krishna: Pataliputra - City of the Dead (2009)",
+          "duration": "1h 5m",
+          "thumbnail": "https://archive.org/download/61-vtb-cx-has-l.-ac-uf-1000-1000-ql-80/maxresdefault.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "mp4",
+              "url": "https://ia803102.us.archive.org/7/items/ato-zcartoonist-chhota-bheem-aur-krishna-pataliputra-city-of-the-dead-1080p-hevc-10bit-multi-audio/%5BAtoZCartoonist%5D%20Chhota%20Bheem%20aur%20Krishna%20_%20Pataliputra%20-%20City%20of%20the%20Dead%20%5B1080p%5D%20HEVC%2010bit%20Multi%20Audio.mp4"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": "tt6543110",
+  "score": "6.8/10"
+},
   {
     "id": "jujutsu-kaisen-season-01",
     "title": "Jujutsu Kaisen-Season 01",
@@ -10973,282 +10990,283 @@
     "score": "N/A"
   },
   {
-    "id": "the-substitute-2026-s01-hindi-dubbed",
-    "title": "The Substitute (Hindi Dubbed)",
-    "kind": "K-Drama",
-    "genres": [
-      "Crime",
-      "Thriller",
-      "Drama"
-    ],
-    "year": 2026,
-    "rating": "U/A 16+",
-    "language": "Hindi Dubbed",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZA6XMKZC4ztZeR_2aZSql3BANC05-t9EGvDm97O7lgCUwvdlz1WwEBnD&s=10",
-    "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-    "description": "At an elite high school, top scholarship student Kang Geon-tae secretly works as a proxy test-taker until a privileged classmate discovers his secret and blackmails him into taking a university entrance exam in his place, drawing them into a dangerous web of manipulation and corruption.",
-    "seasons": [
-      {
-        "seasonNumber": 1,
-        "title": "Season 1",
-        "episodes": [
-          {
-            "episodeNumber": 1,
-            "title": "Episode 1",
-            "duration": "54m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/7GNqHTnqs"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 2,
-            "title": "Episode 2",
-            "duration": "48m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/Yx0GleMlp"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 3,
-            "title": "Episode 3",
-            "duration": "49m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/Ok-oRx-dp"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 4,
-            "title": "Episode 4",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/LLY3enYcJ"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 5,
-            "title": "Episode 5",
-            "duration": "59m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/kQSnceJnG"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 6,
-            "title": "Episode 6",
-            "duration": "52m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/Sowrjp-ln"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 7,
-            "title": "Episode 7",
-            "duration": "50m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/zE4KOSFbg"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 8,
-            "title": "Episode 8",
-            "duration": "50m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/kUQ61ZlXS"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 9,
-            "title": "Episode 9",
-            "duration": "50m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/yeoHvQsW-"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 10,
-            "title": "Episode 10",
-            "duration": "50m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/BaLNjPrSV"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "imdbRating": null,
-    "imdbId": "tt50164002",
-    "score": "N/A"
-  },
+  "id": "the-substitute-2026-s01-hindi-dubbed",
+  "slug": "the-substitute-2026-s01-hindi-dubbed",
+  "title": "The Substitute (Hindi Dubbed)",
+  "kind": "K-Drama",
+  "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+  ],
+  "year": 2026,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZA6XMKZC4ztZeR_2aZSql3BANC05-t9EGvDm97O7lgCUwvdlz1WwEBnD&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+  "description": "At an elite high school, top scholarship student Kang Geon-tae secretly works as a proxy test-taker until a privileged classmate discovers his secret and blackmails him into taking a university entrance exam in his place, drawing them into a dangerous web of manipulation and corruption.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "54m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/7GNqHTnqs"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "48m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Yx0GleMlp"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "49m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Ok-oRx-dp"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/LLY3enYcJ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "59m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kQSnceJnG"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6",
+          "duration": "52m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Sowrjp-ln"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7",
+          "duration": "50m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/zE4KOSFbg"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8",
+          "duration": "50m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kUQ61ZlXS"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 9,
+          "title": "Episode 9",
+          "duration": "50m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/yeoHvQsW-"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 10,
+          "title": "Episode 10",
+          "duration": "50m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/b3832a818e914ca2383dd75d720181df175d752777f60e62db9d08658fd939c1.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/BaLNjPrSV"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": "tt50164002",
+  "score": "7.4/10"
+},
   {
     "id": "a-knight-of-the-seven-kingdoms-s01-hindi-dubbed",
     "title": "A Knight of the Seven Kingdoms (Hindi Dubbed)",
@@ -14071,282 +14089,283 @@
     "score": "N/A"
   },
   {
-    "id": "amidst-a-snowstorm-of-love-season-1-hindi",
-    "title": "Amidst a Snowstorm of Love (Hindi)",
-    "kind": "K-Drama ,Series",
-    "genres": [
-      "Drama",
-      "Romance",
-      "Sports"
-    ],
-    "year": 2024,
-    "rating": "U/A 13+",
-    "language": "Hindi",
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzA4NzYyYTAtN2UzMy00ZGQ2LWIwNDctMzYwNzM0ZWM5MTYxXkEyXkFqcGc@._V1_.jpg",
-    "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-    "description": "During a rare snowstorm, former snooker prodigy Lin Yiyang meets rising nine-ball player Yin Guo. Drawn together by their shared passion for billiards, their bond deepens as they help each other overcome past setbacks and chase their championship dreams.",
-    "seasons": [
-      {
-        "seasonNumber": 1,
-        "title": "Season 1",
-        "episodes": [
-          {
-            "episodeNumber": 1,
-            "title": "Episode 1 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/DEGcl-ivj"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 2,
-            "title": "Episode 2 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/wq1fud5sd"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 3,
-            "title": "Episode 3 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/x4REM7HVT"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 4,
-            "title": "Episode 4 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/Y57HLNfCw"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 5,
-            "title": "Episode 5 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/Z6BxFzmxw"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 6,
-            "title": "Episode 6 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/Ikx_bR3JF"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 7,
-            "title": "Episode 7 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/iPPwErla5"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 8,
-            "title": "Episode 8 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/kJmGeko6"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 9,
-            "title": "Episode 9 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/PkVw9SbvZ"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 10,
-            "title": "Episode 10 (Hindi)",
-            "duration": "42m",
-            "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/R3VPxIdnY"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "imdbRating": null,
-    "imdbId": "tt28183145",
-    "score": "N/A"
-  },
+  "id": "amidst-a-snowstorm-of-love-season-1-hindi",
+  "slug": "amidst-a-snowstorm-of-love-season-1-hindi",
+  "title": "Amidst a Snowstorm of Love (Hindi)",
+  "kind": "Series",
+  "genres": [
+    "Drama",
+    "Romance",
+    "Sports"
+  ],
+  "year": 2024,
+  "rating": "U/A 13+",
+  "language": "Hindi",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzA4NzYyYTAtN2UzMy00ZGQ2LWIwNDctMzYwNzM0ZWM5MTYxXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+  "description": "During a rare snowstorm, former snooker prodigy Lin Yiyang meets rising nine-ball player Yin Guo. Drawn together by their shared passion for billiards, their bond deepens as they help each other overcome past setbacks and chase their championship dreams.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/DEGcl-ivj"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/wq1fud5sd"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/x4REM7HVT"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Y57HLNfCw"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Z6BxFzmxw"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Ikx_bR3JF"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/iPPwErla5"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/kJmGeko6"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 9,
+          "title": "Episode 9 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/PkVw9SbvZ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 10,
+          "title": "Episode 10 (Hindi)",
+          "duration": "42m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/4a2f289c99ccd00a3713ee26fdee2a88915d83fb9ac744166b0041b6c1348ec6.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/R3VPxIdnY"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": "tt28183145",
+  "score": "8.1/10"
+},
   {
     "id": "takkar-2023-hindi-dubbed",
     "title": "Takkar (Hindi Dubbed)",
@@ -15068,232 +15087,233 @@
     "score": "N/A"
   },
   {
-    "id": "dead-end-job-season-1-hindi-dubbed",
-    "title": "Dead-End Job (Hindi Dubbed)",
-    "kind": "K-Drama, Series",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Drama"
-    ],
-    "year": 2025,
-    "rating": "U/A 16+",
-    "language": "Hindi Dubbed",
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    "Backdrop": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-    "description": "An underdog crew stuck in dead-end jobs gets pulled into high-stakes assignments where survival, quick thinking, and dark humor decide who makes it to the next paycheck.",
-    "seasons": [
-      {
-        "seasonNumber": 1,
-        "title": "Season 1",
-        "episodes": [
-          {
-            "episodeNumber": 1,
-            "title": "Episode 1 (Hindi Dubbed)",
-            "duration": "45m",
-            "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/z-cbVkOoqM"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 2,
-            "title": "Episode 2 (Hindi Dubbed)",
-            "duration": "45m",
-            "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/durhT-gFe"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 3,
-            "title": "Episode 3 (Hindi Dubbed)",
-            "duration": "45m",
-            "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/_Sx7yA1H_"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 4,
-            "title": "Episode 4 (Hindi Dubbed)",
-            "duration": "45m",
-            "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/OcWlhaImE"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 5,
-            "title": "Episode 5 (Hindi Dubbed)",
-            "duration": "45m",
-            "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/p2JTrFo43o"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 6,
-            "title": "Episode 6 (Hindi Dubbed)",
-            "duration": "45m",
-            "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/98l8x6KD7"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 7,
-            "title": "Episode 7 (Hindi Dubbed)",
-            "duration": "45m",
-            "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/dj7Stzet_"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 8,
-            "title": "Episode 8 (Hindi Dubbed)",
-            "duration": "45m",
-            "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/JtM1Kxr5n"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "imdbRating": null,
-    "imdbId": "tt36458668",
-    "score": "N/A"
-  },
+  "id": "dead-end-job-season-1-hindi-dubbed",
+  "slug": "dead-end-job-season-1-hindi-dubbed",
+  "title": "Dead-End Job (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+  ],
+  "year": 2025,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "Backdrop": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+  "description": "An underdog crew stuck in dead-end jobs gets pulled into high-stakes assignments where survival, quick thinking, and dark humor decide who makes it to the next paycheck.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/z-cbVkOoqM"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/durhT-gFe"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/_Sx7yA1H_"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/OcWlhaImE"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/p2JTrFo43o"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/98l8x6KD7"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/dj7Stzet_"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8 (Hindi Dubbed)",
+          "duration": "45m",
+          "thumbnail": "https://preview.redd.it/dead-end-job-series-discussion-v0-gd932penbezh1.jpeg?auto=webp&s=e1e8d7fd655ae43ca2867ddf417971d886b2c5db",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/JtM1Kxr5n"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": "tt36458668",
+  "score": "7.2/10"
+},
   {
     "id": "study-group-season-1-hindi-dubbed",
     "title": "Study Group (Hindi Dubbed)",
@@ -15649,233 +15669,234 @@
     "score": "N/A"
   },
   {
-    "id": "my-name-season-1-hindi-dubbed",
-    "title": "My Name (Hindi Dubbed)",
-    "kind": "K-Drama, Series",
-    "genres": [
-      "Action",
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "year": 2021,
-    "rating": "U/A 16+",
-    "language": "Hindi Dubbed",
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2ZiZWU3MzMtNGM5OC00ZWVkLTkxNjUtMTYwZGU4MzgxYzk0XkEyXkFqcGc@._V1_.jpg",
-    "Backdrop": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-    "description": "Following her father's murder, a fierce young woman puts her trust in a powerful crime boss—and enters the police force under his direction—to seek vengeance.",
-    "seasons": [
-      {
-        "seasonNumber": 1,
-        "title": "Season 1",
-        "episodes": [
-          {
-            "episodeNumber": 1,
-            "title": "Episode 1 (Hindi Dubbed)",
-            "duration": "50m",
-            "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/F_IxanaIZ"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 2,
-            "title": "Episode 2 (Hindi Dubbed)",
-            "duration": "50m",
-            "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/d41OlAGTM"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 3,
-            "title": "Episode 3 (Hindi Dubbed)",
-            "duration": "50m",
-            "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/J3qGFq4jk"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 4,
-            "title": "Episode 4 (Hindi Dubbed)",
-            "duration": "50m",
-            "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/52Ka06BlI"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 5,
-            "title": "Episode 5 (Hindi Dubbed)",
-            "duration": "50m",
-            "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/rOZlRa3zP"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 6,
-            "title": "Episode 6 (Hindi Dubbed)",
-            "duration": "50m",
-            "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/IxOXovvAm"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 7,
-            "title": "Episode 7 (Hindi Dubbed)",
-            "duration": "50m",
-            "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/YLlIhWEUT"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          },
-          {
-            "episodeNumber": 8,
-            "title": "Episode 8 (Hindi Dubbed)",
-            "duration": "50m",
-            "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
-            "streams": [
-              {
-                "serverName": "Fast",
-                "type": "iframe",
-                "url": "https://player.abyssplayer.com/xmR3YEYSLh"
-              }
-            ],
-            "subtitles": [
-              {
-                "label": "English",
-                "language": "en",
-                "url": ""
-              },
-              {
-                "label": "Hindi",
-                "language": "hi",
-                "url": ""
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "imdbRating": null,
-    "imdbId": "tt12940504",
-    "score": "N/A"
-  },
+  "id": "my-name-season-1-hindi-dubbed",
+  "slug": "my-name-season-1-hindi-dubbed",
+  "title": "My Name (Hindi Dubbed)",
+  "kind": "Series",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "year": 2021,
+  "rating": "U/A 16+",
+  "language": "Hindi Dubbed",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2ZiZWU3MzMtNGM5OC00ZWVkLTkxNjUtMTYwZGU4MzgxYzk0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+  "description": "Following her father's murder, a fierce young woman puts her trust in a powerful crime boss—and enters the police force under his direction—to seek vengeance.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1 (Hindi Dubbed)",
+          "duration": "50m",
+          "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/F_IxanaIZ"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2 (Hindi Dubbed)",
+          "duration": "50m",
+          "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/d41OlAGTM"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3 (Hindi Dubbed)",
+          "duration": "50m",
+          "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/J3qGFq4jk"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4 (Hindi Dubbed)",
+          "duration": "50m",
+          "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/52Ka06BlI"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5 (Hindi Dubbed)",
+          "duration": "50m",
+          "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/rOZlRa3zP"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6 (Hindi Dubbed)",
+          "duration": "50m",
+          "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/IxOXovvAm"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7 (Hindi Dubbed)",
+          "duration": "50m",
+          "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/YLlIhWEUT"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8 (Hindi Dubbed)",
+          "duration": "50m",
+          "thumbnail": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV3GYml1mKAPRiVf3MmwKUNtgZgSDDZkH7JUkmjZTdFsE7u9SpWQmSTSy5fX60I6AxTv7-PNNH6ECoNIpik_ZpUODixlbwUfsNNC.jpg?r=5eb",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/xmR3YEYSLh"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": "tt12940504",
+  "score": "7.9/10"
+},
   {
   "id": "monkey-king-reborn-2021-hindi-dubbed",
   "title": "Monkey King Reborn (Hindi Dubbed)",
