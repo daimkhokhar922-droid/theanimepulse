@@ -5095,7 +5095,7 @@
     "description": "Inside a prestigious dance academy divided by class and ambition, passionate dancers navigate fierce rivalries, hidden secrets, and tangled relationships as high-stakes competitions push every crew to the limit.",
     "seasons": [
       {
-        "seasonNumber": 8,
+        "seasonNumber": 1,
         "title": "Season 8",
         "episodes": [
           {
@@ -7401,7 +7401,7 @@
     "description": "As tensions in Jerusalem escalate toward a historic turning point, Jesus and his disciples face mounting scrutiny, betrayal, and sacrifice in Season 6.",
     "seasons": [
       {
-        "seasonNumber": 6,
+        "seasonNumber": 1,
         "title": "Season 6",
         "episodes": [
           {
@@ -11821,60 +11821,6 @@
   "score": "7.2/10"
 },
 {
-  "id": "the-are-murders-s02",
-  "slug": "the-are-murders-s02",
-  "title": "The Åre Murders S02",
-  "kind": "Series",
-  "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Thriller"
-  ],
-  "year": 2026,
-  "rating": "U/A 16+",
-  "language": "Original audio",
-  "poster": "https://m.media-amazon.com/images/M/MV5BNjhiMTRkMGMtNzQ0NS00N2MxLWI1MzMtNTJjNjM1YjZhYTYxXkEyXkFqcGc@._V1_.jpg",
-  "Backdrop": "https://resizing.flixster.com/BMqz1TCcFUrnD8JVfn0a-reAwDY=/375x210/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34897240_i_h10_aa.jpg",
-  "description": "In the snowy Swedish ski resort town of Åre, detectives Hanna Ahlander and Daniel Lindskog face a new chilling mystery that tests their resolve and uncovers dark secrets beneath the frozen surface.",
-  "seasons": [
-    {
-      "seasonNumber": 2,
-      "title": "Season 2",
-      "episodes": [
-        {
-          "episodeNumber": 1,
-          "title": "The Åre Murders S02 (Full)",
-          "duration": "3h 00m",
-          "thumbnail": "https://resizing.flixster.com/BMqz1TCcFUrnD8JVfn0a-reAwDY=/375x210/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34897240_i_h10_aa.jpg",
-          "streams": [
-            {
-              "serverName": "Fast",
-              "type": "iframe",
-              "url": "https://player.abyssplayer.com/cer8Mjt7Z"
-            }
-          ],
-          "subtitles": [
-            {
-              "label": "English",
-              "language": "en",
-              "url": ""
-            },
-            {
-              "label": "Hindi",
-              "language": "hi",
-              "url": ""
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "imdbRating": null,
-  "imdbId": null,
-  "score": "7.3/10"
-},
-{
   "id": "sweatshop-2009",
   "slug": "sweatshop-2009",
   "title": "Sweatshop",
@@ -13182,7 +13128,7 @@
 {
   "id": "the-are-murders-s02-2026",
   "slug": "the-are-murders-s02-2026",
-  "title": "The Åre Murders (Season 2)",
+  "title": "The Åre Murders",
   "kind": "Series",
   "genres": [
     "Crime",
@@ -13356,7 +13302,7 @@
   ],
   "imdbRating": null,
   "imdbId": null,
-  "score": "6.9/10"
+  "score": "7.9/10"
 },
 {
   "id": "emily-in-paris-s06",
@@ -13376,7 +13322,7 @@
   "description": "Emily Cooper navigates new career challenges, high-fashion drama, and complicated romantic entanglements as her life in Paris enters its sixth season.",
   "seasons": [
     {
-      "seasonNumber": 6,
+      "seasonNumber": 1,
       "title": "Season 6",
       "episodes": [
         {
