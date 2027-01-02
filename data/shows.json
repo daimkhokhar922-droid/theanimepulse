@@ -1451,11 +1451,13 @@
   },
   {
   "id": "tantara-hindi-dubbed-season-01",
+  "slug": "tantara-hindi-dubbed-season-01",
   "title": "Tantara (Hindi Dubbed)-Season 01",
   "kind": "K-Drama",
-  "genres": ["Drama"],
+  "genres": [
+    "Drama"
+  ],
   "year": 2026,
-  "score": 8.7,
   "rating": "TV-MA",
   "language": "Hindi Dubbed",
   "poster": "https://m.media-amazon.com/images/M/MV5BZjNmYWEzYmYtNTMxYi00OGExLTliOWQtZmVkNzVhMjliMGJkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
@@ -1463,13 +1465,14 @@
   "description": "Set in the turbulent South Korean music industry from the 1960s to the 1980s, ambitious young dreamers strive for stardom and success against overwhelming odds.",
   "seasons": [
     {
-      "number": 1,
+      "seasonNumber": 1,
       "title": "Season 1",
       "episodes": [
         {
-          "number": 1,
+          "episodeNumber": 1,
           "title": "Episode 1",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1483,9 +1486,10 @@
           ]
         },
         {
-          "number": 2,
+          "episodeNumber": 2,
           "title": "Episode 2",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1499,9 +1503,10 @@
           ]
         },
         {
-          "number": 3,
+          "episodeNumber": 3,
           "title": "Episode 3",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1515,9 +1520,10 @@
           ]
         },
         {
-          "number": 4,
+          "episodeNumber": 4,
           "title": "Episode 4",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1531,9 +1537,10 @@
           ]
         },
         {
-          "number": 5,
+          "episodeNumber": 5,
           "title": "Episode 5",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1547,9 +1554,10 @@
           ]
         },
         {
-          "number": 6,
+          "episodeNumber": 6,
           "title": "Episode 6",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1563,9 +1571,10 @@
           ]
         },
         {
-          "number": 7,
+          "episodeNumber": 7,
           "title": "Episode 7",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1579,9 +1588,10 @@
           ]
         },
         {
-          "number": 8,
+          "episodeNumber": 8,
           "title": "Episode 8",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1595,9 +1605,10 @@
           ]
         },
         {
-          "number": 9,
+          "episodeNumber": 9,
           "title": "Episode 9",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1611,9 +1622,10 @@
           ]
         },
         {
-          "number": 10,
+          "episodeNumber": 10,
           "title": "Episode 10",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1627,9 +1639,10 @@
           ]
         },
         {
-          "number": 11,
+          "episodeNumber": 11,
           "title": "Episode 11",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1643,9 +1656,10 @@
           ]
         },
         {
-          "number": 12,
+          "episodeNumber": 12,
           "title": "Episode 12",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1659,9 +1673,10 @@
           ]
         },
         {
-          "number": 13,
+          "episodeNumber": 13,
           "title": "Episode 13",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1675,9 +1690,10 @@
           ]
         },
         {
-          "number": 14,
+          "episodeNumber": 14,
           "title": "Episode 14",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1691,9 +1707,10 @@
           ]
         },
         {
-          "number": 15,
+          "episodeNumber": 15,
           "title": "Episode 15",
           "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
           "streams": [
             {
               "serverName": "Fast",
@@ -1705,10 +1722,132 @@
             { "label": "English", "language": "en", "url": "" },
             { "label": "Hindi", "language": "hi", "url": "" }
           ]
+        },
+        {
+          "episodeNumber": 16,
+          "title": "Episode 16",
+          "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/vIp4xQ_9GD"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 17,
+          "title": "Episode 17",
+          "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/uhuWwlRJQ"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 18,
+          "title": "Episode 18",
+          "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Q3KBbVMPt"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 19,
+          "title": "Episode 19",
+          "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/yYN782LMn"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 20,
+          "title": "Episode 20",
+          "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/I9dfg86-y"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 21,
+          "title": "Episode 21",
+          "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/-bvNkozQu"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 22,
+          "title": "Episode 22",
+          "duration": "1h 0m",
+          "thumbnail": "https://i.redd.it/8teo8rn6524i1.jpeg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/ZEaZ2he1M"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "8.7/10"
 },
   {
   "id": "mr-and-mrs-grey-2026",
@@ -12861,5 +13000,440 @@
   "imdbRating": null,
   "imdbId": null,
   "score": "8.3/10"
+},
+{
+  "id": "the-twin-s01",
+  "slug": "the-twin-s01",
+  "title": "The Twin",
+  "kind": "Series",
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "year": 2027,
+  "rating": "TV-MA",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2VjYmY2MzUtNjEwNS00MDk2LTg5NjEtMTM1NGEyZDMxODE0XkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://occ-0-2218-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABa8AKKVXpOXpZhXqPPhhQAsKDV8Wqu7BX0qcBa_1vWISDp1JWFxvKi0rB4qG3080hYtOUc05PQx0MMb-PgTBZ6rOmfp_ta4WX8kCF8jd35QTyXc4H9bT6YqeoQ.jpg?r=f0f",
+  "description": "Following the tragic death of one of her twin sons, a mother relocates with her surviving son to a remote Scandinavian village in search of a fresh start, only to uncover unsettling secrets about her family.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "45m",
+          "thumbnail": "https://occ-0-2218-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABa8AKKVXpOXpZhXqPPhhQAsKDV8Wqu7BX0qcBa_1vWISDp1JWFxvKi0rB4qG3080hYtOUc05PQx0MMb-PgTBZ6rOmfp_ta4WX8kCF8jd35QTyXc4H9bT6YqeoQ.jpg?r=f0f",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/2grXG_rYe"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "45m",
+          "thumbnail": "https://occ-0-2218-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABa8AKKVXpOXpZhXqPPhhQAsKDV8Wqu7BX0qcBa_1vWISDp1JWFxvKi0rB4qG3080hYtOUc05PQx0MMb-PgTBZ6rOmfp_ta4WX8kCF8jd35QTyXc4H9bT6YqeoQ.jpg?r=f0f",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/j6cz2korS"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "45m",
+          "thumbnail": "https://occ-0-2218-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABa8AKKVXpOXpZhXqPPhhQAsKDV8Wqu7BX0qcBa_1vWISDp1JWFxvKi0rB4qG3080hYtOUc05PQx0MMb-PgTBZ6rOmfp_ta4WX8kCF8jd35QTyXc4H9bT6YqeoQ.jpg?r=f0f",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/tFA0sBg4-"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "45m",
+          "thumbnail": "https://occ-0-2218-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABa8AKKVXpOXpZhXqPPhhQAsKDV8Wqu7BX0qcBa_1vWISDp1JWFxvKi0rB4qG3080hYtOUc05PQx0MMb-PgTBZ6rOmfp_ta4WX8kCF8jd35QTyXc4H9bT6YqeoQ.jpg?r=f0f",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/qBLaIapvr"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "45m",
+          "thumbnail": "https://occ-0-2218-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABa8AKKVXpOXpZhXqPPhhQAsKDV8Wqu7BX0qcBa_1vWISDp1JWFxvKi0rB4qG3080hYtOUc05PQx0MMb-PgTBZ6rOmfp_ta4WX8kCF8jd35QTyXc4H9bT6YqeoQ.jpg?r=f0f",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/B_1NNydrj"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6",
+          "duration": "45m",
+          "thumbnail": "https://occ-0-2218-2219.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABa8AKKVXpOXpZhXqPPhhQAsKDV8Wqu7BX0qcBa_1vWISDp1JWFxvKi0rB4qG3080hYtOUc05PQx0MMb-PgTBZ6rOmfp_ta4WX8kCF8jd35QTyXc4H9bT6YqeoQ.jpg?r=f0f",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/k1j2QAdd7"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.1/10"
+},
+{
+  "id": "the-are-murders-s02-2026",
+  "slug": "the-are-murders-s02-2026",
+  "title": "The Åre Murders",
+  "kind": "Series",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "year": 2026,
+  "rating": "TV-MA",
+  "language": "Original audio",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjhiMTRkMGMtNzQ0NS00N2MxLWI1MzMtNTJjNjM1YjZhYTYxXkEyXkFqcGc@._V1_.jpg",
+  "Backdrop": "https://www.whats-on-netflix.com/wp-content/uploads/2026/02/the-are-murders-renewed-for-season-2-netflix-1536x864.webp",
+  "description": "Suspended from duty and nursing a personal crisis, detective Hanna Ahlander retreats to a ski resort in Åre—only to get pulled into a fresh wave of chilling investigations in Season 2.",
+  "seasons": [
+    {
+      "seasonNumber": 2,
+      "title": "Season 2",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "45m",
+          "thumbnail": "https://www.whats-on-netflix.com/wp-content/uploads/2026/02/the-are-murders-renewed-for-season-2-netflix-1536x864.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/xkL1GTVwI"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "45m",
+          "thumbnail": "https://www.whats-on-netflix.com/wp-content/uploads/2026/02/the-are-murders-renewed-for-season-2-netflix-1536x864.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/ekUWyp2Ec"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "45m",
+          "thumbnail": "https://www.whats-on-netflix.com/wp-content/uploads/2026/02/the-are-murders-renewed-for-season-2-netflix-1536x864.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/l5NHmR2_X"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "45m",
+          "thumbnail": "https://www.whats-on-netflix.com/wp-content/uploads/2026/02/the-are-murders-renewed-for-season-2-netflix-1536x864.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/ThVv7y_cX"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "45m",
+          "thumbnail": "https://www.whats-on-netflix.com/wp-content/uploads/2026/02/the-are-murders-renewed-for-season-2-netflix-1536x864.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/A73IWJ1VG"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6",
+          "duration": "45m",
+          "thumbnail": "https://www.whats-on-netflix.com/wp-content/uploads/2026/02/the-are-murders-renewed-for-season-2-netflix-1536x864.webp",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/gCfJuXF9e"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.9/10"
+},
+{
+  "id": "emily-in-paris-s06",
+  "slug": "emily-in-paris-s06",
+  "title": "Emily in Paris",
+  "kind": "Series",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "year": 2026,
+  "rating": "TV-MA",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Dnk6Lbup5o6O5BKianmXrovFIWRpPwv72XzAxkIVK4sX1Mnu70QgfOI&s=10",
+  "Backdrop": "https://assets.teenvogue.com/photos/6b103549e3fbbfe65abc160a/16:9/w_2560%2Cc_limit/EN-US_EIP_S6_Main_UnSafe_Ensemble_Horizontal_19'6x48_RGB_PRE.jpg",
+  "description": "Emily Cooper navigates new career challenges, high-fashion drama, and complicated romantic entanglements as her life in Paris enters its sixth season.",
+  "seasons": [
+    {
+      "seasonNumber": 6,
+      "title": "Season 6",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "35m",
+          "thumbnail": "https://assets.teenvogue.com/photos/6b103549e3fbbfe65abc160a/16:9/w_2560%2Cc_limit/EN-US_EIP_S6_Main_UnSafe_Ensemble_Horizontal_19'6x48_RGB_PRE.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/ethXg0r1hV"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "35m",
+          "thumbnail": "https://assets.teenvogue.com/photos/6b103549e3fbbfe65abc160a/16:9/w_2560%2Cc_limit/EN-US_EIP_S6_Main_UnSafe_Ensemble_Horizontal_19'6x48_RGB_PRE.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/K33JP3MqC"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.8/10"
 }
 ]
