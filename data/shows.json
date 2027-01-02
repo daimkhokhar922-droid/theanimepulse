@@ -13381,5 +13381,982 @@
   "imdbRating": null,
   "imdbId": null,
   "score": "6.8/10"
+},
+{
+  "id": "on-your-ground-s01",
+  "slug": "on-your-ground-s01",
+  "title": "On Your Ground",
+  "kind": "K-Drama, Series",
+  "genres": [
+    "Drama",
+    "Action",
+    "Thriller"
+  ],
+  "year": 2026,
+  "rating": "TV-14",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0j1w3jC3ckmOeYdA8z8Q44uD-0XQ2TEPBO4YgHb7vkEBN0KowyXAKwZg&s=10",
+  "Backdrop": "https://m.media-amazon.com/images/S/pv-target-images/2f39c9bcfe82f33113e2f3a6f6063922124c5128f936ae244c8e1734fc5943da.jpg",
+  "description": "High-stakes rivalries and personal loyalties collide as characters fight to hold their territory, reputation, and future against mounting pressure.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2f39c9bcfe82f33113e2f3a6f6063922124c5128f936ae244c8e1734fc5943da.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/6wdeRHDjz"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2f39c9bcfe82f33113e2f3a6f6063922124c5128f936ae244c8e1734fc5943da.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/5VgYqggt2"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "45m",
+          "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/2f39c9bcfe82f33113e2f3a6f6063922124c5128f936ae244c8e1734fc5943da.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/szVnXuOcD"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "6.7/10"
+},
+{
+  "id": "bulk-up-s01",
+  "slug": "bulk-up-s01",
+  "title": "Bulk Up",
+  "kind": "K-Drama",
+  "genres": [
+    "Drama",
+    "Romance",
+    "Comedy"
+  ],
+  "year": 2026,
+  "rating": "TV-14",
+  "language": "Original audio",
+  "poster": "https://www.hallyuhub.com.br/_next/image?url=https%3A%2F%2Fhallyuhub.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2Fbulk-up.jpg&w=3840&q=75",
+  "Backdrop": "https://xstreamcp-assets-msp.streamready.in/assets/PLAYFLIX/SERIES/68f176d7c1a5f527fa629e48/images/LANDSCAPE_169/Bulk_Up_ko_1080.jpg",
+  "description": "Set in the world of fitness and ambition, unexpected rivalries and personal transformations push a determined group to test their limits both inside and outside the gym.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "45m",
+          "thumbnail": "https://xstreamcp-assets-msp.streamready.in/assets/PLAYFLIX/SERIES/68f176d7c1a5f527fa629e48/images/LANDSCAPE_169/Bulk_Up_ko_1080.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/p2RyTTywe"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "45m",
+          "thumbnail": "https://xstreamcp-assets-msp.streamready.in/assets/PLAYFLIX/SERIES/68f176d7c1a5f527fa629e48/images/LANDSCAPE_169/Bulk_Up_ko_1080.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Tk-CguD9r"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "45m",
+          "thumbnail": "https://xstreamcp-assets-msp.streamready.in/assets/PLAYFLIX/SERIES/68f176d7c1a5f527fa629e48/images/LANDSCAPE_169/Bulk_Up_ko_1080.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/Fkp9hE4TR"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "45m",
+          "thumbnail": "https://xstreamcp-assets-msp.streamready.in/assets/PLAYFLIX/SERIES/68f176d7c1a5f527fa629e48/images/LANDSCAPE_169/Bulk_Up_ko_1080.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/iLdJoyNUFu"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "45m",
+          "thumbnail": "https://xstreamcp-assets-msp.streamready.in/assets/PLAYFLIX/SERIES/68f176d7c1a5f527fa629e48/images/LANDSCAPE_169/Bulk_Up_ko_1080.jpg",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/scZNnNFbb"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.1/10"
+},
+{
+  "id": "the-brightest-star-in-the-sky-s01",
+  "slug": "the-brightest-star-in-the-sky-s01",
+  "title": "The Brightest Star in the Sky",
+  "kind": "C-Drama,Series",
+  "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+  ],
+  "year": 2019,
+  "rating": "TV-14",
+  "language": "Original audio",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/5/5d/The_Brightest_Star_in_the_Skydrama_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+  "Backdrop": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+  "description": "A gifted but temperamental pop idol and his fiercely determined new assistant clash behind the scenes of the music industry before forming an unlikely bond that reshapes both of their careers.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/KEgo4dB6T"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/M6YjIIBIl"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/jz7_wguQo"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/n8ME23n9W"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/oTWkfSa6B"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/dNdxxWXAX"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/6MQYsXRvb"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/CieycRvvt-"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 9,
+          "title": "Episode 9",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/aD8_b6j-C"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "episodeNumber": 10,
+          "title": "Episode 10",
+          "duration": "45m",
+          "thumbnail": "https://1.vikiplatform.com/c/36281c/7867fba7e3.jpg?x=b",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/bhTCBxleU"
+            }
+          ],
+          "subtitles": [
+            {
+              "label": "English",
+              "language": "en",
+              "url": ""
+            },
+            {
+              "label": "Hindi",
+              "language": "hi",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "7.6/10"
+},
+{
+  "id": "signal-s01-s02",
+  "slug": "signal-s01-s02",
+  "title": "Signal",
+  "kind": "K-Drama",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "year": 2016,
+  "rating": "TV-14",
+  "language": "Original audio",
+  "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaDxnLN83A159w4fISB-oPj4KdhIbPIhuHUFvQocgK-A&s",
+  "Backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+  "description": "A criminal profiler in the present communicates with a detective from the past via a mysterious walkie-talkie to reopen and solve cold cases before time runs out.",
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "title": "Season 1",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/iRVcNJ4lP"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/aIwSDrOV3"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/oAN4sjiIY"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/1Yk6Yl7gV"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/0GYBfx8C6U"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/EvMqQw8dm"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/D-6D_edHN"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/pKOaai-pH"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 9,
+          "title": "Episode 9",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/WVw1q_TOi"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 10,
+          "title": "Episode 10",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/LHCpT1et_"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 11,
+          "title": "Episode 11",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/77CCohtaP"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 12,
+          "title": "Episode 12",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/QDGwHz1wL"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 13,
+          "title": "Episode 13",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/XEqge7QAk"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 14,
+          "title": "Episode 14",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/tzqZftdx5"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 15,
+          "title": "Episode 15",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/jsi6TUCsK"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 16,
+          "title": "Episode 16",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/ssowFi-nj"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        }
+      ]
+    },
+    {
+      "seasonNumber": 2,
+      "title": "Season 2",
+      "episodes": [
+        {
+          "episodeNumber": 1,
+          "title": "Episode 1",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/NE_4unubB"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 2,
+          "title": "Episode 2",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/X5bjOZkCq"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 3,
+          "title": "Episode 3",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/rnl4hkUhC"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 4,
+          "title": "Episode 4",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/CEjrrr-g_"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 5,
+          "title": "Episode 5",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/2Eu7fBF2P"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 6,
+          "title": "Episode 6",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/omG6b2p3Z"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 7,
+          "title": "Episode 7",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/bIugoqGQi"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        },
+        {
+          "episodeNumber": 8,
+          "title": "Episode 8",
+          "duration": "1h 10m",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldhMzy25ziQzkC5lue6JR51lG14BNtTbAEyZN8sLipsQRFCb-u41CP8Q&s=10",
+          "streams": [
+            {
+              "serverName": "Fast",
+              "type": "iframe",
+              "url": "https://player.abyssplayer.com/ltrkPR6Ly"
+            }
+          ],
+          "subtitles": [
+            { "label": "English", "language": "en", "url": "" },
+            { "label": "Hindi", "language": "hi", "url": "" }
+          ]
+        }
+      ]
+    }
+  ],
+  "imdbRating": null,
+  "imdbId": null,
+  "score": "8.6/10"
 }
 ]
